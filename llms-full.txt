@@ -1735,7 +1735,7 @@ Everything: the domain, the hosting account, the site, the words and the photogr
 
 ### How do we price it?
 
-Per build, under the Tailored tier on our pricing page, with the figure given before anything is built. Channeling with Emily, a site for a medium and healer in California, was quoted as one figure before work began, and is in final review. The studio is in Karachi. A real person replies within 24 hours, and clients in Pakistan are a short drive away.
+Per build, under the Tailored tier on our pricing page, with the figure given before anything is built. Channeling with Emily, a site for a medium and healer in California, was quoted as one figure before work began, and is now live. The studio is in Karachi. A real person replies within 24 hours, and clients in Pakistan are a short drive away.
 
 ### Do you need a website before you have an audience?
 
@@ -1767,7 +1767,7 @@ A coach or a healer is usually found by name. Someone hears about you from a fri
 
 ### Should the site have online booking?
 
-Only if your diary is fixed enough to keep it honest. A practitioner who travels, or who prefers to speak to someone before booking them, is better served by a contact form and a prompt reply. Channeling with Emily, a website we built for a psychic medium and healer in California, uses a contact form rather than a booking calendar for exactly that reason. It is in final review.
+Only if your diary is fixed enough to keep it honest. A practitioner who travels, or who prefers to speak to someone before booking them, is better served by a contact form and a prompt reply. Channeling with Emily, a website we built for a psychic medium and healer in California, uses a contact form rather than a booking calendar for exactly that reason. The site is live.
 
 ### How should the words be written?
 
