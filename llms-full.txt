@@ -1276,81 +1276,89 @@ Where you can, yes, or at least a starting price. Visitors who cannot find a pri
 
 Only the ones you need to reply. Everything else can be asked on the call or after the sale.
 
-## How to choose a marketing agency without regretting it
+## How to choose a marketing agency, from inside three of them
 
-https://driftedmarketing.com/blog/how-to-choose-a-marketing-agency/ · How we work · by Umer Tariq · published 2026-10-30
+https://driftedmarketing.com/blog/how-to-choose-a-marketing-agency/ · How we work · by Umer Tariq · published 2026-10-30 · updated 2026-12-22
 
-What to decide before you contact anyone, how to read a proposal, the questions that separate a real team from a good pitch, and when not to hire an agency at all.
+Our founder closed 29 contracts at three agencies before starting his own. Here is what a buyer cannot see from the sales call, and how to check it before signing.
 
-Most bad agency relationships were visible at the start. The proposal promised outcomes nobody could promise, the person on the sales call was never seen again, or the business never decided what it wanted, so the agency decided for it. Choosing well is less about finding the best agency and more about ruling out the wrong ones early.
+Umer Tariq, who founded Drifted, closed 29 contracts inside three agencies before he opened this one. In one of those jobs he was hired to run six accounts and ended up running nineteen. Every client was a row on a sheet. None of them could have known that from the call where they signed.
 
-**The short version.** To choose a marketing agency, decide first what one result you need and what you can spend, then shortlist agencies that have done that exact work, ask who will actually do it, read the contract's exit terms, and start small. Distrust guaranteed results, hidden fees and anyone who cannot say plainly what they will do in the first month.
+**The short version.** To choose a marketing agency, decide the one result you need and what you can spend, then shortlist two or three that have done that exact work. Meet the person who will run your account and ask how many others they carry. Keep every account in your name, get a short notice period in writing, and start with one small job.
+
+### What can you not see from the sales call?
+
+How thinly the work is spread. Six accounts and nineteen accounts look the same from outside: the same logo, the same monthly report, the same friendly call. The difference is how long somebody thinks about your business before writing the next ad. So ask for the number, and ask it about a person, not the company: how many accounts does the one running mine look after today?
+
+The other thing you cannot see is who is about to leave. The manager who brought Umer into one of those jobs resigned on the day Umer went full time. Clients rarely hear about a change like that until a new name appears on an email. Ask what happens to your account if your contact goes, and where the notes on your business are kept.
 
 ### What should you decide before you contact anyone?
 
-- The one result that would make this worth it: more booked calls, more online orders, a launched store, a working ad account.
-- What you can spend, in total, for at least a few months, including any ad budget on top of the fee.
-- Who on your side will answer questions, approve work and supply photos, products or access.
-- What you will not hand over: your ad accounts, your domain and your customer list should stay in your name.
+- The one result that would make this worth paying for: more booked calls, more orders, a launched store.
+- What you can spend each month, with the ad budget counted separately from the fee.
+- Who on your side will answer questions and approve work. Slow answers from you slow everything down.
+- What stays in your name whatever happens: ad accounts, domain, website and customer list.
 
-An agency that receives a clear version of this can tell you quickly whether it is a fit. One that receives "we need more marketing" will sell you whatever it sells most.
+Put it on half a page and send every agency the same half page. Their replies become easy to compare, and you learn who read it.
 
-### How do you build a shortlist?
+### How do you pick between two or three agencies?
 
-Look for agencies that have done your kind of work for your kind of business, and can show it. A studio that builds Shopify stores well is not necessarily good at Google ads. A team that makes beautiful brand films may not know how to sell a product through a phone screen. Ask for examples close to your situation, and if the examples are all logos with no explanation, ask what exactly they did for each one.
+Ask each one for the same evidence, and write the answers side by side. A promise is not evidence. Something you can open, read or phone is.
 
-| Good sign | Warning sign |
-| --- | --- |
-| Prices published, or a clear range given early | No price until after several calls |
-| Names the people who will do the work | A senior pitch team you will never hear from again |
-| Explains what the first month delivers | Talks only about long-term growth |
-| Says what it does not do | Says yes to everything |
-| You own every account and file | Accounts set up in the agency's name |
-| Short notice period, clear exit | Long lock-in with fees for leaving |
+| What to check | Ask to see | Be careful if |
+| --- | --- | --- |
+| Who does the work | That person, on the call | You only ever meet the person selling |
+| How stretched they are | The number of accounts they run today | The answer is about the size of the team |
+| Whether they have done this before | One similar job, and what they did on it | You get a wall of logos and no explanation |
+| What you will get | A written list for the first month | The talk is all about long-term growth |
+| Who owns it | Ad accounts set up in your name | They offer to set it all up in theirs |
+| How you leave | The notice period, in the contract | They say nobody ever leaves |
+
+If two are close, speak to a past client of each. Ask that client one thing: what happened the first time something went wrong?
 
 ### What should you ask on the first call?
 
-1. Who will actually do the work each week, and can I speak to them?
-2. What will you deliver in the first month, specifically?
-3. How will you report, and who writes the part that explains what the numbers mean?
-4. What happens to my accounts, files and data if we stop working together?
-5. When would you tell a client they do not need you?
+1. Who will run my account, and how many others do they run today?
+2. If that person leaves, who takes over, and what will they already know?
+3. What exactly will I have at the end of the first month?
+4. Which number will you report, and what do we do if it does not move?
+5. What kind of client are you wrong for?
 
-The last question is the most revealing. An agency with a real answer has turned work away. We keep the full list as a free tool at /tools/questions-to-ask-an-agency, with what a good answer sounds like for each.
+The last one is worth the wait. An agency that has thought about its work can answer it quickly. The longer list, with what a good answer sounds like, is free at /tools/questions-to-ask-an-agency.
 
-Listen for how they talk about the work they turned down or lost. An agency that can describe a client it was wrong for, and why, has a clear idea of what it is good at. One that has never lost a client either has not had many, or is not telling you. Neither answer rules it out, but the second should make you check its references with more care, by speaking to a past client on a live call rather than reading a quote on its site.
+### What should you read in the contract first?
 
-### How do you read a proposal and contract?
+Read the way out before the way in. Find how much notice you must give and whether leaving costs anything. Then find who owns the ad accounts, the website and the finished work. Then the fee: flat, a share of what you spend on ads, or both, and what is billed on top. A share of ad spend is common and not dishonest, but it does pay the agency more when you spend more. Our list of clauses to question is at /blog/marketing-contract-red-flags.
 
-Check three things before the scope. First, the exit: how much notice you must give and whether anything is owed for leaving. Second, ownership: whether the ad accounts, website, content and designs belong to you during and after. Third, the fee: whether it is flat, a percentage of ad spend, or a mix, and what is not included. A percentage fee is not wrong in itself, but it pays the agency more when you spend more, whether or not spending more is good for you. Our checklist of contract red flags is at /blog/marketing-contract-red-flags.
+### How should you use the first month?
 
-### How should the first month be set up?
+As a test you can afford to fail. Buy one small piece of work with a date on it. When it arrives, ask whether it came on time, whether you had to chase it, and whether anyone told you something true about your business that you had not noticed. The first month is when an agency has the most reason to impress you. If you are already chasing, take that seriously.
 
-Treat it as a trial for both sides. Agree in writing what will be delivered, by when, and how you will judge it, and keep the first piece of work small enough that a disappointment is cheap. Give the agency the access it needs on day one, in your name, and put one person on your side in charge of answers so the work does not stall waiting on you.
+### How do we answer our own questions?
 
-At the end of the month, ask three questions. Did they deliver what they said, when they said? Did they tell you something about your business you did not already know? Did anything arrive that you had to chase? A good agency passes all three in the first month, because the first month is when it is trying hardest. If it struggles then, it will not improve once the novelty wears off.
+We are a small studio. The people who pitch you are the people who run your account, and our notice period is thirty days. You keep the files, the accounts and the ad history. The cost of small is real too: a large agency has more spare people when somebody is ill, and if you need cover around the clock in many countries, hire one. Our starting price is at /pricing, so you can rule us out without a call.
 
-### When should you not hire an agency at all?
+### When should you not hire an agency?
 
-When the business does not yet know what it sells or to whom; an agency will spend your money finding out. When the budget only covers the fee and leaves nothing to spend on ads or production. And when the work is small and steady enough for one good freelancer or a part-time hire, which is often cheaper and closer. Our comparison of agencies, freelancers and in-house hires is at /compare/agency-vs-freelancer. We publish our own prices at /pricing so that this decision can be made before a call, not after.
+When you do not yet know what you sell or who buys it, because you would be paying someone else to find out. When the fee would use up the whole budget and leave nothing for ads or production. And when the work is small and steady, which one good freelancer often does better. We compare the two at /compare/agency-vs-freelancer.
 
 ### Questions we get asked
 
+#### What if I can't afford a full agency?
+
+Buy one thing instead of a monthly plan. Pay for a review of what you already have, or for one landing page or a set of ads, and run it yourself. A freelancer for a few hours a week is another sensible start. Do not sign a cheap plan that promises everything.
+
 #### How many agencies should I talk to?
 
-A few, all chosen because they have done your kind of work. More than that and the calls start blurring together.
+Two or three, all chosen because they have done your kind of work. After that the calls blur together and the best talker wins.
 
-#### Is a cheap agency ever the right choice?
+#### Should I sign a long contract for a lower fee?
 
-Sometimes, for a narrow, well-defined job. Be wary when a low price covers a broad promise, because the gap is usually filled by junior staff or missing work.
+Not at the start. Begin with a short term or one project. If the work is good you will stay anyway.
 
-#### Should I sign a long contract to get a lower fee?
+#### Can a marketing agency guarantee results?
 
-Start with a short term or a single project. If the work is good, you will stay anyway, and if it is not, you are not stuck.
-
-#### Can an agency guarantee results?
-
-An honest one will not. It can promise the work, the effort and how it reports. Results depend on the offer, the market and the budget too.
+No. It can commit to the work, the dates and honest reporting. Sales also depend on your offer, your price and your market, and an agency controls none of those alone.
 
 ## Getting your business cited by ChatGPT and Perplexity
 
