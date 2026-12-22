@@ -435,6 +435,71 @@ One page per thing we sell, per kind of buyer, per Pakistan query and per decisi
 
 # The journal, in full — written by Umer Tariq
 
+## We have 57,490 backlinks. Almost none of them help
+
+https://driftedmarketing.com/blog/what-57490-backlinks-did-for-our-search-traffic/ · Performance media · by Umer Tariq · published 2026-12-22
+
+Google counts tens of thousands of links to our website, and nearly all of them are one footer. Here is what that taught us about links.
+
+On 22 December 2026 we opened Google Search Console for our own website and read the links report. It counted 57,490 links from other sites. On paper that is a strong number for a studio founded this year. Then we read the second table.
+
+**The short version.** A large backlink total can mean almost nothing. In our case 57,020 of 57,490 links are one credit line repeated across one client's shop. Count the separate websites that link to you, and the pages they link to. One relevant article linking to one useful page is worth more attention than thousands of copies of a footer.
+
+### Where do the links come from?
+
+| Linking website | Links counted | What it is |
+| --- | --- | --- |
+| One client's online shop | 57,020 | A credit line in the shop's footer |
+| A second client's shop | 385 | The same kind of credit |
+| GoodFirms | 27 | Our agency listing |
+| Housefly's website | 20 | Our own product |
+| Kubrix | 12 | A related site we also link to |
+
+The shop has a very large catalogue in several languages, so one line in its footer becomes tens of thousands of links. Google knows what a footer is. It is an honest credit, and we are glad to have it, but it is one website speaking once.
+
+### What was missing?
+
+The pages. Google's report listed only two of our pages as linked from outside: the homepage and the founder's page. Not one guide, tool or case study was on the list. We had written dozens of articles and nobody had pointed at one.
+
+The search results said the same thing from the other side. Over three months our name brought 50 clicks from 131 appearances. Our best guide on what an ads agency costs appeared 253 times, at an average position of 8.7, and brought one click. People who know us find us. People with a question mostly do not reach us yet.
+
+### What are we doing about it?
+
+- Answering the exact question. People typed “how much does a Meta ads agency typically cost”, so the guide now has that question on it, with the answer underneath.
+- Putting the figure on the page. Our Shopify guide appeared for “shopify monthly charges” and listed no charges. It now lists them, with the date we read them.
+- Earning links to articles. The first came the same week, from an agency in New York whose guide covers the same subject as ours. We linked to theirs as well, because it is useful to the reader.
+- Writing down what only we know. Nobody links to a definition they can find anywhere.
+
+### What are we not doing?
+
+Buying links, or trading them in bulk. Google's spam policies name both. A slow number we can explain is better than a fast one we would have to hide.
+
+### How can you check your own links?
+
+1. Open Google Search Console, choose your site, and open Links.
+2. Read “Top linking sites” before the total. Count the websites, not the links.
+3. Read “Top linked pages”. If only the homepage is there, nobody is citing your work.
+4. Open the Performance report and sort by appearances. Look for pages between position 5 and 20 with no clicks.
+5. Fix those pages first. They are already close.
+
+### When do links not matter yet?
+
+When the page does not answer the question. A link brings attention to a page, and it cannot repair one. If your best page has no price, no date and no plain answer, spend the first week there.
+
+### Questions we get asked
+
+#### Do footer links help search rankings?
+
+Treat them as a credit, not a strategy. A footer repeated on every page of one website is still one website, and Google can tell a repeated footer from a sentence somebody chose to write.
+
+#### How many backlinks does a small business need?
+
+There is no number. Look at how many separate, relevant websites link to you and whether they link to a page that answers something. A few good ones are a real start.
+
+#### Is it all right to swap links with another company?
+
+One link each, between pages on the same subject, where the reader gains from both, is ordinary. Swapping links at scale only to raise rankings is against Google's spam policies.
+
 ## What Drifted Marketing built in 2026
 
 https://driftedmarketing.com/blog/what-drifted-built-in-2026/ · How we work · by Umer Tariq · published 2026-12-22
@@ -1586,13 +1651,22 @@ Read about it and ask for access at https://heyhousefly.com. Our studio software
 
 ## How to warm up a sending domain before cold outreach
 
-https://driftedmarketing.com/blog/how-to-warm-up-a-sending-domain/ · Performance media · by Umer Tariq · published 2026-10-30 · updated 2026-11-17
+https://driftedmarketing.com/blog/how-to-warm-up-a-sending-domain/ · Performance media · by Umer Tariq · published 2026-10-30 · updated 2026-12-22
 
 Why a brand-new domain cannot send cold email on its first day, what a warm-up actually does, and the slow, boring schedule that keeps a domain out of spam.
 
 A new domain has no reputation, and to an inbox provider no reputation looks a lot like bad reputation. Spammers register fresh domains every day, burn them in a week and move on. So when a domain registered on Monday sends a few hundred cold emails on Tuesday, it looks exactly like them. Warming up is the process of looking like something else.
 
 **The short version.** Warming up a sending domain means building its reputation slowly before cold outreach. Set SPF, DKIM and DMARC first, then send a small number of real, plain-text emails a day that get opened and answered, and raise the number gradually over several weeks. Rushing it is the most common way a new outreach domain ends up in spam.
+
+### How do you warm up an email domain, step by step?
+
+1. Buy a separate domain for outreach, so a mistake never touches your main address.
+2. Set up SPF, DKIM and DMARC, the three records that prove your mail is yours, and check that all three pass.
+3. In the first week, send a handful of plain emails a day to people you know who will reply.
+4. In weeks two and three, add a few more each day, with no links and no attachments.
+5. From week four, mix in the first small batch of cold emails while the warm ones continue.
+6. Raise the volume only while messages reach the inbox and people keep replying. If they slide into spam, go back a stage.
 
 ### Why does a new domain need warming at all?
 
@@ -1982,7 +2056,7 @@ When someone on staff has an hour a week and will keep doing it. Claiming and fi
 
 ## What a Shopify store costs in Pakistan
 
-https://driftedmarketing.com/blog/what-a-shopify-store-costs-in-pakistan/ · Performance media · by Umer Tariq · published 2026-10-28
+https://driftedmarketing.com/blog/what-a-shopify-store-costs-in-pakistan/ · Performance media · by Umer Tariq · published 2026-10-28 · updated 2026-12-22
 
 Every line item in a Pakistani Shopify store, which ones are fixed by Shopify and which ones a developer sets, and how to read a quote.
 
@@ -1992,7 +2066,15 @@ Ask three developers in Karachi what a Shopify store costs and you will get thre
 
 ### What does Shopify itself charge?
 
-A monthly plan fee, billed in US dollars to a card, with a cheaper rate if you pay for the year up front. The plans and prices are on Shopify's own pricing page, and Shopify adjusts them by country, so read that page from Pakistan rather than trusting a figure in an old blog post. Most small stores start on the lowest plan and only move up when staff accounts or reporting demand it.
+A monthly plan fee, billed in US dollars to a card, with a cheaper rate if you pay for the year up front. These are the prices on [Shopify's Pakistan pricing page](https://www.shopify.com/pk/pricing) on 22 December 2026. Shopify changes them, so check the page before you budget.
+
+| Shopify plan | Paid monthly | Paid yearly, per month | Made for |
+| --- | --- | --- | --- |
+| Basic | $25 | $19 | One person running the store |
+| Grow | $65 | $49 | A small team, up to five staff accounts |
+| Advanced | $399 | $299 | Selling in several countries, up to fifteen staff accounts |
+
+Shopify was also offering three days free and then $1 a month for three months on that date. Most small stores start on Basic and only move up when staff accounts or reporting demand it. The card is charged in dollars, so the cost in rupees moves with the exchange rate.
 
 ### How do payments work for a store in Pakistan?
 
@@ -2032,6 +2114,16 @@ We price a store build and its photography per project, under our Tailored tier,
 ### When is Shopify the wrong choice?
 
 When almost every sale closes in Instagram messages and is paid in cash at the door. A store then mostly serves as a catalogue, and a well-kept Instagram account with a clear order process may do the same job for less. Build the store when buyers want to check out without talking to anyone, or when the ads need a page to send people to.
+
+### Questions people ask about Shopify in Pakistan
+
+#### What are Shopify's monthly charges in Pakistan?
+
+On 22 December 2026 the Basic plan was $25 a month, or $19 a month paid yearly. Grow was $65 or $49, and Advanced was $399 or $299. Apps, the domain and payment fees are extra.
+
+#### Can I use Shopify Payments in Pakistan?
+
+No. A store in Pakistan connects a local payment gateway, takes cash on delivery, or does both. Shopify adds its own small fee to orders paid through an outside gateway.
 
 ## How a small agency runs AI agents safely: the human yes
 
@@ -4751,7 +4843,7 @@ https://driftedmarketing.com/blog/what-a-meta-ads-agency-costs/ · Performance m
 
 The three ways agencies charge for Meta ads, what each model quietly hides, and the market bands to measure any quote against.
 
-Nobody publishes this, which is the first thing worth noticing. Search for what a Meta ads agency costs and you will find a hundred pages that end in “it depends” and a contact form. It does depend. It also has bands, and the bands are knowable.
+Few agencies publish this, which is the first thing worth noticing. Search for what a Meta ads agency costs and most of the pages you find end in “it depends” and a contact form. It does depend. It also has bands, and the bands are knowable.
 
 **The short version.** Agencies charge one of three ways: a flat monthly fee, a percentage of your ad spend, or both. The market sits around 10 to 20 per cent of spend, or roughly $1,500 to $10,000 a month flat. Ours are published: $2,000 a month for one channel, such as Meta ads on one account, the full content and findability loop priced on the first call, or a tailored fee for paid media at scale. Ad spend is separate.
 
@@ -4825,6 +4917,20 @@ We do it that way for a self-interested reason as much as a moral one. A flat fe
 If your budget is a few hundred dollars a month, our fee will be larger than your media and you should not pay it. Learn the account yourself, or find a freelancer at an hourly rate. We would rather say that on a first call than take a retainer that cannot mathematically pay for itself.
 
 The same applies if the problem is not the ads. If your product has no margin, or your offer does not convert warm traffic, no fee model fixes it. Media multiplies whatever is already there, including a zero. Anyone who tells you otherwise is pricing hope, and hope is expensive at 15 per cent of spend.
+
+### Questions people ask about the cost
+
+#### How much does a Meta ads agency typically cost?
+
+Most charge a flat fee of roughly $1,500 to $10,000 a month, or 10 to 20 per cent of ad spend. The ad spend itself is always on top. Small budgets sit at the low end, and the percentage falls as the budget grows.
+
+#### What is a realistic monthly retainer for a direct-to-consumer brand?
+
+It follows the ad budget. Among agencies that publish prices, GrossiWeb in Atlanta charges $750 a month for spend up to $5,000 and $2,500 for spend up to $30,000, while Flighted in New York starts at $5,000 a month for brands spending $25,000 or more. Both figures were read on 22 December 2026 in Flighted's pricing guide.
+
+#### Is the ad spend included in the agency fee?
+
+Almost never. The fee pays the agency and the ad spend pays Meta. Keep the ad account and the card on it in your own name, so the spend is visible to you and stays yours if you leave.
 
 ## DM-first selling, explained
 
