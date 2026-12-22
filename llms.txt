@@ -202,6 +202,7 @@ A thirty-minute video call. You tell us what is not working; we tell you on the 
 
 ## Journal — written by Umer Tariq
 
+- [Audience saturation, week by week, in a real ad account](https://driftedmarketing.com/blog/audience-saturation-real-example/): Performance media, 2026-12-22. What audience saturation looks like week by week in a real Meta ads account, why the weekly report missed it, and the test to run before widening it.
 - [We have 57,490 backlinks. Almost none of them help](https://driftedmarketing.com/blog/what-57490-backlinks-did-for-our-search-traffic/): Performance media, 2026-12-22. Google counts 57,490 links to our site and nearly all are one footer. What the report showed, what we changed, and how to check your own links in minutes.
 - [What Drifted Marketing built in 2026](https://driftedmarketing.com/blog/what-drifted-built-in-2026/): How we work, 2026-12-22. Umer Tariq’s studio in its first year: auction software, a fashion marketplace app, museum films, the Housefly agent, its own CRM and two music films.
 - [Five things that broke at our agency in 2026, and the checks we run now](https://driftedmarketing.com/blog/what-broke-at-our-agency-in-2026/): How we work, 2026-12-22. A contact form that sent nothing, a domain that expired and a record that was wrong: what failed at Drifted, and a monthly check for your own website.

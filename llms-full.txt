@@ -435,6 +435,86 @@ One page per thing we sell, per kind of buyer, per Pakistan query and per decisi
 
 # The journal, in full — written by Umer Tariq
 
+## Audience saturation, week by week, in a real ad account
+
+https://driftedmarketing.com/blog/audience-saturation-real-example/ · Performance media · by Umer Tariq · published 2026-12-22
+
+One ad set at The Gallery found 13,816 new women in its first week and 1,013 in its fourth. It looked like the audience had run out. It had not.
+
+The Gallery sells baby gifts in Pakistan. In late October 2026 we set one of its Instagram ad sets to show only to women aged 25 to 44 with parenting and shopping interests, around Karachi, Lahore and Islamabad. Then we let it run for four weeks. This is what happened to the number of new people it could find.
+
+**The short version.** Audience saturation means your ads have reached most of the people they can find, so your money buys repeat views. To spot it, count new people each week, not total reach. Before you change the audience, give the same audience a fresh ad set with a new offer and new ads. In our case, with an easier goal as well, that reached about four times as many women for about the same money.
+
+### What does saturation look like week by week?
+
+| Week from | Women reached | New women | Views each | Views to date |
+| --- | --- | --- | --- | --- |
+| 29 October | 13,816 | 13,816 | 3.3 | 3.3 |
+| 5 November | 14,388 | 5,911 | 3.2 | 4.6 |
+| 12 November | 9,828 | 2,439 | 2.8 | 5.3 |
+| 19 November | 6,821 | 1,013 | 3.6 | 6.2 |
+
+We counted from 29 October, the first full day of those settings, so “new” means not reached since then. “Views to date” is the average each woman had seen by the end of that week. Now read the third column. By the fourth week, only about one woman in seven was new to this ad set. The rest were seeing us again. We had also cut the budget during that week, so we checked it against the money: each new woman cost nearly ten times what she had cost in the first week.
+
+### Why did the weekly report miss it?
+
+Because frequency, the average number of times each person sees your ads, starts again with every date range you pick. Looked at one week at a time, it stayed near three and seemed calm. Counted from the first day, it nearly doubled, from 3.3 to 6.2.
+
+The click rate did not warn us either. It rose, from 1.2% in the first week to 2.4% in the fourth. If we had been watching clicks, we would have called it a good month.
+
+### Had the audience really run out?
+
+No. On 16 November we started a second ad set with the same age, gender, interests and cities. Three things were different: it led with a sale on four-piece sets, it used new ads, and it asked Meta to find people who would start a conversation instead of people likely to buy in the chat.
+
+| Four weeks of each | First ad set | Second ad set |
+| --- | --- | --- |
+| Audience settings | Women 25 to 44, three cities | The same |
+| Offer | The usual range | Mostly 30% off four-piece sets |
+| Goal given to Meta | Purchases in chat | Conversations |
+| Money spent | The baseline | About 7% more |
+| Women reached | 23,179 | 96,738 |
+
+The people were there all along. The first ad set had used up the ones Meta was willing to show those ads to, for that goal, at that price. That is a much smaller group than the audience on the settings page.
+
+### What does this not prove?
+
+We changed three things at once, so we cannot say which one did the most. New ads alone may not be enough: we added three to the first ad set in its fourth week, and it still found few new women in those days. A chat goal is also easier to fill than a purchase goal, so part of the extra reach comes from asking for less. And reach is not sales. The Gallery closes many of its orders in messages, which Meta cannot fully see, so we make no claim here about which ad set sold more.
+
+### How do you check your own account?
+
+1. In Ads Manager, open one ad set and set the dates to its first week. Write down the reach.
+2. Keep the same start date and move the end date one week later. Write it down again.
+3. Subtract the first number from the second. That is how many new people the second week found.
+4. Repeat for every week. Do not add weekly reach together, because the same person is counted each time.
+5. Divide each week's spend by its new people. If that price keeps climbing, you are paying for repeats.
+
+### What should you change first?
+
+1. The ads and the offer together, in a new ad set, to the same people. It is the cheapest test, and it tells you whether the people or the message ran out.
+2. The goal, if you are asking for something rare such as a purchase and have few of them to learn from.
+3. The audience. Add a city, widen the age range or remove an interest.
+4. The budget, last. More money on a tired ad set buys more repeats.
+
+If the new ads stall as quickly as the old ones, the audience really is too small, and it is time to widen it. If your price per thousand views is the thing that moved, start with /blog/your-cost-per-thousand-went-up instead.
+
+### When is repetition fine?
+
+When it is on purpose. Ads to people who left something in a basket are meant to repeat, and a weekend sale can show the same ad several times without harm. A small town has a ceiling no ad will lift. Judge those by what they sell, not by how many new people they find.
+
+### Questions we get asked
+
+#### How do I know if my audience is saturated?
+
+Count the new people your ads reach each week from a fixed start date. If that number keeps falling while you spend about the same, the ad set is saturated. Then test new ads on the same audience before you decide the audience is.
+
+#### What frequency is too high?
+
+There is no single number. Ours looked steady at about three a week while the total since the start passed six. Always note the dates beside a frequency figure, and watch its direction.
+
+#### Is audience saturation the same as ad fatigue?
+
+No. Fatigue is people getting tired of one ad. Saturation is running out of new people to show ads to. They look alike in a report, and new ads to the same audience will tell you which one you have.
+
 ## We have 57,490 backlinks. Almost none of them help
 
 https://driftedmarketing.com/blog/what-57490-backlinks-did-for-our-search-traffic/ · Performance media · by Umer Tariq · published 2026-12-22
