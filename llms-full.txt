@@ -11,7 +11,7 @@ Drifted Marketing (also called Drifted) is a design-first studio founded in 2026
 - Name: Drifted Marketing (short name: Drifted). Legal entity: a sole proprietorship registered in Pakistan; there is no US company.
 - Founded: 2026, in Karachi, Pakistan. Founder: Umer Tariq, who sets the plan and signs off every number.
 - Studio: 111-C, Murtaza Commercial, DHA Phase 8, Karachi, Pakistan.
-- Team: one studio in Karachi, led by the founder: Umer Tariq (Founder), Zayan (Head of Operations), Aahan (Head of Creative), Hamza (Business Development), Sana (Creative Strategist), Maham (Art Director), Khizer (Video Editor), Raid (Outreach). Hours: Weekdays, replies within 24 hours.
+- Team: one studio in Karachi, led by the founder: Umer Tariq (Founder), Zayan (Head of Operations), Aahan (Head of Creative), Hamza (Business Development), Sana (Creative Strategist), Maham (Art Director), Khizer (Video Editor), Raid (Head of Sales). Hours: Weekdays, replies within 24 hours.
 - Serves: brands in the United States, the Netherlands, Australia and Pakistan.
 - Services: a design-first studio for brands, websites and apps, AI automations, Meta and Google ads, and films and content.
 - Service pages: [Meta ads](https://driftedmarketing.com/services/meta-ads/) · [Google ads](https://driftedmarketing.com/services/google-ads/) · [Short-form video](https://driftedmarketing.com/services/short-form-video/) · [Social content](https://driftedmarketing.com/services/social-content/) · [Email marketing](https://driftedmarketing.com/services/email-marketing/) · [Search visibility](https://driftedmarketing.com/services/search-visibility/) · [AI search](https://driftedmarketing.com/services/ai-search/) · [AI apps](https://driftedmarketing.com/services/ai-apps/) · [App development](https://driftedmarketing.com/services/app-development/) · [Website development](https://driftedmarketing.com/services/website-development/) · [Shopify stores](https://driftedmarketing.com/services/shopify-stores/) · [AI listing writer](https://driftedmarketing.com/services/ai-listing-writer/) · [Landing pages](https://driftedmarketing.com/services/landing-pages/) · [Brand identity](https://driftedmarketing.com/services/brand-identity/) · [Local search](https://driftedmarketing.com/services/local-seo/) · [Shopify search](https://driftedmarketing.com/services/shopify-seo/)
@@ -434,6 +434,373 @@ One page per thing we sell, per kind of buyer, per Pakistan query and per decisi
 - [Phoenix, Arizona](https://driftedmarketing.com/us/phoenix/): Yes. Phoenix home service companies, real estate firms and clinics can run marketing from a Karachi studio, and Arizona's fixed clock keeps the gap the same all year. Drifted starts from $2,000 a month for one of ads, content or search, chosen on the first call. Ad spend stays in your own Google or Meta account and is never a percentage.
 
 # The journal, in full — written by Umer Tariq
+
+## What Drifted Marketing built in 2026
+
+https://driftedmarketing.com/blog/what-drifted-built-in-2026/ · How we work · by Umer Tariq · published 2026-12-22
+
+Founder Umer Tariq on the studio's first year: the client work, our own software, two films that travelled, the side projects, and what comes next.
+
+Drifted Marketing is a design-first studio in Karachi, founded in 2026 by Umer Tariq. This is a plain account of what the studio made in its first year, for clients and for itself, with a link or an address for everything that is public.
+
+**The short version.** In 2026 Drifted Marketing built software for a militaria auction house, a marketplace app for pre-loved fashion, films for a Gettysburg museum and an AI listing writer for a Dutch shop. For itself it built Housefly, an AI operations agent, Drifted HQ, its own CRM, and a design studio.
+
+### What did Drifted build for clients?
+
+| Client | What we made | Read more |
+| --- | --- | --- |
+| Zoller | Software that writes auction catalogue entries from photographs, and an online shop | /work/zoller |
+| ehsaan | A marketplace app for pre-loved fashion in Pakistan, with its brand and launch | /work/ehsaan |
+| Gettysburg Museum of History | Short films from the collection, a campaign and search work | /work/gettysburg |
+| Oorlogsspullen | An AI listing writer for a Dutch shop | /work/oorlogsspullen |
+| The Gallery | Ads and creative for a Karachi gift shop that sells through messages | /work/gallery |
+
+New clients joined in the last months of the year, in fitness, education, hospitality and trading software. We name a client in public only after they say yes, so those stories will follow.
+
+### What did Drifted build for itself?
+
+- Housefly, the AI operations agent that helps run the studio. It drafts, remembers and chases, and waits for a person before it touches a client's account. Its page is /housefly.
+- Drifted HQ, our own CRM, where leads, tasks, client pages and finished work sit together. The story, faults included, is at /blog/why-we-built-our-own-crm.
+- Drifted Studio, the design desk where every film, page and poster begins. How it works is at /blog/inside-drifted-studio.
+- Kubrix, a design tool for architects, at kubrix.app, and Spekka, a frame configurator for eyewear brands, at spekka.app.
+
+### What travelled furthest?
+
+Two fan films by the founder, posted on his own Instagram account in December. The rebuild of the Californication video showed 70.8k views on 22 December 2026, and the short film set to Like a Stone showed 57.4k views. Neither is client work. How they were made, and how many versions were thrown away, is at /blog/how-we-made-two-ai-music-films.
+
+### What were the side projects?
+
+The team redesigned the website of a Karachi cinema that had not asked for it, as an unofficial concept. The walk-through is at /blog/nueplex-concept-redesigning-a-cinema-site. Side projects are where we try the thing a paying client should not have to pay us to learn.
+
+### What went wrong?
+
+Several things, and we wrote them down. Our contact form sent nothing from launch until late October, our domain expired without anyone noticing, and one homepage was rebuilt and rejected. The list, with a check for each, is at /blog/what-broke-at-our-agency-in-2026.
+
+### What kind of client is Drifted wrong for?
+
+A company that needs a large agency's headcount, a national television buy or somebody on site every day. We are a small studio, and we suit owners who want to speak to the people doing the work.
+
+### Questions we get asked
+
+#### Who founded Drifted Marketing?
+
+Umer Tariq founded Drifted Marketing in Karachi in 2026. He leads the studio, which designs and builds brands, websites, apps, ads and films.
+
+#### Is Drifted Marketing a marketing agency or a software company?
+
+It is a design-first studio that does both. The same team makes the ads and films that bring people in and the websites and apps they arrive at.
+
+#### What is the difference between Drifted, Drifted HQ and Housefly?
+
+Drifted Marketing is the company. Drifted HQ is the CRM it built for its own team. Housefly is the AI operations agent it built to help run the studio.
+
+## Five things that broke at our agency in 2026, and the checks we run now
+
+https://driftedmarketing.com/blog/what-broke-at-our-agency-in-2026/ · How we work · by Umer Tariq · published 2026-12-22
+
+A contact form that sent nothing, a domain that expired, and a record that said people had done no work. What happened, and the check that catches each one.
+
+Drifted was founded in 2026, and a first year breaks things. These five were ours, not a client's. We are publishing them because each one was silent, each one can happen to any small business with a website, and each one has a check that takes a few minutes.
+
+**The short version.** The failures that cost a small business most are the ones that look like success. Once a month, send yourself a message through your own contact form, look up when your domain renews, compare your records with what was really done, and open your live site on a phone that has never seen it.
+
+### Why did our contact form send nothing?
+
+From launch until 25 October 2026, the contact form on this website did not deliver a single message. Part of the trap was the form service. It answers that everything is fine even before the inbox has been activated, so checking that it responded proved nothing.
+
+Now the page thanks a visitor only when the service confirms it accepted the message. The check for you: fill in your own form today, from your phone, and wait for the email to arrive. The thank-you message is not evidence.
+
+### How does a business lose its own domain?
+
+By assuming somebody else is watching the date. Ours expired on 22 October 2026 and we noticed on 27 October. The website showed a parking page and email to our company addresses had stopped arriving. Renewing it took minutes. Not knowing took five days.
+
+Our own software now watches the renewal date. The check for you: find out who holds the login, when the domain renews and whether the card on file still works, then put the date in two people's calendars.
+
+### What happens when the record is wrong?
+
+For part of November our internal system showed no delivered work for people who had delivered plenty. A copying job was running far less often than it was set to. The software was blaming the team for its own fault.
+
+We now check the shared drive every ten minutes. The check for you: before you act on a report about a person, look at the work itself. The full story is in our piece on building our own CRM, at /blog/why-we-built-our-own-crm.
+
+### Can a redesign be finished and still be wrong?
+
+Yes. In November we rebuilt our homepage and the founder gave it three out of ten. It used the same colours and the same section shape from top to bottom, so nothing stood out. We also tried a version that announced the site was under construction, and put the playful one back the next day.
+
+The check for you: scroll your homepage quickly with the words blurred. If every section has the same shape, a visitor will remember none of them.
+
+### What if the film is well made and nobody likes it?
+
+Then it is not finished. One of our short films went through six versions, and the fourth was worse than the third in spite of having more work in it. We had improved the parts that were already good.
+
+The check for you: before you polish anything, ask someone who has not seen it where they stopped paying attention. Work on that part first.
+
+### What does the monthly check look like?
+
+| Check | How | Passes when |
+| --- | --- | --- |
+| Contact form | Send a message from a phone | The email arrives in the inbox you read |
+| Domain | Look up the renewal date | It is months away and two people know it |
+| Company email | Write to yourself from a personal address | It arrives, and not in junk |
+| Records | Compare one person's week with the system | The two agree |
+| Live site | Open it on a device that has never visited | You see the version you think is live |
+
+### Questions we get asked
+
+#### How do I know if my contact form is working?
+
+Send a real message through it from a phone on mobile data, then confirm the email reached the inbox you read every day. A thank-you page only proves that the page can say thank you.
+
+#### What happens to email when a domain expires?
+
+Mail to addresses on that domain can stop arriving, along with the website. Renewing usually brings both back, and it can take some hours to reach everyone.
+
+#### Why would an agency publish its own mistakes?
+
+Because every agency has them, and the useful difference is what was changed afterwards. Ask any agency you are considering for one of theirs. A clear answer tells you more than a portfolio.
+
+## The Nueplex concept: redesigning a cinema site nobody asked us to
+
+https://driftedmarketing.com/blog/nueplex-concept-redesigning-a-cinema-site/ · How we work · by Umer Tariq · published 2026-12-22
+
+An unofficial redesign of a Karachi cinema's website, from the front page to picking a seat, and why we spend studio time on brands that never hired us.
+
+In November 2026 our creative team redesigned the website of Nueplex, a cinema in Karachi. Nueplex did not ask for it. It is not a client, it had no part in the work, and nothing here is its official design. It is a studio concept, made to answer one question: what would booking a film feel like if the website were part of the evening out?
+
+**The short version.** A cinema website has one job that matters: get a person from wanting to see a film to holding a seat. Our concept lets people see the hall before they choose, compares the seat types plainly, and treats films that are coming soon as a reason to return.
+
+### What did we design?
+
+| Part | The idea |
+| --- | --- |
+| The front page | A dark projection space, so the films are the light in the room |
+| Seat picking | A hall you can look around in three dimensions before you choose a row |
+| Standard or Royal | The two seat types side by side, so the difference in price has a reason |
+| Coming soon | A page called The Slate, for films that have not opened |
+| The menu | Food as part of the booking, not a surprise at the counter |
+| Walk-ins | Short films that take you from the door to the seat |
+
+### What can any cinema or venue take from it?
+
+- Show the view from the seat. People are buying a place in a room, and most booking pages show them a grid of squares.
+- Explain the expensive ticket beside the ordinary one. A higher price with no reason next to it reads as a trick.
+- Give the films that are not out yet a page of their own. It is the only part of a cinema site worth visiting when you have no plans.
+- Keep the whole booking on the phone. That is where the group chat is deciding what to watch.
+
+### Why work on brands that never hired us?
+
+Because client work is judged by what the client needs, and that is correct. A concept has no brief to hide behind. If it is dull, that is our fault. It is also how a young studio shows the size of problem it can handle, without pretending that somebody hired it to.
+
+The concept belongs to a series the team calls Destroying the Brands. The name is louder than the intent. We pick companies we use ourselves, and redesign the part that annoys us as customers.
+
+### What are the rules for an honest concept?
+
+1. Say it is unofficial at the top, not in the small print.
+2. Never list the brand as a client.
+3. Never claim a result. A concept has not sold a ticket.
+4. Criticise the design and leave the people who made it alone. You do not know what they were told to do.
+5. Take it down if the brand asks.
+
+### When is a concept the wrong thing to show?
+
+When you need proof that a studio can deliver under pressure, look at paid work. A concept shows taste and ambition. It cannot show how anyone behaves in week six, when the budget is spent and the payment page is broken.
+
+### Questions we get asked
+
+#### Is Nueplex a client of Drifted Marketing?
+
+No. The Nueplex redesign is an unofficial concept by Drifted Marketing. The cinema did not commission it, approve it or pay for it.
+
+#### What makes a good cinema website?
+
+Showtimes on the first screen, a seat picker that shows the real view, honest prices for each seat type and a booking that finishes on a phone. Anything decorative comes after those.
+
+## Inside Drifted Studio: how we stop AI design from looking the same
+
+https://driftedmarketing.com/blog/inside-drifted-studio/ · How we work · by Umer Tariq · published 2026-12-22
+
+Our design desk has logged nearly three hundred jobs since October 2026. The rules that keep them from repeating, and what we never let AI make.
+
+Drifted Studio is the design desk inside Drifted Marketing. Films, websites, pitch pages, posters, app screens and email signatures all start there. People bring the brief, the taste and the final yes. AI helps with drafts, frames and builds. We opened it on 25 October 2026, after noticing that everything our AI tools made had started to look alike.
+
+**The short version.** AI design looks the same when it starts from the same defaults and nobody records what was used last time. We keep a log of every job, retire a visual idea after using it, commit to one direction instead of three safe ones, and have the work attacked before a person approves it.
+
+### Why does AI design look the same?
+
+Because it is asked to. A tool given a long rulebook and no memory will return the average of everything that obeys the rules. Ours was working inside thousands of words of instructions written for other jobs, from a brand sheet that had stopped changing. The results were correct and forgettable.
+
+We moved design into its own room with a short set of fixed points: two colours, one mark, one name. Everything else is open on every job, including the typeface, the layout, the movement and the world it is set in.
+
+### How does a job run?
+
+1. Study first. What does the reader already know, and what have they seen too often?
+2. Commit to one direction and give it a name. Three options usually means nobody has decided.
+3. Have the idea attacked by an outside critic before anything is built, then again when there is a cut to look at.
+4. Build it, and check it on a phone as well as a desktop.
+5. Show it to a person with the authority to say no.
+6. Log the verdict, the reason, and the moves that are now retired.
+
+### What does the log record?
+
+The direction, the typefaces, the colours, the signature moves and the verdict in the reviewer's own words. A move that has been used is rested. An endless fall through a picture inside a picture was the opening of one film, so it cannot open the next. A shop counter covered in till receipts carried one portfolio, so it is off the table for the one after.
+
+The rejections are the most valuable part. A folder of approved work tells you what one person liked once. A list of rejections with reasons tells you where the edge is.
+
+### What do we never let AI make?
+
+- A team member who does not exist.
+- A client, a client result or a customer quote.
+- A photograph of a client's product that was never taken.
+- A number. Figures come from a cleared list, with their source, or they are left out.
+
+When an image in our own work is generated, our practice is to label it: made, not shot. A reader should not have to guess.
+
+### When is this the wrong way to work?
+
+When consistency is the job. A shop that needs the same product card made two hundred times needs a template and a careful operator, not a new idea each time. We would build the template and leave it alone.
+
+### Questions we get asked
+
+#### Is the design work at Drifted made by AI?
+
+It is made by people using AI. A person sets the brief, picks the direction and gives the final yes. AI speeds up the drafts and the building, which leaves more time for rejecting things.
+
+#### How do you stop AI design looking generic?
+
+Start from a real object or a real story, commit to one direction, and keep a list of what you have already used. Most generic work comes from skipping the third step.
+
+#### Who approves the creative work at Drifted?
+
+Aahan, our Head of Creative. One person holds that decision, so the team knows whose yes counts.
+
+## Why we built our own CRM, and what we got wrong
+
+https://driftedmarketing.com/blog/why-we-built-our-own-crm/ · AI product · by Umer Tariq · published 2026-12-22
+
+Drifted HQ runs our leads, tasks, client work and team in one place. How it works, the mistake that hid finished work, and when you should buy one instead.
+
+Drifted HQ is the customer relationship system our studio runs on. We started it on 15 October 2026 because our leads lived in a spreadsheet, our tasks lived in chat, our files lived in a shared drive, and answering a simple question meant opening all three. On 22 November we moved the pipeline out of the spreadsheet and froze the sheet.
+
+**The short version.** Build your own CRM only when the way you work is the thing worth keeping, and someone will look after the software every week. We built ours because no product joined sales, creative work and proof of delivery in one place. If you mainly need contacts and reminders, buy one.
+
+### What does Drifted HQ do?
+
+| Part | What it does | The rule behind it |
+| --- | --- | --- |
+| Leads and pipeline | Every lead moves through named stages, from new to paid | One owner per lead |
+| Tasks | Each task has an owner, a date and a reviewer | Done needs a link someone else can open |
+| Deliverables | Finished files are picked up from the shared drive and recorded | If it is not recorded, it is not finished |
+| Client pages | A client sees their own work and can ask for something | The page is built by copying what they may see, never by hiding the rest |
+| Calls | Call notes attach themselves to the right lead | The record should not depend on memory |
+| Sign-in | Invitation only, with a fingerprint or face check | No shared team password |
+
+### What did we get wrong?
+
+The worst fault was quiet. In November the system said people had delivered nothing on days when they had finished several pieces. The work was on the drive. The job that copied it across was meant to run every hour, and the service that ran it was starting it about twice a day. For a while the record was unfair to the people doing the work, and a record people cannot trust is worse than none.
+
+We fixed it by checking the drive every ten minutes and starting the copy as soon as something changes. The wider lesson was to test the record against reality: pick a person, look at what they actually made, and see whether the software agrees.
+
+The second fault was size. Because adding a page was easy, we added about fifty. Nobody needs fifty pages to do a job. In December the instruction became to cut to between five and twenty features that earn their place, and to ask of every new idea which of those it belongs to.
+
+### How does it stay up to date without a developer on call?
+
+1. Every change is proposed separately, with tests.
+2. Something other than its author has to review and approve it.
+3. Every database change arrives with a second file that undoes it. Without that file, nothing runs.
+4. Approved changes are built, put live, and then read back from the live site to prove they are there.
+5. If any step fails, the previous version goes back and the founder gets one message.
+
+The fourth step matters most. Plenty of systems report success when the upload finishes. Ours reports success when the live page shows the new version.
+
+### Should a small business build or buy a CRM?
+
+| Buy one if | Build one if |
+| --- | --- |
+| You need contacts, notes, reminders and a pipeline | Your process joins things no product joins |
+| Nobody will own the software after launch | Someone will look after it every week |
+| You are still working out how you sell | Your way of working is settled and written down |
+| You need it this week | You can run the old way beside the new one for a month |
+
+Most businesses that ask us about a custom CRM should buy one, and we say so on the first call. A good middle route is to buy the ordinary part and build only the piece that is truly yours.
+
+### Questions we get asked
+
+#### Can I buy Drifted HQ?
+
+No. It is our internal system and it is shaped around how our studio works. We do build custom apps for clients, starting from their process and not from ours.
+
+#### What is the first thing to build in a custom CRM?
+
+The rule for what counts as done. Once finished work needs proof that another person can open, reports, handovers and client updates become much easier to trust.
+
+#### How do you move a team off a spreadsheet?
+
+Import it once, freeze it, and make the new system the only place that counts from that day. Two live records will disagree within a week, and people will believe whichever one suits them.
+
+## How we made two AI music films, and what the rejected versions taught us
+
+https://driftedmarketing.com/blog/how-we-made-two-ai-music-films/ · Films and content · by Umer Tariq · published 2026-12-22
+
+One fan film passed 70,000 views on Instagram and the other passed 57,000. Here is how both were built, including the versions that scored nothing.
+
+In December 2026 our founder posted two fan films on his own Instagram account. One rebuilds the video for Californication by the Red Hot Chili Peppers. The other is a short film set to Like a Stone by Audioslave. On 22 December 2026 the first showed 70.8k views and the second 57.4k views.
+
+**The short version.** To make an AI music film worth watching, start from the song's structure, not from a pile of generated pictures. Map the beats, choose one idea that carries the whole film, make far more stills than you need, animate only the good ones, and cut on the drum. Expect to throw away most versions.
+
+### Why did the first version fail?
+
+The early cut of Californication was a montage of good-looking AI stills. Our own score for it was zero out of ten. Every frame was attractive and none of them had a reason to follow the one before. That is the usual fault in AI video: people judge the pictures, and a film is the order of the pictures.
+
+The next cut scored seven. The change was structural. The original music video became the spine, in sync with the song, and on the beat each moment swapped into another world: anime, comic ink, a whale in a subway. The swaps came faster until the new footage took over. A viewer who knew the video always knew where they were, so the strange parts had something to be strange against.
+
+### How many versions did the second film take?
+
+Six. The scores below are the ones in our studio log, given by the founder, who is not a generous marker of his own work.
+
+| Version | The idea | What happened |
+| --- | --- | --- |
+| One | An empty house on a dead freeway, no people | Judged one per cent complete. Atmosphere without an event. |
+| Two | A night drive built in 3D software | Lost badly to the first film. The simple 3D shapes looked like simple 3D shapes. |
+| Three | Photographic stills, each one animated | Eight out of ten. People and places came back. |
+| Four | New opening, new ending, no repeated shots | Four out of ten. Too dark, and the opening was weak. |
+| Five | A rolling boulder tying every scene together | Rejected. The first eleven seconds were the worst idea of the six. |
+| Six | One man looking for someone through every kind of picture | Built from 91 stills the founder picked by hand, 86 seconds long. |
+
+Version four is the useful row. It had more work in it than version three and it was worse. Polish went into the parts that were already fine, and the opening, which decides whether anyone sees the rest, was left weak.
+
+### What is the process, step by step?
+
+1. Study the listeners. Before the Like a Stone film we read 1,179 comments under the official video, to learn what people think about when they hear it: a parent, a long drive, someone waiting alone.
+2. Map the song. The track runs at 108 beats a minute, so every cut has a place it wants to land.
+3. Write one sentence that explains the film. If the sentence is a mood, keep going.
+4. Make many stills and have one person choose. Taste is a decision, and committees average it out.
+5. Animate the chosen stills. We ran a free video model on our own computer for most of the movement.
+6. Cut on the drum. In version five, 97 in every 100 measured cuts landed within a twentieth of a second of the hit. The version was still rejected, which is worth remembering.
+7. Watch the first three seconds on a phone, then decide whether the film deserves the rest.
+
+### What goes wrong with AI video clips?
+
+- Faces and bodies drift after about a second. An astronaut turned into a boy. A whale's tail became a fin. Use the early frames and cut before the change.
+- Everything arrives at the same intensity. Without a quiet section, a loud section is only noise.
+- Pictures get chosen because they are impressive, not because they belong.
+- The ending is a logo card. People leave the moment they recognise one.
+
+### Would we make one of these for a brand?
+
+Not like this. These are fan films, made for the love of the songs. They are not commissioned by, or connected to, either band, and the music belongs to its owners. An advert needs a track you have licensed and footage you have the right to use. What carries over to paid work is the method: one idea, a beat map, a ruthless choice of frames and a strong opening.
+
+### Questions we get asked
+
+#### Can AI make a whole music video by itself?
+
+It can make clips. It does not decide what the film is about, which clips belong together or when a version should be thrown away. In our two films those decisions took longer than the generating.
+
+#### Do you need expensive software to make an AI music film?
+
+No. Most of the movement in our second film came from a free model running on a desktop computer. The cost was time, and the patience to reject finished work.
+
+#### Do high view counts bring clients?
+
+Not by themselves. Views show that strangers stopped to watch. A sale needs an offer, a page and a reply, so we count views and enquiries separately and never present one as the other.
 
 ## How to market a US small business on a small budget
 
