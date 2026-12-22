@@ -4747,7 +4747,7 @@ Above it, with margin that survives the arithmetic above and a real appetite to 
 
 ## What a Meta ads agency actually costs
 
-https://driftedmarketing.com/blog/what-a-meta-ads-agency-costs/ · Performance media · by Umer Tariq · published 2026-09-04 · updated 2026-10-22
+https://driftedmarketing.com/blog/what-a-meta-ads-agency-costs/ · Performance media · by Umer Tariq · published 2026-09-04 · updated 2026-12-22
 
 The three ways agencies charge for Meta ads, what each model quietly hides, and the market bands to measure any quote against.
 
@@ -4774,6 +4774,10 @@ Read that last column again. The model is not an accounting detail. It decides w
 A flat fee is the cleanest of the three, and it hides one thing: scope. Because the number does not move, everything the agency wants to protect has to live in the words around it. Two agencies can quote $4,000 a month where one includes ten new pieces of creative and the other includes none, and the quotes will look the same in a spreadsheet.
 
 The second thing it hides is attention. A flat fee that is comfortable for the agency at a low workload is comfortable for the agency when it stops working on you. This is why the fee has to be attached to a number and a reporting rhythm, not to a list of activities. Activities can be performed without moving anything.
+
+For retainer ranges by ad spend tier, see [Flighted's Meta ads agency pricing guide](https://www.flighted.co/blog/meta-ads-agency-cost-and-retainer-pricing-explained).
+
+> “A flat retainer should spell out what's included: how many new ads you get each month, whether landing pages are covered, and who actually runs the account day to day. If a quote doesn't list those, ask before you sign.” Peter Czepiga, Founder of Flighted
 
 ### What does a percentage of ad spend hide?
 
