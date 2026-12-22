@@ -439,7 +439,7 @@ One page per thing we sell, per kind of buyer, per Pakistan query and per decisi
 
 https://driftedmarketing.com/blog/what-drifted-built-in-2026/ · How we work · by Umer Tariq · published 2026-12-22
 
-Founder Umer Tariq on the studio's first year: the client work, our own software, two films that travelled, the side projects, and what comes next.
+Founder Umer Tariq on the studio's first year: the client work, our own software, two films, the side projects, and what comes next.
 
 Drifted Marketing is a design-first studio in Karachi, founded in 2026 by Umer Tariq. This is a plain account of what the studio made in its first year, for clients and for itself, with a link or an address for everything that is public.
 
@@ -464,9 +464,9 @@ New clients joined in the last months of the year, in fitness, education, hospit
 - Drifted Studio, the design desk where every film, page and poster begins. How it works is at /blog/inside-drifted-studio.
 - Kubrix, a design tool for architects, at kubrix.app, and Spekka, a frame configurator for eyewear brands, at spekka.app.
 
-### What travelled furthest?
+### Which films were seen most?
 
-Two fan films by the founder, posted on his own Instagram account in December. The rebuild of the Californication video showed 70.8k views on 22 December 2026, and the short film set to Like a Stone showed 57.4k views. Neither is client work. How they were made, and how many versions were thrown away, is at /blog/how-we-made-two-ai-music-films.
+Two fan films by the founder, posted on his own Instagram account in December. The rebuild of the Californication video showed 70.8k views on 22 December 2026, and the short film set to Like a Stone showed 57.4k views. Both posts were boosted, so these counts include paid reach. Neither is client work. How they were made, and how many versions were thrown away, is at /blog/how-we-made-two-ai-music-films.
 
 ### What were the side projects?
 
@@ -742,7 +742,7 @@ https://driftedmarketing.com/blog/how-we-made-two-ai-music-films/ · Films and c
 
 One fan film passed 70,000 views on Instagram and the other passed 57,000. Here is how both were built, including the versions that scored nothing.
 
-In December 2026 our founder posted two fan films on his own Instagram account. One rebuilds the video for Californication by the Red Hot Chili Peppers. The other is a short film set to Like a Stone by Audioslave. On 22 December 2026 the first showed 70.8k views and the second 57.4k views.
+In December 2026 our founder posted two fan films on his own Instagram account. One rebuilds the video for Californication by the Red Hot Chili Peppers. The other is a short film set to Like a Stone by Audioslave. On 22 December 2026 the first showed 70.8k views and the second 57.4k views. Both posts were boosted, so these counts include paid reach.
 
 **The short version.** To make an AI music film worth watching, start from the song's structure, not from a pile of generated pictures. Map the beats, choose one idea that carries the whole film, make far more stills than you need, animate only the good ones, and cut on the drum. Expect to throw away most versions.
 
@@ -800,7 +800,7 @@ No. Most of the movement in our second film came from a free model running on a 
 
 #### Do high view counts bring clients?
 
-Not by themselves. Views show that strangers stopped to watch. A sale needs an offer, a page and a reply, so we count views and enquiries separately and never present one as the other.
+Not by themselves. Views show a post was seen, and boosting buys some of them. A sale needs an offer, a page and a reply, so we count views and enquiries separately and never present one as the other.
 
 ## How to market a US small business on a small budget
 
