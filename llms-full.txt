@@ -406,7 +406,7 @@ One page per thing we sell, per kind of buyer, per Pakistan query and per decisi
 - [Media buying](https://driftedmarketing.com/glossary/media-buying/): Media buying is the work of placing and managing paid advertising on platforms such as Meta, Google and TikTok: choosing audiences, setting budgets and bids, structuring campaigns, reading results and moving money toward what works. It is separate from making the ads themselves, though agencies usually sell the two together.
 - [Learning phase](https://driftedmarketing.com/glossary/learning-phase/): The learning phase is the period after an ad set launches or is significantly edited, while Meta's delivery system is still working out which people are likely to take the chosen action. Results are unstable and usually more expensive during it, and Ads Manager labels the ad set Learning until delivery settles.
 - [Conversions interface](https://driftedmarketing.com/glossary/conversions-interface/): The conversions interface, which Meta calls the Conversions API, sends purchase, lead and sign-up events from a store's own server straight to the ad platform, instead of relying only on a tracking script in the visitor's browser. Because browsers and phones block many scripts, it recovers sales the platform would otherwise never see.
-- [Landing-page view](https://driftedmarketing.com/glossary/landing-page-view/): A landing page view is counted when someone who tapped an ad actually reaches the destination page and it loads far enough for the tracking script to fire. A link click counts only the tap. The gap between the two numbers is the visitors lost to a slow or broken page, every one of them paid for.
+- [Landing-page view](https://driftedmarketing.com/glossary/landing-page-view/): A landing page view is counted when someone who tapped an ad actually reaches the destination page and it loads far enough for the tracking script to fire. A link click counts only the tap. The gap is people lost on the way, plus taps on ads that open a chat instead.
 - [Retainer versus percentage of spend](https://driftedmarketing.com/glossary/retainer-versus-percentage-of-spend/): Retainer versus percentage of spend names the two common ways an advertising agency is paid. A flat retainer is a fixed monthly fee for an agreed scope; a percentage of spend charges a share of whatever the client spends on ads. The choice decides whether the agency profits from results or from a bigger budget.
 - [Hook](https://driftedmarketing.com/glossary/hook/): A hook is the opening of a video, ad or post, usually the first second or two on screen and the first line of text, whose only job is to stop the scroll and earn the next few seconds. On a feed nobody chose to watch, so everything that follows depends on it.
 - [Call to action](https://driftedmarketing.com/glossary/call-to-action/): A call to action is the instruction that tells a reader or viewer the one thing to do next, such as buy, book a call, send a message or sign up, usually as a button, a link or a closing line. It connects the attention a page or ad earned to the result the campaign is measured on.
@@ -434,6 +434,88 @@ One page per thing we sell, per kind of buyer, per Pakistan query and per decisi
 - [Phoenix, Arizona](https://driftedmarketing.com/us/phoenix/): Yes. Phoenix home service companies, real estate firms and clinics can run marketing from a Karachi studio, and Arizona's fixed clock keeps the gap the same all year. Drifted starts from $2,000 a month for one of ads, content or search, chosen on the first call. Ad spend stays in your own Google or Meta account and is never a percentage.
 
 # The journal, in full — written by Umer Tariq
+
+## Why are landing page views so much lower than link clicks?
+
+https://driftedmarketing.com/blog/landing-page-views-lower-than-link-clicks/ · Performance media · by Umer Tariq · published 2026-12-22
+
+The Gallery’s ad account showed 38,458 link clicks and 13,402 landing page views. It looked as if two in three visitors had vanished. Most of them were never sent to the website.
+
+A link click is counted when someone taps the link in your ad. A landing page view is counted when your page then loads and Meta’s tracking code runs on it. The second number is almost always smaller. The question is how much smaller it should be, and what the missing people tell you.
+
+**The short version.** Before you blame your website, check where the clicks were going. Meta also counts a tap that opens a chat as a link click. Compare landing page views with outbound clicks instead, and only for ads that send people to your site. In our account that turned a figure of about a third into nearly nine in ten, just by counting the right clicks.
+
+### What did the account show?
+
+The Gallery sells baby gifts in Pakistan. Some of its ads open the website, and others open an Instagram chat. These are the totals from 1 June to 21 December 2026.
+
+| Ads | Link clicks | Outbound clicks | Page views |
+| --- | --- | --- | --- |
+| Whole account | 38,458 | 13,822 | 13,402 |
+| Eight website campaigns | 12,350 | 12,009 | 10,739 |
+| Two largest chat campaigns | 18,620 | 69 | 1,171 |
+
+Look at the top row alone and only 35% of link clicks became page views. Anyone would call the web developer. Now look at the last row. Those two campaigns made nearly half of all the link clicks, and only 69 of them left Instagram or Facebook. The rest were people doing what the ad asked, which was to start a chat.
+
+### What is an outbound click?
+
+It is a click that takes someone away from Meta’s own apps. [Meta reports outbound clicks separately](https://www.facebook.com/business/help/186560398499760) from link clicks, and that number is the fairer one to hold against page views, because both are about people going to your website.
+
+One oddity in the table is worth explaining. The chat campaigns show more page views than outbound clicks. The likely reason is that some people saw the ad, opened the shop’s profile and went to the website from there. Meta can credit the ad with that visit even though nobody clicked out of the ad itself.
+
+### How big a gap is normal?
+
+We can only tell you ours. Across the eight website campaigns, 89 of every 100 outbound clicks became a page view. Month by month it stayed between 85 and 91. We would look into a sudden fall from your own usual level before we worried about anybody else’s average.
+
+The missing 11 are not all lost customers. Some tapped by accident, some left before the page appeared, and some block tracking, so they arrived and were never counted. Meta’s report cannot tell you which is which.
+
+### Where were the real losses?
+
+| Website campaigns only | Outbound clicks | Became page views |
+| --- | --- | --- |
+| iPhone | 5,426 | 94% |
+| Android phones | 6,520 | 85% |
+| Instagram feed | 4,471 | 92% |
+| Facebook feed | 3,456 | 87% |
+| Ads inside other apps | 181 | 44% |
+
+Two things stand out. Android phones lost more than twice the share that iPhones did, and most of these clicks came from Android. Slower phones and weaker connections are a fair guess, but this report does not prove it. The next step is to open the page on an ordinary Android phone using mobile data.
+
+The other is the last row. Meta can also show your ads inside other companies’ apps and games, which it calls Audience Network. More than half of those clicks never became a page view. It was a small number of clicks for us, but it is the first place we would look in any account.
+
+### Does asking Meta for page views fix it?
+
+It did not for us. One small campaign in this account was set to find landing page views, and 77% of its clicks became one. The campaigns set to find purchases did better, at 89%. That small campaign had only 348 clicks, so treat it as a hint. If you sell online and have enough orders for Meta to learn from, ask for purchases.
+
+### How do you check your own account?
+
+1. In Ads Manager, customize the columns and add link clicks, outbound clicks and landing page views.
+2. Set aside every campaign that opens a chat, a call or a form. They are not trying to send anyone to your site.
+3. For what is left, divide landing page views by outbound clicks.
+4. Use the breakdown menu to split that by device, and then by placement.
+5. Write the figure down each month, so you will notice when it falls.
+
+### What should you fix first?
+
+1. If the figure is close to zero, check the link and the tracking code before anything else. One of them is probably broken.
+2. If it fell suddenly, ask what changed on the website that week. A new pop-up, a new theme or a moved tracking code can all do it.
+3. If only one phone type is low, test the page on that phone.
+4. If only one placement is low, look at what it costs you and whether anybody from it buys. Then decide if it stays.
+5. If the figure is steady and people still do not buy, loading is not the problem. Start with /blog/landing-pages-that-convert instead.
+
+### Questions we get asked
+
+#### Why do I have link clicks but no landing page views?
+
+Either the ad opens a chat, a call or a form instead of your website, or Meta’s tracking code is not running on the page. Check where the ad sends people first, because that takes a minute.
+
+#### Can landing page views be higher than outbound clicks?
+
+Yes. It happened in our chat campaigns. People can see an ad, go to the profile and visit the website from there, and the ad can still be credited with the page view.
+
+#### Which number should my agency report?
+
+For ads that send people to a website, landing page views and what those people bought. For ads that open a chat, chats started and orders confirmed. Link clicks on their own do not tell you whether either one happened.
 
 ## Audience saturation, week by week, in a real ad account
 
