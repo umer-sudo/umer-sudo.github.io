@@ -1,0 +1,95 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Those aren't stars · sample by Drifted</title><meta name="robots" content="noindex,nofollow"><meta property="og:title" content="Those aren't stars · sample by Drifted"><meta property="og:description" content="A sample page made by Drifted. Not a real business."><meta property="og:image" content="https://driftedmarketing.com/samples/shots/11-w2.jpg"><script src="../offer.js"></script><script src="../src/kit.js"></script><link rel="stylesheet" href="../src/kit.css">
+<style>
+@font-face{font-family:Roof;src:url(../src/img/b-font-roof.woff2);font-weight:900}
+@font-face{font-family:Fig;src:url(../src/fonts/Figtree.woff2);font-weight:300 900}
+body{background:#060b18;color:#fff;font:500 19px/1.45 Fig,sans-serif}
+h1,h2{font-family:Roof;font-weight:900;text-transform:uppercase;line-height:.84;letter-spacing:-.012em}
+a{color:inherit}
+.attic{position:relative;height:calc(100svh - 33px);min-height:600px;max-height:1100px;overflow:hidden;background:#050915}
+.room{position:absolute;inset:0;overflow:hidden}
+.room img{position:absolute;max-width:none}
+#warm{opacity:0;filter:sepia(.75) saturate(2.1) brightness(2.5) hue-rotate(-12deg);transition:opacity 1.6s}
+.lit #warm{opacity:1}.lit #dark{opacity:0;transition:opacity 1.6s}
+.shade{position:absolute;inset:0;background:#02050d;opacity:0;transition:opacity .5s;pointer-events:none}
+.attic canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;mix-blend-mode:screen}
+.foot{position:absolute;inset:auto 0 0;height:46%;background:linear-gradient(#04081300,#040813e6 62%,#040813);pointer-events:none}
+.hole{position:absolute;width:60px;height:60px;margin:-30px 0 0 -30px;border:0;background:none;padding:0;border-radius:50%;cursor:pointer}
+.hole:focus-visible{outline-color:#ffd000}
+.hole i{position:absolute;left:50%;top:50%;width:38px;height:30px;margin:-15px 0 0 -19px;opacity:0;transform:scale(1.7);background:linear-gradient(150deg,#8d97a6,#4c5666 55%,#6d7787);border-radius:2px;box-shadow:0 3px 6px #000a}
+.hole i:before{content:"";position:absolute;inset:4px;background:radial-gradient(circle at 2px 2px,#10151f 1.6px,#0000 2px) 0 0/27px 19px}
+.hole[disabled]{pointer-events:none}.hole[disabled] i{opacity:1;transform:rotate(var(--r));transition:transform .12s cubic-bezier(.5,0,1,1)}
+.top{position:absolute;z-index:3;left:clamp(18px,3vw,46px);right:clamp(18px,3vw,46px);top:18px;display:flex;justify-content:space-between;align-items:center;gap:16px;pointer-events:none}
+.top p{font:900 clamp(24px,2vw,32px)/1 Roof;text-transform:uppercase;text-shadow:0 1px 12px #000}
+.top a{pointer-events:auto;background:#ffd000;color:#0a0f1c;font-weight:800;text-decoration:none;padding:15px 20px;border-radius:3px;white-space:nowrap}.top a:hover{background:#ffe04d}
+.say{position:absolute;z-index:3;left:clamp(18px,3vw,46px);right:clamp(18px,3vw,46px);bottom:clamp(18px,2.4vw,34px);pointer-events:none}
+.say h1{font-size:min(12.4vw,27svh);color:#ffd000;white-space:nowrap}
+.say div{display:flex;gap:20px;align-items:center;justify-content:space-between;margin-top:14px}
+.say p{font-size:clamp(18px,1.5vw,22px);max-width:36em;font-weight:600}
+.say button{pointer-events:auto;border:2px solid #fff;background:#060b18;color:#fff;font-weight:800;padding:13px 18px;border-radius:3px;flex:none}.say button:hover{background:#fff;color:#060b18}
+.hit{animation:hit .16s}@keyframes hit{40%{transform:translateY(5px)}}
+.ground{background:#ffd000;color:#0a0f1c;padding:clamp(56px,7vw,110px) clamp(18px,3vw,46px)}
+.ground h2{font-size:clamp(76px,15.4vw,270px)}
+.ground>p{font-size:clamp(19px,1.8vw,26px);max-width:33em;font-weight:600;margin:20px 0 clamp(34px,4vw,60px)}
+.ground dl{display:grid;grid-template-columns:repeat(6,1fr);gap:clamp(24px,3vw,44px) clamp(20px,3vw,48px)}
+.ground dl div{grid-column:span 2;border-top:5px solid;padding-top:14px}.ground dl div:nth-child(n+4){grid-column:span 3}
+.ground dt{font:900 clamp(34px,3.6vw,60px)/.9 Roof;text-transform:uppercase}.ground dd{margin:10px 0 0;font-weight:600}
+.hat{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:#5e6b70;align-items:end}
+.hat img{width:100%;height:min(1060px,112vh);object-fit:cover;object-position:50% 20%}
+.hat div{padding:clamp(30px,4vw,70px)}.hat h2{font-size:clamp(60px,8.6vw,150px)}.hat p{margin-top:20px;font-size:21px;font-weight:600;max-width:24em}
+.ask{background:#10182b;padding:clamp(56px,7vw,110px) 0 clamp(56px,7vw,100px);overflow:hidden}
+.ask h2,.ask>p,.end{padding:0 clamp(18px,3vw,46px)}.ask h2{font-size:clamp(66px,10.6vw,184px)}.ask>p{font-size:20px;margin:16px 0 34px;max-width:34em}
+.slope{display:grid;grid-template-columns:repeat(3,1fr);gap:0 5px;filter:drop-shadow(0 14px 14px #0007)}
+.slope button{border:0;min-height:142px;padding:46px 14px 18px;margin-top:-26px;position:relative;text-align:left;color:#fff;font:900 clamp(26px,2.7vw,46px)/1.16 Roof;text-transform:uppercase;background:linear-gradient(#0009,#0000 40%),url(../src/img/b-shingle.jpg) var(--x) 0/760px;box-shadow:0 5px 0 #05080f}
+.slope button:nth-child(1),.slope button:nth-child(2),.slope button:nth-child(3){z-index:1}.slope button:nth-child(4),.slope button:nth-child(5){z-index:2}.slope button:nth-child(n+6){z-index:3}
+.slope button span{background:#0b1120;padding:3px 8px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.slope button:hover span{background:#33415f}.slope button[aria-pressed=true]{background:#ffd000;color:#0a0f1c}.slope button[aria-pressed=true] span{background:none;padding-left:0}
+.end{display:grid;grid-template-columns:minmax(0,1.6fr) auto;gap:22px;align-items:center;margin-top:36px}
+.end p{font-size:clamp(20px,1.9vw,27px);line-height:1.35;font-weight:600}
+.send{background:#ffd000;color:#0a0f1c;text-decoration:none;font-weight:800;font-size:20px;padding:20px 30px;border-radius:3px;text-align:center}.send:hover{background:#ffe04d}.send[aria-disabled=true]{background:#3a4663;color:#dfe5f3}
+@media(max-width:800px){.say h1{white-space:normal;font-size:27vw}.say div{display:block}.say button{margin-top:14px}.foot{height:62%}
+.ground dl{grid-template-columns:1fr}.ground dl div,.ground dl div:nth-child(n+4){grid-column:auto}.hat{grid-template-columns:1fr}.hat img{height:118vw}.slope{grid-template-columns:repeat(2,1fr)}.slope button:nth-child(n){z-index:auto}.slope button{min-height:136px}.end{grid-template-columns:1fr}}
+</style></head>
+<body data-trade="roofers" data-ask="Nobody looks up until it drips. Give them a reason to.">
+<main>
+<section class="attic" id="attic">
+ <div class="room" id="room"><img id="dark" src="../src/img/b-attic.jpg" alt="A dark attic: rafters, a brick chimney, a rocking horse and an old trunk. Light comes through the roof in small points."><img id="warm" src="../src/img/b-attic.jpg" alt=""><div class="shade" id="shade"></div><canvas id="cv"></canvas><div class="foot"></div><div id="holes"></div></div>
+ <div class="top"><p data-name="Your roofing name"></p><a href="#ask">Get us up there</a></div>
+ <div class="say"><h1 id="h">Those aren't stars.</h1><div><p id="p" aria-live="polite">That's your roof, from the inside. Tap each light and it gets covered from the top.</p><button type="button" id="all">Cover them all</button></div></div>
+</section>
+<section class="ground"><h2>Stay off the ladder</h2><p>You can tell most of it from the driveway, with dry feet and a cup of coffee.</p>
+ <dl><div><dt>Grit in the gutter</dt><dd>Black sand at the bottom of the downspout is the top layer of your shingles leaving.</dd></div><div><dt>Curled edges</dt><dd>Squint along the roof in low sun. Flat is good. A row of little lips means wind can get under.</dd></div><div><dt>One dark patch</dt><dd>If it stays dark a day after the rain, water has moved in underneath.</dd></div><div><dt>A line that sags</dt><dd>The ridge should be as straight as the day it was built. A dip is a phone call today.</dd></div><div><dt>Metal pulling away</dt><dd>Look where the chimney meets the roof. Most leaks start at a join like that one.</dd></div></dl></section>
+<section class="hat"><img src="../src/img/b-p-roof.jpg" alt="A family house in the rain wearing a giant yellow rain hat instead of a roof" loading="lazy" width="1400" height="1744"><div><h2>We would have used shingles</h2><p>But we understand the thinking. Send us a photo from the street and we'll tell you if it can wait till spring.</p></div></section>
+<section class="ask" id="ask"><h2>What did it leave you?</h2><p>Tap every one that's true. Then send it to us as a text.</p><div class="slope" id="slope"></div><div class="end"><p id="note" aria-live="polite">Nothing picked yet.</p><a class="send" id="send" aria-disabled="true">Text this to the roofer</a></div></section>
+</main>
+<script>
+var $=function(i){return document.getElementById(i)},at=$('attic'),cv=$('cv'),x=cv.getContext('2d'),IW=2400,IH=1355,W,H,c,left=0,done=false,D=devicePixelRatio>1?1.5:1;
+
+var P=[[905,150,1.3],[640,330,1],[1010,300,.8],[760,455,1.15],[1400,215,1.1],[1590,160,.9],[1330,330,.7],[1010,470,.65],[1385,455,.6],[380,250,1.2],[470,520,.9],[190,690,1],[1840,300,1.3],[1960,520,.9],[2150,250,1],[2250,560,1.1]];
+var L=P.map(function(p,i){var b=document.createElement('button');b.type='button';b.className='hole';b.setAttribute('aria-label','Light through the roof. Cover this hole.');b.innerHTML='<i></i>';b.style.setProperty('--r',(i*47%30-15)+'deg');$('holes').appendChild(b);var o={b:b,x:p[0],y:p[1],s:p[2],on:true,a:1,t:i*.37%1,off:false};b.onclick=function(){nail(o)};return o});
+function size(){W=at.clientWidth;H=at.clientHeight;cv.width=W*D;cv.height=H*D;x.setTransform(D,0,0,D,0,0);c=KIT.cover(W,H,IW,IH,.5,W<800?0:.35);
+ if(W<800){c=KIT.cover(W,H*.74,IW,IH,.46,0)}
+ ['dark','warm'].forEach(function(i){$(i).style.cssText='left:'+c.x+'px;top:'+c.y+'px;width:'+c.w+'px;height:'+c.h+'px'});
+ L.forEach(function(o){o.px=c.x+o.x*c.s;o.py=c.y+o.y*c.s;o.off=o.px<26||o.px>W-26||o.py<92;o.b.hidden=o.off;o.b.style.left=o.px+'px';o.b.style.top=o.py+'px'});count()}
+function count(){left=L.filter(function(o){return o.on&&!o.off}).length;var n=L.filter(function(o){return !o.off}).length;$('shade').style.opacity=done?0:(1-left/n)*.62;return left}
+function nail(o){if(!o.on)return;o.on=false;o.b.disabled=true;var r=$('room');if(!KIT.rm){r.classList.remove('hit');void r.offsetWidth;r.classList.add('hit')}
+ var n=count();$('p').textContent=n?(n==1?'One left. Now it\'s nearly dark, which is what you want.':n+' to go. It gets darker as it gets better.'):'';if(!n)finish()}
+function finish(){done=true;clearInterval(T);T=0;setTimeout(function(){$('h').textContent='Now it\'s a roof.';$('p').textContent='Dry boards, dry horse. You can turn the light on and keep things up here again.';$('all').textContent='Do it again';$('shade').style.opacity=0;at.classList.add('lit')},KIT.rm?0:900)}
+var T=0;
+$('all').onclick=function(){if(done){done=false;at.classList.remove('lit');L.forEach(function(o){o.on=true;o.b.disabled=false});$('h').textContent='Those aren\'t stars.';$('p').textContent='That\'s your roof, from the inside. Tap each light and it gets covered from the top.';$('all').textContent='Cover them all';count();return}
+ if(T)return;T=setInterval(function(){var o=L.find(function(o){return o.on&&!o.off});if(o)nail(o);else{clearInterval(T);T=0}},KIT.rm?60:230)};
+
+var t0=0;function draw(t){var dt=Math.min(.05,(t-t0)/1000||0);t0=t;x.clearRect(0,0,W,H);var sc=Math.max(.62,Math.min(1.15,c.s*1.5));
+ L.forEach(function(o){o.a+=((o.on?1:0)-o.a)*Math.min(1,dt*14);if(o.off||o.a<.01)return;var X=o.px,Y=o.py,r=3.2*o.s*sc,len=(c.y+c.h*.86-Y),dx=len*.17,f=KIT.rm?1:.93+.07*Math.sin(t/900+o.x);
+  var g=x.createLinearGradient(X,Y,X+dx,Y+len);g.addColorStop(0,'rgba(205,225,255,'+.42*o.a*f+')');g.addColorStop(.35,'rgba(170,200,255,'+.13*o.a*f+')');g.addColorStop(1,'rgba(150,185,255,0)');x.fillStyle=g;x.beginPath();x.moveTo(X-r*.8,Y);x.lineTo(X+r*.8,Y);x.lineTo(X+dx+r*7,Y+len);x.lineTo(X+dx-r*7,Y+len);x.fill();
+  x.save();x.translate(X+dx,Y+len);x.scale(1,.28);g=x.createRadialGradient(0,0,0,0,0,r*13);g.addColorStop(0,'rgba(190,212,255,'+.34*o.a+')');g.addColorStop(1,'rgba(190,212,255,0)');x.fillStyle=g;x.beginPath();x.arc(0,0,r*13,0,7);x.fill();x.restore();
+  g=x.createRadialGradient(X,Y,0,X,Y,r*7);g.addColorStop(0,'rgba(225,238,255,'+.8*o.a+')');g.addColorStop(.25,'rgba(160,195,255,'+.28*o.a+')');g.addColorStop(1,'rgba(120,160,255,0)');x.fillStyle=g;x.beginPath();x.arc(X,Y,r*7,0,7);x.fill();
+  x.fillStyle='rgba(255,255,255,'+o.a+')';x.beginPath();x.moveTo(X-r*1.2,Y-r*.4);x.lineTo(X+r*.1,Y-r*1.05);x.lineTo(X+r*1.25,Y-r*.2);x.lineTo(X+r*.5,Y+r);x.lineTo(X-r*.7,Y+r*.8);x.fill();
+  if(o.on&&!KIT.rm){o.t+=dt/(1.5+o.s);if(o.t>1)o.t=0;var q=o.t*2.2;if(q<1){var y=Y+len*q*q;x.fillStyle='rgba(210,228,255,.75)';x.fillRect(X-.8,y,1.6,5+16*q)}else if(q<1.5){var k=(q-1)*2;x.strokeStyle='rgba(200,220,255,'+.55*(1-k)+')';x.lineWidth=1.3;x.beginPath();x.ellipse(X,Y+len,4+22*k,1.4+6*k,0,0,7);x.stroke()}}});
+ requestAnimationFrame(draw)}
+addEventListener('resize',size);size();requestAnimationFrame(draw);
+var J=[['Shingles in the yard','there are shingles in the yard'],['A stain on the ceiling','there\'s a stain on the ceiling'],['A drip I can hear','I can hear a drip'],['A gutter hanging off','a gutter is hanging off'],['Daylight in the attic','I can see daylight in the attic'],['Nothing. It\'s just old','the roof is just old']],on=[];
+J.forEach(function(j,i){var b=document.createElement('button');b.type='button';b.innerHTML='<span></span>';b.firstChild.textContent=j[0];b.style.setProperty('--x',-i*173+'px');b.setAttribute('aria-pressed',false);b.onclick=function(){var k=on.indexOf(i);k<0?on.push(i):on.splice(k,1);b.setAttribute('aria-pressed',k<0);msg()};$('slope').appendChild(b)});
+function msg(){var s=$('send');if(!on.length){$('note').textContent='Nothing picked yet.';s.setAttribute('aria-disabled',true);s.removeAttribute('href');return}var l=on.slice().sort().map(function(i){return J[i][1]}),t='Hi, could you look at my roof? '+(function(z){return z[0].toUpperCase()+z.slice(1)})(l.length>1?l.slice(0,-1).join(', ')+' and '+l[l.length-1]:l[0])+'. I can send a photo from the street.';$('note').textContent=t;s.href=KIT.text(t);s.setAttribute('aria-disabled',false)}
+window.SHOW=function(){L.filter(function(o){return !o.off}).forEach(function(o,i){if(i%3==1)nail(o)})};
+</script></body></html>

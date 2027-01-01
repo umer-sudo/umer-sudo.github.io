@@ -1,0 +1,81 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Mow this · sample by Drifted</title><meta name="robots" content="noindex,nofollow"><meta property="og:title" content="Mow this · sample by Drifted"><meta property="og:description" content="A sample page made by Drifted. Not a real business."><meta property="og:image" content="https://driftedmarketing.com/samples/shots/01-w2.jpg"><script src="../offer.js"></script><script src="../src/kit.js"></script><link rel="stylesheet" href="../src/kit.css">
+<style>
+@font-face{font-family:Any;src:url(../src/fonts/Anybody.woff2);font-weight:100 900;font-stretch:50% 150%}
+body{background:#fff;color:#12200d;font:500 18px/1.45 Any,sans-serif;font-stretch:88%}
+h1,h2{font-weight:900;font-stretch:150%;line-height:.86;letter-spacing:-.04em;text-transform:none}
+a{color:inherit}
+.yard{position:relative;height:calc(100svh - 33px);min-height:600px;overflow:hidden;background:#59614a}
+.yard canvas,.yard .after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%}
+.yard canvas{touch-action:pan-y;cursor:none}
+.head{position:absolute;z-index:3;left:clamp(18px,3vw,46px);right:clamp(18px,3vw,46px);top:18px;display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:19px;color:#fff;text-shadow:0 1px 8px #0008;pointer-events:none}
+.head a{pointer-events:auto;background:#ff6a13;color:#1b0b00;text-shadow:none;text-decoration:none;padding:14px 20px;border-radius:99px;font-size:17px}.head a:hover{background:#ff8236}
+.yard h1{position:absolute;z-index:2;left:clamp(14px,2.6vw,40px);right:0;top:104px;font-size:clamp(64px,11.2vw,200px);color:#fff;pointer-events:none;white-space:nowrap}
+.mower{position:absolute;z-index:4;left:0;top:0;width:clamp(120px,14vw,220px);pointer-events:none;will-change:transform;transform-origin:50% 22%;filter:drop-shadow(0 18px 14px #0007)}
+.ctl{position:absolute;z-index:5;left:clamp(18px,3vw,46px);bottom:clamp(18px,2.4vw,34px);display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.ctl p{background:#fff;padding:14px 18px;border-radius:14px;max-width:25em;font-size:17px}
+.ctl button{background:#12200d;color:#fff;border:0;border-radius:99px;padding:15px 22px;font-weight:700}.ctl button:hover{background:#2c4a21}.ctl button:active{transform:scale(.97)}
+.months{background:#b9e06a;padding:clamp(60px,8vw,120px) clamp(18px,3vw,46px)}
+.months h2{font-size:clamp(40px,7vw,116px);max-width:9em}
+.strip{display:grid;grid-template-columns:repeat(12,1fr);margin:clamp(30px,4vw,56px) 0 0;height:clamp(150px,19vw,280px);align-items:end;gap:3px}
+.strip button{border:0;height:var(--h);background:repeating-linear-gradient(90deg,#2f6b1e 0 50%,#3c8027 50% 100%);background-size:16px;color:#fff;font-weight:800;font-size:clamp(12px,1.4vw,20px);padding:0 0 10px;display:flex;align-items:flex-end;justify-content:center;border-radius:6px 6px 0 0;transition:height .5s cubic-bezier(.2,.9,.3,1.2),background-color .2s}
+.strip button[aria-pressed=true]{background:#ff6a13;color:#1b0b00}.strip button:hover{filter:brightness(1.14)}
+.job{background:#12200d;color:#fff;padding:clamp(24px,3vw,44px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:24px;align-items:baseline;min-height:180px}
+.job b{font-size:clamp(34px,4.6vw,72px);font-weight:900;font-stretch:150%;line-height:.9;letter-spacing:-.04em}.job p{font-size:clamp(18px,1.7vw,25px);line-height:1.35}
+.street{position:relative;background:#d8c39a}.street img{width:100%;height:min(1100px,118vh);object-fit:cover;object-position:50% 40%}
+.street h2{position:absolute;left:clamp(18px,3vw,46px);bottom:clamp(24px,4vw,60px);font-size:clamp(40px,6.6vw,112px);color:#fff;max-width:7.4em;text-shadow:0 2px 30px #000a,0 0 6px #0006}
+.ask{padding:clamp(60px,8vw,130px) clamp(18px,3vw,46px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(30px,6vw,100px)}
+.ask h2{font-size:clamp(42px,6vw,100px)}.ask .l p{margin-top:22px;max-width:26em}
+.plot{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:#5a7f37;padding:4px}
+.plot button{border:0;background:#7fb04a;min-height:clamp(92px,10vw,148px);font-weight:800;font-size:clamp(16px,1.6vw,23px);line-height:1.05;padding:12px;text-align:left;display:flex;align-items:flex-end;transition:background .2s}
+.plot button:hover{background:#94c65b}.plot button[aria-pressed=true]{background:#ff6a13;color:#1b0b00}
+.plot .wide{grid-column:span 2}
+.note{margin-top:18px;border:3px solid #12200d;padding:20px;font-size:19px;min-height:104px}
+.send{display:inline-block;margin-top:14px;background:#12200d;color:#fff;text-decoration:none;font-weight:700;padding:17px 26px;border-radius:99px}.send:hover{background:#2c4a21}.send[aria-disabled=true]{opacity:.45}
+@media(max-width:800px){.yard h1{font-size:23.5vw;white-space:normal;line-height:.8;top:98px}.ctl{right:18px}.ctl p{font-size:16px}.job,.ask{grid-template-columns:1fr}.strip{gap:2px}.strip button span{writing-mode:vertical-rl;transform:rotate(180deg);font-size:15px}.street img{height:128vw;object-position:50% 50%}}
+</style></head>
+<body data-trade="a landscaper or garden designer" data-ask="Your last job is your best ad. Let people mow it.">
+<main>
+<section class="yard" id="yard"><img class="after" src="../src/img/garden-after.jpg" alt="The finished yard: striped lawn, stone path, deep borders in flower and a cedar pergola">
+ <canvas id="cv" aria-label="The same yard before, overgrown. Drag to mow it away."></canvas>
+ <div class="head"><span data-name="Your landscaping name"></span><a href="#ask" style="white-space:nowrap">Book a visit</a></div>
+ <h1>Mow this.</h1><img class="mower" id="mower" src="../src/img/mower.webp" alt="">
+ <div class="ctl"><p id="hint">Drag across the weeds. That's the yard we were given. The one we left is underneath.</p><button type="button" id="auto">Mow it for me</button></div></section>
+
+<section class="months"><h2>What your yard wants <span id="when">this month</span></h2><div class="strip" id="strip"></div><div class="job" aria-live="polite"><b id="mn"></b><p id="mj"></p></div></section>
+
+<section class="street"><img src="../src/img/p-garden.jpg" alt="A street from above: every yard is scorched brown except one, green and striped" loading="lazy" width="1606" height="2000"><h2>Guess who gets asked for our number.</h2></section>
+
+<section class="ask" id="ask"><div class="l"><h2>Tap what bothers you</h2><p>We walk the yard with you first, then send one price for all of it. You can cross things off it.</p></div>
+ <div><div class="plot" id="plot"></div><p class="note" id="note" aria-live="polite">Nothing picked yet. Start with whatever you see from the kitchen window.</p><a class="send" id="send" aria-disabled="true">Text this to us</a></div></section>
+</main>
+<script>
+var $=function(i){return document.getElementById(i)},yard=$('yard'),cv=$('cv'),x=cv.getContext('2d'),m=$('mower'),im=new Image(),W,H,last=null,ang=0,P={x:0,y:0},done=false,busy=false,grid,bits=[],used=false;
+im.src='../src/img/garden-before.jpg';
+function size(){W=yard.clientWidth;H=yard.clientHeight;cv.width=W;cv.height=H;grid=new Uint8Array(20*12);x.globalCompositeOperation='source-over';if(done)return;var c=KIT.cover(W,H,im.naturalWidth,im.naturalHeight,.5,1);x.drawImage(im,c.x,c.y,c.w,c.h)}
+function put(px,py,a){P.x=px;P.y=py;m.style.transform='translate('+(px-m.offsetWidth/2)+'px,'+(py-m.offsetHeight*.22)+'px) rotate('+a+'rad)'}
+function cut(px,py){if(done)return;var w=Math.max(120,W*.115);if(!last)last={x:px,y:py};var dx=px-last.x,dy=py-last.y;
+ if(Math.hypot(dx,dy)>5){var t=Math.atan2(dy,dx)+Math.PI/2,d=Math.atan2(Math.sin(t-ang),Math.cos(t-ang));ang+=d*.35;
+ x.globalCompositeOperation='destination-out';x.lineWidth=w;x.lineCap='square';x.lineJoin='round';x.beginPath();x.moveTo(last.x,last.y);x.lineTo(px,py);x.stroke();
+ for(var gx=0;gx<20;gx++)for(var gy=0;gy<12;gy++)if(Math.abs((gx+.5)*W/20-px)<w*.55&&Math.abs((gy+.5)*H/12-py)<w*.55)grid[gy*20+gx]=1;
+ last={x:px,y:py};var n=0;grid.forEach(function(v){n+=v});if(n>150)finish()}
+ put(px,py,ang)}
+function finish(){if(done)return;done=true;cv.style.transition='opacity .9s';cv.style.opacity=0;setTimeout(function(){m.style.transition='transform 1.2s cubic-bezier(.6,0,.3,1)';put(W*.5,H+m.offsetHeight*.4,0)},300);$('hint').textContent='Done. Now picture yours.';$('auto').textContent='Grow it back';busy=false}
+function reset(){done=false;last=null;used=true;m.style.transition='none';cv.style.transition='none';cv.style.opacity=1;size();put(W*.5,H*.55,0);$('hint').textContent='Drag across the weeds. The finished yard is underneath.';$('auto').textContent='Mow it for me'}
+function run(pts,spd,end){if(busy)return;busy=true;last=null;var i=0,p=pts[0].slice();(function f(){if(!busy)return;var t=pts[i+1];if(!t){busy=false;last=null;end&&end();return}var d=Math.hypot(t[0]-p[0],t[1]-p[1]);if(d<=spd){p=t.slice();i++}else{p[0]+=(t[0]-p[0])/d*spd;p[1]+=(t[1]-p[1])/d*spd}cut(p[0],p[1]);if(done){busy=false;return}requestAnimationFrame(f)})()}
+function at(e){var r=cv.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]}
+cv.addEventListener('pointerdown',function(e){busy=false;used=true;last=null;var p=at(e);cut(p[0],p[1])});
+cv.addEventListener('pointermove',function(e){if(busy&&used)return;if(e.pointerType==='mouse'||e.buttons){busy=false;used=true;var p=at(e);cut(p[0],p[1])}});
+cv.addEventListener('pointerleave',function(){last=null});
+$('auto').onclick=function(){if(done)return reset();busy=false;used=true;var w=Math.max(120,W*.115)*.95,a=[],k=0;for(var y=H+40;y>-20;y-=w,k++){a.push(k%2?[W+40,y]:[-40,y],k%2?[-40,y]:[W+40,y])}setTimeout(function(){run(a,Math.max(26,W/34))},20)};
+im.onload=function(){size();var y0=W<800?H*.62:H*.72;put(-60,y0,Math.PI/2);if(KIT.rm){put(W*.5,y0,0);return}ang=Math.PI/2;run([[-80,y0],[W*.62,y0],[W*.72,y0-W*.03]],W/90)};
+var rw=innerWidth;addEventListener('resize',function(){if(innerWidth!==rw){rw=innerWidth;if(!done)last=null;size()}});
+
+var M=[['January',34,'Prune bare trees while you can see their shape. Sharpen every blade you own.'],['February',38,'Order plants before everyone else does. Cut ornamental grasses to the ground.'],['March',52,'Edge the beds and feed the soil, before the weeds get the same idea.'],['April',74,'First cut, blades set high. Seed the thin patches while nights are cool.'],['May',96,'Everything grows at once. Mulch now and you\'ll water far less in July.'],['June',100,'Weekly cuts. Take off a third of the height, never more.'],['July',84,'Water deep, early and seldom. Let the grass run a little long.'],['August',70,'Walk it at dusk and write down what looked tired. That\'s the fall list.'],['September',88,'The best planting month most people miss. Warm soil, soft rain.'],['October',72,'Leaves off the lawn, bulbs in the ground.'],['November',48,'Drain the hoses and shut the irrigation down before the first hard freeze.'],['December',34,'Hang lights on what\'s already there. Plan the patio while it\'s cold.']];
+M.forEach(function(a,i){var b=document.createElement('button');b.type='button';b.style.setProperty('--h',a[1]+'%');b.innerHTML='<span></span>';b.firstChild.textContent=a[0].slice(0,3);b.setAttribute('aria-label',a[0]);b.onclick=function(){mon(i)};$('strip').appendChild(b)});
+function mon(i){[].forEach.call($('strip').children,function(b,j){b.setAttribute('aria-pressed',i===j)});$('mn').textContent=M[i][0];$('mj').textContent=M[i][2];$('when').textContent=i===new Date().getMonth()?'this month':'in '+M[i][0]}mon(new Date().getMonth());
+var J=['The big tree','The fence line','Drainage','Lawn','Flower beds','The patio','Front yard','Everything, honestly'],on=[];
+J.forEach(function(t,i){var b=document.createElement('button');b.type='button';b.textContent=t;if(i===7)b.className='wide';b.setAttribute('aria-pressed',false);b.onclick=function(){var k=on.indexOf(t);k<0?on.push(t):on.splice(k,1);b.setAttribute('aria-pressed',k<0);msg()};$('plot').appendChild(b)});
+function msg(){var s=$('send');if(!on.length){$('note').textContent='Nothing picked yet. Start with whatever you see from the kitchen window.';s.setAttribute('aria-disabled',true);s.removeAttribute('href');return}var l=on.map(function(t){return t==='Everything, honestly'?'everything, honestly':t.toLowerCase()}),t='Hi, could you come and look at my yard? It\'s '+(l.length>1?l.slice(0,-1).join(', ')+' and '+l[l.length-1]:l[0])+'. When are you nearby?';$('note').textContent=t;s.href=KIT.text(t);s.setAttribute('aria-disabled',false)}
+window.SHOW=function(){busy=false;used=true;last=null;var y=H*.8;[[-60,y],[W*.78,y],[W*.78,y-W*.105],[W*.12,y-W*.105]].forEach(function(p,i,a){if(!i)return;var q=a[i-1];for(var k=0;k<=30;k++)cut(q[0]+(p[0]-q[0])*k/30,q[1]+(p[1]-q[1])*k/30)})};
+</script></body></html>

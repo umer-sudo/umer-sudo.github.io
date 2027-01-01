@@ -1,0 +1,71 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Which one's the fridge? · sample by Drifted</title><meta name="robots" content="noindex,nofollow"><meta property="og:title" content="Which one's the fridge? · sample by Drifted"><meta property="og:description" content="A sample page made by Drifted. Not a real business."><meta property="og:image" content="https://driftedmarketing.com/samples/shots/14-w2.jpg"><script src="../offer.js"></script><script src="../src/kit.js"></script><link rel="stylesheet" href="../src/kit.css">
+<style>
+@font-face{font-family:Mark;src:url(../src/img/b-font-marker.woff2)}
+@font-face{font-family:Schib;src:url(../src/fonts/Schibsted.woff2);font-weight:400 900}
+body{background:#0c0a0b;color:#fff;font:500 19px/1.45 Schib,sans-serif}
+h1,h2{font-family:Mark;font-weight:400;line-height:.98;letter-spacing:-.02em}
+.base{height:calc(100svh - 33px);min-height:640px;max-height:1080px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.32fr);background:#0c0a0b;overflow:hidden}
+.box{position:relative;background:#66727a;display:grid;place-items:center;overflow:hidden}
+.pan{position:relative;width:min(100%,calc(100svh - 33px));aspect-ratio:1;background:url(../src/img/b-panel.jpg) 0 0/100% 100%}
+.pan button{position:absolute;width:44%;height:15%;border:0;background:none;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.pan button i{position:absolute;top:6%;height:88%;width:44.5%;background:url(../src/img/b-panel.jpg);background-size:510% 757%;transition:transform .09s}
+.pan button.l i{right:3%}.pan button.r i{left:3%}
+.pan button b{position:absolute;top:8%;height:84%;width:58%;background:#ecdfb8;color:#181310;font:400 clamp(16px,1.75vw,27px)/.98 Mark;display:grid;place-items:center;text-align:center;padding:2px 6px;clip-path:polygon(0 4%,3% 20%,0 38%,3% 58%,0 80%,2% 98%,98% 100%,100% 78%,97% 60%,100% 40%,97% 22%,99% 0);transition:background .2s}
+.pan button.l b{left:-3%;transform:rotate(-1.6deg)}.pan button.r b{right:-3%;transform:rotate(1.3deg)}.pan button:hover b{background:#fff3cc}.pan button.ok b{background:#ffd84a}
+.pan button.off i{transform:scaleX(-1)}
+.right{display:flex;flex-direction:column;min-width:0}
+.den{position:relative;aspect-ratio:2400/1355;max-height:68%;overflow:hidden;background:#000}.den img,.den i{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}.den i{background:url(../src/img/b-den-off.jpg) 50% 30%/cover;opacity:0;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
+.say{flex:1;padding:clamp(14px,1.8vw,28px) clamp(18px,2.4vw,40px) clamp(18px,2vw,30px);display:flex;flex-direction:column;justify-content:center;gap:12px}
+.say h1{font-size:min(6.1vw,12.5svh);color:#ffd84a;text-wrap:balance}.say p{font-size:clamp(18px,1.5vw,22px);font-weight:600;min-height:2.9em;max-width:30em}
+.name{position:absolute;z-index:3;left:clamp(18px,1.8vw,28px);top:18px;background:#ffd84a;color:#181310;font-weight:800;font-size:clamp(18px,1.35vw,22px);line-height:1.1;padding:8px 12px;max-width:12em}
+.call{background:#c9d0d3;color:#14181a;padding:clamp(60px,7vw,110px) clamp(18px,3vw,50px)}
+.call h2{font-size:clamp(50px,7.6vw,132px);max-width:9em}
+.call ul{list-style:none;margin:44px 0 0;padding:0;display:flex;flex-direction:column;gap:20px;align-items:flex-start}
+.call li{display:grid;grid-template-columns:auto minmax(0,20em);gap:12px 30px;align-items:center;font-weight:600;font-size:clamp(18px,1.5vw,22px)}.call li:nth-child(even){margin-left:clamp(0px,14vw,240px)}
+.call li b{background:#fff0c0;font:400 clamp(28px,3.9vw,68px)/1 Mark;padding:.24em .5em .3em;clip-path:polygon(0 3%,1% 22%,0 44%,1.4% 66%,0 98%,99% 100%,100% 74%,98.8% 50%,100% 26%,99.2% 0)}.call li:nth-child(odd) b{transform:rotate(-1.2deg)}.call li:nth-child(even) b{transform:rotate(.8deg);background:#ffd84a}
+.plug{position:relative;background:#0d1a35;height:min(1150px,124vh);overflow:hidden}.plug img{width:100%;height:100%;object-fit:cover;object-position:50% 52%}.plug:after{content:"";position:absolute;inset:auto 0 0;height:46%;background:linear-gradient(#0a142a00,#0a142aee)}
+.plug h2{position:absolute;z-index:2;left:clamp(18px,3vw,50px);right:18px;bottom:.4em;font-size:clamp(58px,9.4vw,164px)}
+.ask{background:#ffd84a;color:#181310;padding:clamp(60px,7vw,110px) clamp(18px,3vw,50px)}.ask h2{font-size:clamp(54px,8.6vw,150px)}
+#sw{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-top:44px;background:#fffdf4;border-radius:14px;box-shadow:0 10px 0 #b9920a;padding:26px 12px}
+#sw button{border:0;border-right:2px solid #d9d2b8;background:none;color:#181310;padding:4px 12px;display:flex;flex-direction:column;align-items:center;gap:18px;font-weight:700;font-size:19px;line-height:1.2;text-align:center}#sw button:last-child{border:0}
+#sw i{display:block;width:74px;height:128px;border-radius:8px;background:linear-gradient(#fff 0 48%,#c9c2aa 50%,#e9e3cf);box-shadow:inset 0 0 0 3px #a79f86,0 3px 0 #8c856e}#sw button:hover i{filter:brightness(.95)}#sw button[aria-pressed=true] i{background:linear-gradient(#c9c2aa,#ddd6c0 48%,#ff5a2c 50%,#ff7a3c);box-shadow:inset 0 0 0 3px #181310}
+.end{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:22px;align-items:center;margin-top:44px}.end p{font-size:clamp(21px,1.9vw,28px);line-height:1.32;font-weight:600}
+.send{background:#181310;color:#fff;text-decoration:none;font-weight:800;font-size:20px;padding:21px 28px;border-radius:6px;text-align:center}.send:hover{background:#45382f}.send[aria-disabled=true]{background:#c9a627;color:#181310}
+@media(max-width:800px){.base{display:flex;flex-direction:column-reverse;height:auto;min-height:0;max-height:none}.box{height:calc(106vw)}.pan{width:112%;margin:0 -6%}.say{min-height:166px;padding-bottom:14px}.say h1{font-size:10.6vw}.say p{min-height:2.8em}.den{max-height:none;flex:none}.den img,.den i{object-position:50% 50%;background-position:50% 50%}.name{top:auto;bottom:10px}.pan button b{font-size:16.5px;width:62%;padding:2px 12px}
+.call li{grid-template-columns:1fr}.call li:nth-child(even){margin-left:0}.call li b{justify-self:start}#sw{grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 0}#sw button:nth-child(3){border:0}.end{grid-template-columns:1fr}.plug{height:135vw}}
+@media(max-width:800px){.say h1{min-height:1.96em}.say p{min-height:4.4em}}
+</style></head>
+<body data-trade="electricians" data-ask="Nobody can read the label on that panel. Make sure they can read your name.">
+<main>
+<section class="base"><div class="box"><div class="pan" id="pan"></div></div>
+ <div class="right"><div class="den" id="den"><p class="name" data-name="Your electric name"></p><img src="../src/img/b-den-on.jpg" alt="A dark basement den: aquarium, lava lamp, neon flamingo, television, jukebox, a glowing reindeer, an open fridge and a string of colored bulbs, all lit"></div>
+ <div class="say"><h1 id="h">Which one's the fridge?</h1><p id="p" aria-live="polite">Flip a breaker and see what goes dark. Don't trust the labels. Nobody knows who wrote them.</p></div></div>
+</section>
+<section class="call"><h2>Don't look that one up</h2><ul><li><b>The outlet is warm</b><span>Stop using it. That heat is coming from a bad connection inside the wall.</span></li><li><b>The switch buzzes</b><span>Switches should be boring. Leave it off until somebody has looked at it.</span></li><li><b>It trips again and again</b><span>The breaker isn't broken. It's trying to tell you something. Don't tape it on.</span></li><li><b>You smell fish</b><span>And there's no fish. Hot wiring smells like that. If you see smoke, get out and call 911.</span></li></ul></section>
+<section class="plug"><img src="../src/img/b-p-electric.jpg" alt="A white house at night with a car-sized orange plug lying unplugged on its lawn, an electrician looking at it" loading="lazy" width="1400" height="1744"><h2>Found the problem.</h2></section>
+<section class="ask"><h2>What's it doing?</h2><div id="sw"></div><div class="end"><p id="note" aria-live="polite">Flip the switches that sound like your house.</p><a class="send" id="send">Text the electrician</a></div></section>
+</main>
+<script>
+function AND(l){return l.length>1?l.slice(0,-1).join(', ')+' and '+l[l.length-1]:l[0]||''}
+
+function PICK(box,L,o){var on=[],N=document.querySelector(o.note),S=document.querySelector(o.send),B=[],E=N.textContent;
+function msg(){var k=on.slice().sort(function(a,b){return a-b});if(!k.length){N.textContent=E;S.removeAttribute('href');S.setAttribute('aria-disabled',true)}else{var t=o.make(k.map(function(i){return L[i][1]}),k);N.textContent=t;S.href=KIT.text(t);S.setAttribute('aria-disabled',false)}if(o.after)o.after(k)}
+L.forEach(function(j,i){var b=document.createElement('button');b.type='button';if(o.face)b.innerHTML=o.face(j,i);else b.textContent=j[0];b.setAttribute('aria-pressed',false);b.onclick=function(){var k=on.indexOf(i);if(k<0){if(o.one){on.forEach(function(q){B[q].setAttribute('aria-pressed',false)});on=[]}on.push(i)}else on.splice(k,1);b.setAttribute('aria-pressed',k<0);msg()};B.push(b);document.querySelector(box).appendChild(b)});S.setAttribute('aria-disabled',true);return{on:function(){return on},msg:msg,b:B}}
+var $=function(i){return document.getElementById(i)};
+
+var B=[['Fridge','Jukebox','That was the jukebox. Everybody\'s looking at you.',.515,.62,.13,.46],['Not this one','Flamingo','Not that one either. Sorry, flamingo.',.322,.3,.08,.22],['Hall?','Fish tank','The fish would like a word.',.1,.66,.19,.42],['Dad\'s','TV','Somebody upstairs just yelled.',.335,.7,.12,.36],['Do not touch','Reindeer','It\'s January. It was time.',.685,.63,.1,.36],['Spare','Fridge','',.89,.62,.2,.52],['Kitchen','Lava lamp','A lava lamp has its own breaker. Naturally.',.177,.25,.06,.17],['???','Party lights','Well, now it\'s just a basement.',.5,.1,.75,.13]];
+var y=[.24,.402,.565,.728],off=B.map(function(){return false}),known={},won=false;
+B.forEach(function(b,i){var L=i<4,r=y[i%4],e=document.createElement('button');e.type='button';e.className=L?'l':'r';e.style.cssText=(L?'left:5.5%':'right:5.5%')+';top:'+(r-.075)*100+'%';e.innerHTML='<b></b><i></i>';e.firstChild.textContent=b[0];e.setAttribute('aria-label','Breaker marked '+b[0]);e.setAttribute('aria-pressed',true);
+ var ix=L?.278:.526,iw=.196,ih=.132,iy=r-.066;e.lastChild.style.backgroundPosition=ix/(1-iw)*100+'% '+iy/(1-ih)*100+'%';e.onclick=function(){flip(i)};$('pan').appendChild(e);b.e=e;
+ var o=document.createElement('i'),m='radial-gradient('+b[5]*100+'% '+b[6]*100+'% at '+b[3]*100+'% '+b[4]*100+'%,#000 68%,#0000)';o.style.webkitMaskImage=m;o.style.maskImage=m;$('den').appendChild(o);b.o=o});
+function flip(i){var b=B[i];off[i]=!off[i];b.e.className=(i<4?'l':'r')+(off[i]?' off':'')+' ok';b.e.setAttribute('aria-pressed',!off[i]);known[i]=1;b.e.firstChild.textContent=b[1];b.e.setAttribute('aria-label','Breaker: '+b[1]);
+ if(off[i]&&!KIT.rm){var k=[1,0,1,.3,1],n=0,t=setInterval(function(){b.o.style.opacity=k[n++];if(n>=k.length)clearInterval(t)},45)}else b.o.style.opacity=off[i]?1:0;
+ var n=Object.keys(known).length,all=off.every(Boolean);
+ if(off[i]&&i==5){won=true;$('h').textContent='There it is.';$('p').textContent='It was the one marked Spare. We\'ll write that on it, so the next person gets to skip all this.'}
+ else if(all){$('h').textContent='Well. That\'s all of them.';$('p').textContent='Stay where you are. Somebody has a flashlight.'}
+ else if(off[i]){if(!won)$('h').textContent='Not the fridge.';$('p').textContent=b[2]+(n==8?' Every label is right now, though.':'')}
+ else $('p').textContent='And it\'s back.'}
+PICK('#sw',[['The lights dip','the lights dip when something starts up'],['One outlet is dead','one of the outlets is dead'],['The breaker keeps tripping','a breaker keeps tripping'],['Something buzzes','something in the wall buzzes'],['I bought an electric car','I need a charger for the car'],['It\'s an old house','it\'s an old house and I\'d like someone to look']],{note:'#note',send:'#send',face:function(j){return '<i></i><span>'+j[0].replace(/'/g,'’')+'</span>'},make:function(p){return 'Hi, '+AND(p)+'. When could you come by?'}});
+window.SHOW=function(){[0,1,7].forEach(flip)};
+</script></body></html>

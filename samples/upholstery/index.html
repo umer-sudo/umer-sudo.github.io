@@ -1,0 +1,93 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>What's under there? · sample by Drifted</title><meta name="robots" content="noindex,nofollow"><meta property="og:title" content="What's under there? · sample by Drifted"><meta property="og:description" content="A sample page made by Drifted. Not a real business."><meta property="og:image" content="https://driftedmarketing.com/samples/shots/32-w2.jpg"><script src="../offer.js"></script><script src="../src/kit.js"></script><link rel="stylesheet" href="../src/kit.css">
+<style>
+@font-face{font-family:Ys;src:url(../src/fonts/YoungSerif-3qTpojO2nS2VtkB3KtkQZ2t6.ttf)}
+@font-face{font-family:Brico;src:url(../src/fonts/bricolage-0.woff2);font-weight:200 800}
+:root{--pk:#eab3b8;--ox:#4a0f1a;--gr:#0f4a2e;--or:#e8650c;--cr:#fff3e6}
+body{background:var(--pk);color:var(--ox);font:500 19px/1.45 Brico,sans-serif}
+h1,h2,.yr{font-family:Ys,serif;font-weight:400;line-height:.93;letter-spacing:-.035em}
+.room{position:relative;height:calc(100svh - 33px);min-height:620px;max-height:1080px;overflow:hidden;background:#e5abb1;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+#c{position:absolute;inset:0;width:100%;height:100%;cursor:grab}#c:active{cursor:grabbing}
+.room .nm{position:absolute;z-index:3;left:clamp(18px,3vw,46px);top:26px;font:400 24px/1.1 Ys;letter-spacing:-.02em}
+.room h1{position:absolute;z-index:3;left:clamp(18px,3vw,46px);top:clamp(92px,15svh,150px);font-size:min(6.7vw,16svh);pointer-events:none}.room h1 span{display:block}
+.found{position:absolute;z-index:3;right:clamp(18px,3vw,46px);top:clamp(92px,15svh,150px);width:24vw;pointer-events:none}.found .yr{font:400 min(8vw,17svh)/.93 Ys;margin:0;color:var(--ox)}
+.found p{font-size:clamp(18px,1.65vw,25px);line-height:1.25;font-weight:700;margin-top:14px;color:#2e060e;text-wrap:balance}
+.do{position:absolute;z-index:4;left:clamp(18px,3vw,46px);bottom:clamp(20px,4svh,42px);display:flex;flex-direction:column-reverse;gap:14px;align-items:flex-start}
+.do p{font-weight:700;max-width:10em;line-height:1.2}
+button,.go{font-weight:700;border:0;border-radius:99px;background:var(--ox);color:var(--cr);padding:16px 24px;text-decoration:none;display:inline-block}button:hover,.go:hover{background:#74182a}
+#covers{position:absolute;z-index:4;right:clamp(18px,3vw,46px);bottom:clamp(20px,4svh,42px);display:none;gap:14px}#covers.on{display:flex}
+#covers button{width:74px;height:74px;padding:0;background-size:900%;border:4px solid var(--cr);box-shadow:0 3px 0 #4a0f1a55}#covers button[aria-pressed=true]{border-color:var(--ox)}
+.life{background:var(--gr);color:var(--cr);padding:clamp(56px,7vw,110px) clamp(18px,3vw,46px) clamp(60px,7vw,110px)}
+.life h2{font-size:clamp(50px,8.6vw,146px)}.who{display:flex;flex-wrap:wrap;gap:6px 26px;margin:clamp(22px,3vw,44px) 0}
+.who button{background:none;color:var(--cr);border-radius:0;padding:8px 0;font:400 clamp(28px,3.7vw,62px)/1.05 Ys;letter-spacing:-.03em;border-bottom:4px solid #ffffff40}.who button:hover{border-color:var(--pk)}.who button[aria-pressed=true]{color:#ffb36b;border-color:#ffb36b}
+.ans{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:26px clamp(26px,6vw,100px);align-items:end}
+.ans>p{font-size:clamp(23px,2.3vw,36px);line-height:1.25;font-weight:600;min-height:3.8em}.ans label{display:block;font-weight:700;margin-bottom:8px}
+.ans select{width:100%;padding:16px;border-radius:14px;border:0;background:var(--cr);color:var(--ox);font-weight:700}
+.msg{background:#0a3621;border-radius:14px;padding:18px 20px;margin:14px 0;min-height:88px}.go{background:var(--pk);color:var(--ox)}.go:hover{background:#fff}.go[aria-disabled=true]{opacity:.5}
+.bear{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.06fr);background:#2c1608;color:var(--cr);align-items:center}.bear img{width:100%;height:min(960px,110vh);object-fit:cover;object-position:50% 34%}
+.bear div{padding:40px clamp(22px,5vw,80px)}.bear h2{font-size:clamp(46px,6vw,104px)}.bear p{margin-top:20px;font-size:21px;max-width:25em}
+.end{padding:clamp(56px,7vw,110px) clamp(18px,3vw,46px);display:grid;grid-template-columns:repeat(12,1fr);gap:20px}.end h2{grid-column:1/8;font-size:clamp(44px,5.6vw,92px)}.end p{grid-column:8/13;font-size:21px;align-self:end}
+@media(max-width:800px){.nm{max-width:none!important}.room h1{font-size:15.4vw;top:74px}.room h1 span{display:inline}.found{left:18px;right:18px;width:auto;top:auto;bottom:112px;display:flex;gap:16px;align-items:center;height:78px}.found p{margin:0;font-size:17px}.found .yr{font-size:15.5vw;flex:none}.do{left:18px;right:18px;bottom:22px;flex-direction:row;align-items:center;justify-content:space-between}.do p{font-size:16px}.do button{padding:16px 20px;white-space:nowrap}#covers{left:18px;right:auto;bottom:198px;gap:12px}#covers button{width:60px;height:60px}
+.ans,.bear{grid-template-columns:1fr}.ans>p{min-height:0}.bear img{height:auto;aspect-ratio:4/5}.bear div{padding:36px 18px 48px}.end{display:block}.end p{margin-top:20px}}
+</style></head>
+<body data-trade="an upholsterer" data-ask="They have a chair like this at home. Remind them what is under it.">
+<main>
+<section class="room" id="r"><canvas id="c" role="img" aria-label="An old wingback armchair. Pop the brass tacks along the front and its cover comes off, with an older one underneath."></canvas>
+<p class="nm" data-name="Your upholstery shop"></p><h1 id="h"><span>What’s </span><span>under </span><span>there?</span></h1>
+<div class="found" aria-live="polite"><p class="yr" id="yr">1994</p><p id="fd">Beige. Somebody patched it once.</p></div>
+<div id="covers" role="group" aria-label="Choose a new cover"></div>
+<div class="do"><button type="button" id="b">Pop a tack</button><p id="tip">Tap the big tacks, or slide along the row.</p></div></section>
+
+<section class="life"><h2>Who sits in it?</h2><div class="who" id="who"></div>
+<div class="ans"><p id="an" aria-live="polite">Fabric is easy to love and hard to live with. Tell us who's in the chair and we'll start there.</p>
+<div><label for="pc">What is it?</label><select id="pc"><option value="">Pick the piece</option><option>an armchair</option><option>a sofa</option><option>a set of dining chairs</option><option>a headboard</option><option>a window seat</option><option>something I can't name</option></select><p class="msg" id="msg" aria-live="polite"></p><a class="go" id="go" aria-disabled="true">Text this to the shop</a></div></div></section>
+
+<section class="bear"><img src="../src/img/c-p-sofa.jpg" alt="A large brown bear asleep in a torn floral armchair beside three bowls of porridge" loading="lazy" width="1204" height="1500"><div><h2>Somebody’s been sitting in this chair</h2><p>We don't ask who. Send a photo of the damage, from the front and from the worst side.</p></div></section>
+
+<section class="end"><h2>Whatever we find in there is yours</h2><p>Coins, buttons, the good scissors. It all goes in a bag with your name on it. The shop is on <b>your street</b> in <span data-town="your town"></span>, and you can come and see the bare frame before we cover it again.</p></section>
+</main>
+<script>
+var $=function(i){return document.getElementById(i)},cv=$('c'),c=cv.getContext('2d'),W,H,D,V,at=0,pull=null,anim=0,TK=[520,627,733,840,947,1053,1160].map(function(x,i){return{x:x,y:712+[0,3,5,6,5,3,0][i],on:1,f:null}}),A=null,I=[],M=new Image(),ready=0,
+L=[{y:'1994',t:'Beige. Somebody patched it once.'},{y:'1973',t:'Two pennies, a hair clip and a TV remote.'},{y:'1948',t:'A letter. We didn\'t read it. It\'s in the bag with the pennies.'},{y:'Bare',t:'Good wood, tired springs. This is the part worth keeping.'},{y:'Now',t:'Same chair. Try another cover.'}],
+BX=440,BY=0,BW=800,BH=790,cut={},flap=document.createElement('canvas'),fc=flap.getContext('2d');flap.width=BW;flap.height=BH;
+[1,2,3,4,5].forEach(function(n,k){var i=new Image();i.onload=load;i.src='../src/img/c-chair-'+n+'.jpg';I[k]=i});M.onload=load;M.src='../src/img/c-chair-mask.webp';
+function load(){if(++ready<6)return;I.forEach(function(i,k){var q=document.createElement('canvas');q.width=BW;q.height=BH;var x=q.getContext('2d'),s=i.naturalWidth/1680;x.drawImage(i,BX*s,BY*s,BW*s,BH*s,0,0,BW,BH);x.globalCompositeOperation='destination-in';x.drawImage(M,0,0,BW,BH);cut[k]=q});draw()}
+function size(){W=cv.clientWidth;H=cv.clientHeight;D=Math.min(2,devicePixelRatio||1);cv.width=W*D;cv.height=H*D;var ph=W<800;V=ph?{s:W*1.02/760}:KIT.cover(W,H,1680,944,.5,.6);if(ph){V.x=W/2-840*V.s;V.y=(H-118)-944*V.s+16*V.s-60}draw()}
+
+function draw(){if(ready<6||!W)return;c.setTransform(D,0,0,D,0,0);var g=c.createLinearGradient(0,0,W,0);g.addColorStop(0,'#eebac0');g.addColorStop(.6,'#e6aab1');g.addColorStop(1,'#dc989f');c.fillStyle=g;c.fillRect(0,0,W,H);
+ c.save();c.translate(V.x,V.y);c.scale(V.s,V.s);var under=pull&&at<4?at+1:at;c.drawImage(I[under],0,0,1680,944);
+ if(V.y>0){var q=c.createLinearGradient(0,0,0,150);q.addColorStop(0,'#e8b0b6');q.addColorStop(1,'#e8b0b600');c.fillStyle=q;c.fillRect(0,-2,1680,150)}
+ if(W<800){q=c.createLinearGradient(0,830,0,946);q.addColorStop(0,'#e3a7ad00');q.addColorStop(1,'#e3a7ad');c.fillStyle=q;c.fillRect(0,830,1680,118);c.fillStyle='#e3a7ad';c.fillRect(0,943,1680,900)}
+ if(pull){var d=pull.d,ang=Math.atan2(d.y,d.x),s0=pull.s0,f=s0+pull.t,R=2400,u=Math.max(0,1-pull.fly);
+  
+  if(!pull.gone){c.save();c.rotate(ang);c.beginPath();c.rect(f,-R,R*2,R*2);c.rotate(-ang);c.clip();c.drawImage(cut[at],BX,BY);
+   c.rotate(ang);g=c.createLinearGradient(f,0,f+90,0);g.addColorStop(0,'#1a050877');g.addColorStop(1,'#1a050800');c.globalCompositeOperation='source-over';c.rotate(-ang);c.restore()}
+  
+  fc.setTransform(1,0,0,1,0,0);fc.globalCompositeOperation='source-over';fc.clearRect(0,0,BW,BH);fc.save();fc.translate(-BX,-BY);fc.rotate(ang);fc.beginPath();fc.rect(f-R,-R,R,R*2);fc.rotate(-ang);fc.clip();fc.drawImage(cut[at],BX,BY);fc.globalCompositeOperation='source-atop';fc.fillStyle='#d9c3a3d9';fc.fillRect(BX,BY,BW,BH);
+  fc.rotate(ang);g=fc.createLinearGradient(f-300,0,f,0);g.addColorStop(0,'#fff6e233');g.addColorStop(.55,'#8a6a4a00');g.addColorStop(.82,'#5b3a2255');g.addColorStop(.93,'#fff3dd66');g.addColorStop(1,'#5b3a2299');fc.fillStyle=g;fc.fillRect(f-R,-R,R,R*2);fc.restore();
+  c.save();if(pull.fly){c.translate(d.x*900*pull.fly,d.y*500*pull.fly+pull.fly*pull.fly*1100);c.rotate((d.x<0?-1:1)*pull.fly*.5)}
+  c.shadowColor='#3a0a1288';c.shadowBlur=46*V.s*D;c.shadowOffsetX=d.x*20*D;c.shadowOffsetY=22*V.s*D;
+  c.rotate(ang);c.translate(2*f,0);c.scale(-1,1);c.rotate(-ang);c.drawImage(flap,BX,BY);c.restore()}
+ if(at<3)TK.forEach(function(k){if(!k.on&&!k.f)return;var x=k.x+(k.f?k.f.x:0),y=k.y+(k.f?k.f.y:0),r=W<800?19:15;c.save();c.translate(x,y);if(k.f)c.rotate(k.f.r);c.fillStyle='#2a0f0877';c.beginPath();c.ellipse(3,6,r,r,0,0,7);c.fill();if(k.f){c.fillStyle='#8f8a80';c.beginPath();c.moveTo(-3,0);c.lineTo(3,0);c.lineTo(0,34);c.fill()}var q=c.createRadialGradient(-r*.35,-r*.4,1,0,0,r);q.addColorStop(0,'#fff6cf');q.addColorStop(.3,'#e6b95a');q.addColorStop(.75,'#9c6a1e');q.addColorStop(1,'#5b3a0e');c.fillStyle=q;c.beginPath();c.arc(0,0,r,0,7);c.fill();c.restore()});
+ c.restore()}
+function start(dx,dy){var l=Math.hypot(dx,dy)||1,d={x:dx/l,y:dy/l},a=1e9,b=-1e9;[[480,20],[1200,20],[480,765],[1200,765]].forEach(function(p){var v=p[0]*d.x+p[1]*d.y;a=Math.min(a,v);b=Math.max(b,v)});pull={d:d,s0:a+(b-a)*.06,len:(b-a)*.94,t:0,fly:0}}
+function say(){$('yr').textContent=L[at].y;$('fd').textContent=L[at].t}
+function off(){if(anim)return;anim=1;var t0=pull.t,a=performance.now(),T=KIT.rm?1:620;(function f(n){var k=Math.min(1,Math.max(0,(n-a)/T)),e=k*k*(3-2*k);pull.t=t0+(pull.len*1.02-t0)*Math.min(1,e*1.35);pull.fly=Math.max(0,(e-.42)/.58);if(pull.t>=pull.len)pull.gone=1;if(k<1){draw();requestAnimationFrame(f)}else{pull=null;anim=0;at++;done()}})(a)}
+function done(){say();draw();TK.forEach(function(k){k.on=at<3;k.f=null});draw();$('tip').textContent=at===3?'Down to the wood.':at===4?'':'There\'s another one under it, and more tacks.';$('b').textContent=at===3?'Cover it again':at===4?'Start over':'Pop a tack';$('covers').classList.toggle('on',at===4)}
+$('b').onclick=function(){if(anim)return;if(at===4){at=0;$('covers').querySelector('button').click();at=0;done();$('tip').textContent='Tap the big tacks, or slide along the row.';return}if(at===3){cover();return}var k=TK.filter(function(t){return t.on})[0];if(k)pop(k)};
+function tick(){if(!A){var X=window.AudioContext||window.webkitAudioContext;if(!X)return;A=new X()}if(A.state==='suspended')A.resume();var o=A.createOscillator(),g=A.createGain(),t=A.currentTime;o.type='triangle';o.frequency.setValueAtTime(1500,t);o.frequency.exponentialRampToValueAtTime(420,t+.05);g.gain.setValueAtTime(.22,t);g.gain.exponentialRampToValueAtTime(.0001,t+.09);o.connect(g);g.connect(A.destination);o.start(t);o.stop(t+.1);[.34,.43].forEach(function(w,i){var q=A.createOscillator(),h=A.createGain();q.frequency.value=3900+i*500;h.gain.setValueAtTime(.05/(i+1),t+w);h.gain.exponentialRampToValueAtTime(.0001,t+w+.05);q.connect(h);h.connect(A.destination);q.start(t+w);q.stop(t+w+.06)})}
+
+var fly=0;function pop(k){if(!k.on||anim)return;k.on=0;tick();k.f={t:0,vx:(Math.random()-.5)*7,vy:-9-Math.random()*5,x:0,y:0,r:0};var n=TK.filter(function(t){return t.on}).length;$('tip').textContent=n?n===1?'One left.':n+' to go.':'';if(!fly){fly=1;requestAnimationFrame(tk)}if(!n)setTimeout(function(){if(at<3&&!pull){start(.25,.97);off()}},KIT.rm?0:260)}
+function tk(){var m=0;TK.forEach(function(k){var f=k.f;if(!f)return;f.vy+=.9;f.x+=f.vx;f.y+=f.vy;f.r+=f.vx*.05;if(f.y>330)k.f=null;else m=1});if(!anim)draw();if(m)requestAnimationFrame(tk);else fly=0}
+function cover(){var a=performance.now();anim=1;(function f(n){var k=KIT.rm?1:Math.min(1,Math.max(0,(n-a)/900)),e=1-Math.pow(1-k,3);draw();c.save();c.translate(V.x,V.y);c.scale(V.s,V.s);c.beginPath();c.rect(0,790-800*e,1680,1000);c.clip();c.drawImage(cut[4],BX,BY);c.restore();if(k<1)requestAnimationFrame(f);else{anim=0;at=4;done()}})(a)}
+var dn=null;function hit(e,go){var r=cv.getBoundingClientRect(),x=(e.clientX-r.left-V.x)/V.s,y=(e.clientY-r.top-V.y)/V.s,R=Math.max(44,24/V.s),a=go&&dn||{x:x,y:y},n=Math.ceil(Math.hypot(x-a.x,y-a.y)/20)||1;for(var i=0;i<=n;i++){var u=a.x+(x-a.x)*i/n,w=a.y+(y-a.y)*i/n;TK.forEach(function(k){if(k.on&&Math.hypot(k.x-u,k.y-w)<R)pop(k)})}dn={x:x,y:y}}
+cv.addEventListener('pointerdown',function(e){if(anim||at>2)return;hit(e);try{cv.setPointerCapture(e.pointerId)}catch(x){}});
+cv.addEventListener('pointermove',function(e){if(dn&&!anim&&at<3)hit(e,1)});['pointerup','pointercancel'].forEach(function(n){cv.addEventListener(n,function(){dn=null})});
+var G5;[['Green velvet',5],['Flame stitch',2],['Navy roses',3]].forEach(function(x,k){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label',x[0]);b.title=x[0];b.style.backgroundImage='url(../src/img/c-chair-'+x[1]+'.jpg)';b.style.backgroundPosition='46% 40%';b.setAttribute('aria-pressed',!k);b.onclick=function(){G5=G5||{i:I[4],c:cut[4]};I[4]=k?I[x[1]-1]:G5.i;cut[4]=k?cut[x[1]-1]:G5.c;$('covers').querySelectorAll('button').forEach(function(q){q.setAttribute('aria-pressed',q===b)});$('fd').textContent=['Green velvet. Same chair.','1973 again. It was right the first time.','Roses, but new ones.'][k];draw()};$('covers').appendChild(b)});
+var rw=0;addEventListener('resize',function(){if(innerWidth!==rw){rw=innerWidth;size()}});size();
+var who=[['A cat','a cat','A tight velvet. There are no loops for a claw to catch, so most cats lose interest.'],['A dog','a dog','Leather, or something close to it. Hair wipes off and the scratches start to look like a plan.'],['A toddler','a toddler','A performance weave that takes a wet cloth. Avoid anything you\'d have to be calm about.'],['Red wine','red wine','A dark pattern. It hides the first one and forgives the second.'],['Full sun','full sun all day','Solution-dyed acrylic, the kind they make boat cushions from. The color goes all the way through.'],['Nobody','nobody. It\'s for looking at','Silk. Then close the door.']],W1=null;
+who.forEach(function(w){var b=document.createElement('button');b.type='button';b.textContent=w[0];b.setAttribute('aria-pressed',false);b.onclick=function(){W1=W1===w?null:w;$('who').querySelectorAll('button').forEach(function(q){q.setAttribute('aria-pressed',W1&&q===b?true:false)});$('an').textContent=W1?w[2]:'Fabric is easy to love and hard to live with. Tell us who\'s in the chair and we\'ll start there.';msg()};$('who').appendChild(b)});
+$('pc').onchange=msg;function msg(){var p=$('pc').value,g=$('go');if(!p&&!W1){$('msg').textContent='Your message writes itself here.';g.removeAttribute('href');g.setAttribute('aria-disabled',true);return}
+ var t='Hi, I have '+(p||'a piece')+' that needs a new cover.'+(W1?(/^(Red|Full)/.test(W1[0])?' It has to survive '+W1[1]+'.':' Who sits in it: '+W1[1]+'.'):'')+' Can I send you a photo?';$('msg').textContent=t;g.href=KIT.text(t);g.setAttribute('aria-disabled',false)}msg();
+window.SHOW=function(){at=1;done();TK.forEach(function(k){k.on=0});$('tip').textContent='';start(.35,.94);pull.t=pull.len*.42;draw()};
+</script></body></html>
