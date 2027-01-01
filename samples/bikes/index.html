@@ -1,0 +1,61 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Take it around the block · sample by Drifted</title><meta name="robots" content="noindex,nofollow"><meta property="og:title" content="Take it around the block · sample by Drifted"><meta property="og:description" content="A sample page made by Drifted. Not a real business."><meta property="og:image" content="https://driftedmarketing.com/samples/shots/31-w2.jpg"><script src="../offer.js"></script><script src="../src/kit.js"></script><link rel="stylesheet" href="../src/kit.css">
+<style>
+@font-face{font-family:Sten;src:url(../src/img/c-font-stencil.woff2);font-weight:100 900}
+@font-face{font-family:Bri;src:url(../src/fonts/bricolage-0.woff2);font-weight:200 800}
+:root{--as:#36383d;--ye:#ffc917;--re:#a3101c;--sk:#bfe0f5;--ink:#141518}
+body{background:var(--as);color:#fff;font:600 20px/1.42 Bri,sans-serif}
+h1,h2,.st{font-family:Sten,sans-serif;font-weight:900;line-height:.82;letter-spacing:-.02em;text-transform:uppercase}
+.rd{position:relative;height:calc(100svh - 33px);min-height:620px;max-height:1100px;overflow:hidden;background:#5ea6dc;color:var(--ink);user-select:none;-webkit-user-select:none}
+.rd canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+.sk{position:absolute;inset:0 0 58% 0;z-index:1;touch-action:pan-y}.rd .nm{position:absolute;left:clamp(18px,3vw,44px);top:22px;z-index:2;font:800 24px/1.1 Sten;text-transform:uppercase;letter-spacing:.01em}
+.rd h1{position:absolute;left:clamp(16px,2.9vw,42px);top:clamp(58px,8.4svh,84px);z-index:2;font-size:min(9.6vw,18svh);line-height:.95;pointer-events:none;white-space:nowrap}
+.ct{position:absolute;z-index:3;left:clamp(18px,3vw,44px);right:clamp(18px,3vw,44px);bottom:clamp(14px,2.4svh,24px);display:flex;justify-content:space-between;align-items:center;gap:16px;color:#fff;pointer-events:none}.ct p{font-size:21px;line-height:1.2}.ct button{pointer-events:auto}
+button.b,.go{border:0;background:var(--ye);color:var(--ink);font:800 19px/1.1 Bri;padding:16px 22px;text-decoration:none;display:inline-block;border-radius:0;touch-action:none}button.b:hover,.go:hover{background:#fff}
+.nz{background:var(--ye);color:var(--ink);padding:clamp(48px,6vw,96px) clamp(18px,3vw,44px)}.nz h2{font-size:clamp(28px,2.7vw,44px);line-height:1;margin-bottom:clamp(18px,2vw,32px)}
+.nz li{list-style:none}.nz ul{padding:0;margin:0}.nz li button{display:grid;grid-template-columns:auto minmax(0,24em);justify-content:space-between;align-items:center;gap:8px 30px;width:100%;text-align:left;background:none;border:0;border-top:5px solid var(--ink);color:var(--ink);padding:12px 0 10px}.nz li:last-child button{border-bottom:5px solid var(--ink)}.nz li .st{font-size:clamp(66px,10.6vw,176px);display:block;padding-bottom:.07em;white-space:nowrap}.nz li small{font:600 19px/1.35 Bri}.nz li button:hover{background:#ffd95a}.nz li button[aria-pressed=true]{background:var(--ink);color:var(--ye);padding-left:18px;padding-right:18px}
+.snd{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 26px;align-items:center;margin-top:26px}.msg{background:#fff;padding:20px;min-height:72px}.snd .go{background:var(--re);color:#fff}.snd .go:hover{background:var(--ink)}.go[aria-disabled=true]{opacity:.5}
+.dt{position:relative;background:var(--ink)}.dt img{width:100%;height:min(1120px,125vh);object-fit:cover;object-position:50% 38%}.dt div{background:var(--re);padding:clamp(24px,3vw,46px) clamp(18px,3vw,44px);display:grid;grid-template-columns:auto minmax(0,22em);gap:20px 40px;align-items:end;justify-content:space-between}.dt h2{font-size:clamp(68px,11vw,186px)}.dt p{font-size:21px}
+@media(max-width:800px){.rd .nm{max-width:none;top:18px}.rd h1{font-size:19.6vw;top:52px;white-space:normal}.ct{bottom:0;left:0;right:0;background:var(--ink);padding:12px 18px 16px}.ct p{font-size:18px}button.b{padding:16px 16px;font-size:18px;white-space:nowrap}
+.nz li button{grid-template-columns:1fr}.nz li .st{font-size:21vw}.nz li small{font-size:18px}.snd{grid-template-columns:1fr}.dt img{height:auto;aspect-ratio:4/4.8}.dt div{grid-template-columns:1fr}.dt h2{font-size:20vw}}
+</style></head>
+<body data-trade="a bicycle shop" data-ask="They've ridden it. Now they want to know if it comes in their size.">
+<main>
+<section class="rd" id="rd"><canvas id="c" tabindex="0" role="img" aria-label="A red bicycle on a small-town main street. Turn the pedals by drawing circles, or press the right arrow key again and again."></canvas><i class="sk"></i><p class="nm" data-name="Your bicycle shop"></p><h1 id="h">Take it around <br>the block</h1>
+<div class="ct"><p id="t" aria-live="polite">Grab a pedal and turn it in circles.</p><button type="button" class="b" id="pd">Hold to pedal</button></div></section>
+<section class="nz"><h2>What’s it doing?</h2><ul id="nz"></ul><div class="snd"><p class="msg" id="msg" aria-live="polite"></p><a class="go" id="go" aria-disabled="true">Text this to the shop</a></div></section>
+<section class="dt"><img src="../src/img/c-p-bike.jpg" alt="A man in a business suit on a penny-farthing collects his order at a drive-through window" loading="lazy" width="1204" height="1500"><div><h2>Ride whatever</h2><p>Your dad's ten-speed, the one with the basket, the one from a garage sale with no brakes. If it rolls in, or gets carried in, we'll look at it.</p></div></section>
+</main>
+<script>
+var $=function(i){return document.getElementById(i)},cv=$('c'),c=cv.getContext('2d'),W,H,D,I={},left=5,x=0,v=0,cr=.6,wh=0,B={},drag=null,held=0,run=0,laps=0,said=0,lap=1;
+['street.jpg','bikebody.webp','wheel.webp','crank.webp','crankarm.webp'].forEach(function(n){var i=new Image();i.onload=function(){if(!--left)size()};i.src='../src/img/c-'+n;I[n.split('.')[0]]=i});
+function size(){if(left)return;W=$('rd').clientWidth;H=$('rd').clientHeight;D=Math.min(2,devicePixelRatio||1);cv.width=W*D;cv.height=H*D;var p=W<800,bar=p?document.querySelector('.ct').offsetHeight:0;B.p=p;B.k=p?Math.min(W/1580,(H-bar)*.4/800):Math.min(W*.5/1310,H*.6/850);B.gy=H-bar-(p?34:H*.105);B.ox=p?W*.5-738*B.k:W*.56-640*B.k;B.oy=B.gy-(582+259)*B.k;B.sw=p?(H-bar)*1.62:Math.max(W,H*2);B.sh=B.sw/2;B.sy=H-bar-B.sh+(p?0:B.sh*.0);lap=B.sw*2;draw()}
+function at(im,cx,cy,a,s){c.save();c.translate(cx,cy);c.rotate(a);c.drawImage(im,-s/2,-s/2,s,s);c.restore()}
+function draw(){if(left)return;c.setTransform(D,0,0,D,0,0);c.fillStyle='#4f97d3';c.fillRect(0,0,W,H);
+ if(B.sy>0){c.drawImage(I.street,0,0,40,8,0,0,W,B.sy+2)}var o=-(((x%lap)+lap)%lap),n=0;for(var q=o;q<W;q+=B.sw,n++){c.save();if(n%2){c.translate(q+B.sw,B.sy);c.scale(-1,1)}else c.translate(q,B.sy);c.drawImage(I.street,0,0,B.sw+.6,B.sh);c.restore()}
+ var k=B.k,X=function(a){return B.ox+a*k},Y=function(a){return B.oy+a*k};c.fillStyle='#0009';c.save();c.filter='blur('+Math.max(3,k*12)+'px)';c.beginPath();c.ellipse(X(738),B.gy+4,k*720,k*22,0,0,7);c.fill();c.restore();
+ c.save();c.translate(X(644.5),Y(637));c.rotate(cr+Math.PI);c.drawImage(I.crankarm,-140*k,-140*k,280*k,280*k);c.restore();
+ at(I.wheel,X(283),Y(582),wh,518*k);at(I.wheel,X(1193),Y(582),wh+.4,518*k);c.drawImage(I.bikebody,X(0),Y(0),1260*k,718*k);at(I.crank,X(644.5),Y(637),cr,280*k)}
+function step(){if(held){turn(.115)}var th=held?0:.012;v*=1-.0075-th*.2;if(Math.abs(v)<.04)v=0;x+=v;wh+=v/(259*B.k);
+ if(x>lap*(laps+1)){laps++;$('h').innerHTML=laps===1?'That was<br>the block':'Again?<br>Fine';$('t').textContent=laps===1?'How did it feel? Comfortable? That\'s most of it.':'You\'ve done '+laps+' laps now. Keep it.'}else if(!said&&x>W*.6){said=1;$('t').textContent='There you go. Let go and it coasts.'}
+ draw();if(v||held||drag)requestAnimationFrame(step);else run=0}
+function go(){if(!run&&!left){run=1;requestAnimationFrame(step)}}
+
+function turn(d){if(d<=0){cr+=d;return}var want=d*2.3*259*B.k,mx=B.p?13:23;cr+=d;if(want>v)v+=(Math.min(mx,want)-v)*.09}
+function ang(e){var r=cv.getBoundingClientRect();return Math.atan2(e.clientY-r.top-(B.oy+637*B.k),e.clientX-r.left-(B.ox+644.5*B.k))}
+cv.addEventListener('pointerdown',function(e){if(left)return;var r=cv.getBoundingClientRect(),yy=e.clientY-r.top;if(yy<H*.34)return;drag={a:ang(e)};try{cv.setPointerCapture(e.pointerId)}catch(q){}go()});
+cv.addEventListener('pointermove',function(e){if(!drag)return;var a=ang(e),d=a-drag.a;while(d>Math.PI)d-=6.2832;while(d<-Math.PI)d+=6.2832;drag.a=a;turn(Math.max(-.5,Math.min(.5,d)))});
+['pointerup','pointercancel'].forEach(function(n){cv.addEventListener(n,function(){drag=null})});
+cv.onkeydown=function(e){if(e.key==='ArrowRight'||e.key===' '){e.preventDefault();turn(.5);v=Math.min(20,v+2.4);go()}};
+var pd=$('pd');pd.addEventListener('pointerdown',function(e){held=1;go();try{pd.setPointerCapture(e.pointerId)}catch(q){}});['pointerup','pointercancel','lostpointercapture','blur'].forEach(function(n){pd.addEventListener(n,function(){held=0})});pd.oncontextmenu=function(e){e.preventDefault()};pd.onkeydown=function(e){if((e.key==='Enter'||e.key===' ')&&!e.repeat){e.preventDefault();held=1;go()}};pd.onkeyup=function(){held=0};
+var rw=0;addEventListener('resize',function(){if(innerWidth!==rw){rw=innerWidth;size()}});
+
+var A=null,on=[],N=[['Tick tick','ticking','Usually a gear that\'s a hair out of line. A small screw and somebody who knows which one.','tick'],['Squeal','squealing','Brakes. Either the pads are done or they\'re dirty. You can hear it, so can the next street.','squeal'],['Grrrnd','grinding','Something that should be greased isn\'t. Stop riding it until we look.','grind'],['Psssst','losing air','A slow leak. It\'s a tube, and we have tubes.','hiss'],['Clunk','clunking','Loose somewhere it shouldn\'t be. Bring it in before you bring it down a hill.','clunk']];
+function wake(){if(!A){var X=window.AudioContext||window.webkitAudioContext;if(X){A=new X();A.o=A.createGain();A.o.gain.value=.5;A.o.connect(A.destination)}}if(A&&A.state==='suspended')A.resume()}
+function nz(f,q,v,len,w,ty){var L=A.sampleRate*len|0,b=A.createBuffer(1,L,A.sampleRate),p=b.getChannelData(0);for(var i=0;i<L;i++)p[i]=(Math.random()*2-1)*Math.min(1,(L-i)/(L*.6));var s=A.createBufferSource(),l=A.createBiquadFilter(),g=A.createGain();s.buffer=b;l.type=ty||'bandpass';l.frequency.value=f;l.Q.value=q;g.gain.value=v;s.connect(l);l.connect(g);g.connect(A.o);s.start(A.currentTime+w)}
+function osc(f,to,v,len,w,ty){var o=A.createOscillator(),g=A.createGain(),t=A.currentTime+w;o.type=ty;o.frequency.setValueAtTime(f,t);o.frequency.linearRampToValueAtTime(to,t+len);g.gain.setValueAtTime(.0001,t);g.gain.linearRampToValueAtTime(v,t+.03);g.gain.setValueAtTime(v,t+len*.7);g.gain.linearRampToValueAtTime(.0001,t+len);o.connect(g);g.connect(A.o);o.start(t);o.stop(t+len)}
+function play(k){wake();if(!A)return;var i;if(k==='tick')for(i=0;i<9;i++)nz(3400,4,1.1,.022,i*.13);if(k==='squeal'){osc(1750,2050,.09,.85,0,'sawtooth');osc(1772,2090,.07,.85,0,'sine')}if(k==='grind')for(i=0;i<16;i++)nz(240+Math.random()*340,2,1.7,.07,i*.062);if(k==='hiss')nz(5200,.6,.35,1.2,0,'highpass');if(k==='clunk')[0,.46].forEach(function(w){nz(190,3,3,.12,w);osc(96,60,.5,.13,w,'triangle')})}
+N.forEach(function(n,i){var l=document.createElement('li'),b=document.createElement('button');b.type='button';b.innerHTML='<span class="st">'+n[0]+'</span><small>'+n[2]+'</small>';b.setAttribute('aria-pressed',false);b.onclick=function(){var k=on.indexOf(i);if(k<0){on.push(i);play(n[3])}else on.splice(k,1);b.setAttribute('aria-pressed',k<0);msg()};l.appendChild(b);$('nz').appendChild(l)});
+function msg(){var g=$('go');if(!on.length){$('msg').textContent='Tap one to hear it. If that\'s your bike, we\'ll write the message.';g.removeAttribute('href');g.setAttribute('aria-disabled',true);return}var a=on.map(function(i){return N[i][1]}),z=a.pop(),t='Hi, my bike is '+(a.length?a.join(', ')+' and ':'')+z+'. Can I bring it in for a look?';$('msg').textContent=t;g.href=KIT.text(t);g.setAttribute('aria-disabled',false)}msg();
+window.SHOW=function(){x=lap*.32;wh=1;cr=2.2;$('t').textContent='There you go. Let go and it coasts.';draw()};
+</script></body></html>

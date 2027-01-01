@@ -1,0 +1,64 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Load your week · sample by Drifted</title><meta name="robots" content="noindex,nofollow"><meta property="og:title" content="Load your week · sample by Drifted"><meta property="og:description" content="A sample page made by Drifted. Not a real business."><meta property="og:image" content="https://driftedmarketing.com/samples/shots/03-w2.jpg"><script src="../offer.js"></script><script src="../src/kit.js"></script><link rel="stylesheet" href="../src/kit.css">
+<style>
+@font-face{font-family:LG;src:url(../src/fonts/LeagueGothic-400.woff2)}
+@font-face{font-family:SC;src:url(../src/fonts/SofiaSansCondensed-600.woff2)}
+body{background:#dcdad4;color:#111;font:20px/1.35 SC,sans-serif}
+h1,h2,h3{font-family:LG,sans-serif;font-weight:400;line-height:.82;text-transform:uppercase;letter-spacing:-.005em}
+.hero{position:relative;height:calc(100svh - 33px);min-height:600px;overflow:hidden;background:#222}
+.hero>img{width:100%;height:100%;object-fit:cover;object-position:60% 40%;animation:push 1.1s cubic-bezier(.1,.8,.2,1)}@keyframes push{from{transform:scale(1.12) translateY(2%)}}
+.bar{position:absolute;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:flex-start;padding:18px clamp(16px,3vw,44px);color:#fff}
+.bar p{font:clamp(28px,2.6vw,40px)/1 LG;text-transform:uppercase;text-shadow:0 2px 12px #000a}.bar a{background:#e8261c;color:#fff;text-decoration:none;padding:15px 22px;font-size:20px}.bar a:hover{background:#ff3d31}
+.hero h1{position:absolute;left:clamp(12px,2.6vw,38px);bottom:-.045em;font-size:clamp(120px,25.5vw,470px);color:#fff;mix-blend-mode:normal;white-space:nowrap}
+.load{padding:clamp(56px,7vw,110px) clamp(16px,3vw,44px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,5vw,80px);align-items:center}
+.load h2{font-size:clamp(76px,11.6vw,206px)}.load .lead{max-width:24em;margin:22px 0 26px;font-size:23px}
+.rack{display:grid;gap:0}.rack button{display:grid;grid-template-columns:76px 1fr auto;gap:18px;align-items:center;text-align:left;border:0;border-top:3px solid #111;background:none;padding:10px 0;min-height:86px;font-size:20px}
+.sms{background:#fff;color:#111;padding:18px 20px;margin:26px 0 12px;font-size:20px}.go1{display:inline-block;background:#111;color:#fff;text-decoration:none;padding:18px 26px;font-size:22px}.go1:hover{background:#e8261c}
+.rack button:last-child{border-bottom:3px solid #111}.rack img{width:70px;transition:transform .45s cubic-bezier(.3,1.5,.5,1),opacity .2s}.rack b{font:clamp(34px,3.2vw,50px)/.9 LG;text-transform:uppercase;display:block}
+.rack button:hover img{transform:rotate(60deg)}.rack [aria-pressed=true] img{opacity:.18;transform:scale(.7)}.rack em{font-style:normal;background:#111;color:#fff;padding:8px 12px;min-width:74px;text-align:center}.rack [aria-pressed=true] em{background:#e8261c}
+.pin{position:relative;aspect-ratio:1;width:100%;max-width:760px;justify-self:center}
+.pin:before{content:"";position:absolute;inset:0;border-radius:50%;border:3px dashed #1115}
+.pin img{position:absolute;left:50%;top:50%;width:var(--w);transform:translate(-50%,-50%);animation:slam .5s cubic-bezier(.3,0,.2,1) both;filter:drop-shadow(0 12px 10px #0007)}
+@keyframes slam{0%{transform:translate(-50%,-50%) scale(1.9) rotate(-120deg);opacity:0}65%{transform:translate(-50%,-50%) scale(.97) rotate(4deg);opacity:1}100%{transform:translate(-50%,-50%)}}
+.verdict{position:absolute;left:0;right:0;bottom:-6px;text-align:center;pointer-events:none}.verdict span{display:inline-block;background:#111;color:#fff;font:clamp(28px,3.1vw,50px)/1 LG;text-transform:uppercase;padding:14px 22px 12px}
+.first{background:#ffd21a;padding:clamp(56px,7vw,110px) clamp(16px,3vw,44px)}.first h2{font-size:clamp(70px,12.8vw,230px)}
+.first ol{list-style:none;padding:0;margin-top:clamp(28px,4vw,56px);display:grid;grid-template-columns:1fr 1.6fr 2.6fr 3.4fr 1.7fr;gap:0}
+.first li{border-left:4px solid #111;padding:0 18px 0 16px}.first li b{display:block;font:clamp(46px,5vw,84px)/.9 LG}.first li p{margin-top:10px;font-size:21px}
+.gran{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);background:#123fae;color:#fff}.gran img{width:100%;height:100%;object-fit:cover}
+.gran div{padding:clamp(40px,5vw,84px) clamp(16px,4vw,64px);align-self:end}.gran h2{font-size:clamp(76px,10.4vw,186px)}.gran p{font-size:23px;margin:24px 0;max-width:22em}
+.gran a{display:inline-block;background:#fff;color:#111;text-decoration:none;padding:18px 26px;font-size:22px}.gran a:hover{background:#ffd21a}
+.hero h1{white-space:nowrap;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;will-change:transform;z-index:2}.hero h1.on{cursor:grabbing}
+.grab{position:absolute;left:clamp(16px,3vw,44px);top:calc(18px + 3.4em);z-index:3;border:0;background:#ffd21a;color:#111;font-size:22px;line-height:1.15;padding:16px 22px;touch-action:none;-webkit-touch-callout:none;user-select:none;-webkit-user-select:none}.grab:hover{background:#ffe05c}.grab.on{background:#fff}
+@media(max-width:800px){.grab{top:auto;bottom:calc(27vw + 92px);font-size:20px;padding:15px 18px}.bar{bottom:0}.bar a{align-self:flex-end;margin-bottom:calc(27vw + 4px)}.load{overflow:hidden}.hero{height:calc(88svh - 33px)}.hero h1{font-size:33.4vw;line-height:.8}.hero>img{object-position:52% 0}.load,.gran{grid-template-columns:1fr}.pin{order:0;max-width:330px}.load .r{order:1}
+.first ol{grid-template-columns:1fr;gap:26px}.first li:nth-child(1){margin-right:60%}.first li{margin-right:0!important}.gran img{height:auto}.gran h2{font-size:25vw}.load h2{font-size:26vw}}
+</style></head>
+<body data-trade="an independent gym or studio" data-ask="Fill the six o'clock class from your own page.">
+<main>
+<section class="hero"><img src="../src/img/gym-hero.jpg" alt="A woman pulls a heavy deadlift in a brick garage gym while members cheer behind her"><div class="bar"><p data-name="Your gym's name"></p><a href="#in">Come and try it</a></div><button type="button" class="grab" id="grab" aria-live="polite">Hold here to lift it</button><h1 id="lh">Pick it up</h1></section>
+<section class="load"><div class="r"><h2>Load your week</h2><p class="lead">Add a plate for every day you can honestly give us. Start with one. Everyone does.</p><div class="rack" id="rack"></div><p class="sms" id="out" aria-live="polite"></p><a class="go1" id="go1">Text us and come in</a></div><div class="pin" id="pin" aria-live="polite"><p class="verdict"><span id="v">Empty pin. Fine place to start</span></p></div></section>
+<section class="first"><h2>Your first hour</h2><ol><li><b>0:00</b><p>Somebody learns your name.</p></li><li><b>0:05</b><p>You tell us what hurts and what you hated about the last gym.</p></li><li><b>0:15</b><p>Four movements with an empty bar. Nobody's looking. They're all counting.</p></li><li><b>0:30</b><p>A short, honest workout with a coach next to you. You finish it. That part isn't optional, the speed is.</p></li><li><b>0:55</b><p>Sit on the floor. Talk. Decide tomorrow.</p></li></ol></section>
+<section class="gran" id="in"><img src="../src/img/p-gym.jpg" alt="A grandmother in a floral dress presses a blue sofa overhead while two children sit on it eating popcorn" loading="lazy" width="1606" height="2000"><div><h2>Strong is for Tuesday night</h2><p>For stairs, suitcases, grandchildren and furniture. We train people who have other things to do.</p><a id="go" href="#">Text us and come in</a></div></section>
+</main>
+<script>
+var $=function(i){return document.getElementById(i)},P=[['Lift','Barbells. Slow, heavy, plenty of rest.'],['Breathe','Rower, bike, sled. You\'ll want to lie down after.'],['Bend','Hips, shoulders, everything your desk did.'],['Carry','Pick up odd things and walk with them.'],['Rest','Counts as training. It gets a plate too.']],on=[],W=[100,79,61,45,29];
+P.forEach(function(p,i){var b=document.createElement('button');b.type='button';b.innerHTML='<img alt="" src="../src/img/plate'+i+'.webp"><span><b></b><i style="font-style:normal"></i></span><em>Add</em>';b.querySelector('b').textContent=p[0];b.querySelector('i').textContent=p[1];b.setAttribute('aria-pressed',false);b.onclick=function(){t(i)};$('rack').appendChild(b)});
+var V=['Empty pin. Fine place to start','One day. That\'s the hard one done','Two days. The stairs get shorter','Three days. People will ask','Four days. Buy a second towel','Five. We\'ll save you a hook'];
+function t(i){var k=on.indexOf(i);k<0?on.push(i):on.splice(k,1);var b=$('rack').children[i];b.setAttribute('aria-pressed',k<0);b.querySelector('em').textContent=k<0?'Take off':'Add';
+ if(k<0){var m=new Image();m.src='../src/img/plate'+i+'.webp';m.alt=P[i][0]+' plate';m.dataset.i=i;m.style.cssText='--w:'+W[i]+'%;z-index:'+(i+1);$('pin').insertBefore(m,$('pin').lastElementChild)}else{$('pin').querySelector('[data-i="'+i+'"]').remove()}
+ $('pin').lastElementChild.style.zIndex=9;$('v').textContent=V[on.length];var w=on.map(function(k){return P[k][0].toLowerCase()}),l=w.pop(),s='Hi, I\'d like to try a first hour.'+(l?' I can give you '+on.length+(on.length>1?' days':' day')+' a week: '+(w.length?w.join(', ')+' and ':'')+l+'.':'');$('out').textContent=s;$('go').href=$('go1').href=KIT.text(s)}
+
+var LH=0,LV=0,hold=false,raf=0,last=0,done=false,RM=matchMedia('(prefers-reduced-motion:reduce)').matches,h1=$('lh'),hero=h1.parentNode;
+function put(k){var m=hero.clientHeight*(innerWidth<800?.34:.46),j=hold&&!RM&&LH<1,a=j?1.5+LH*6:0,x=(Math.random()-.5)*a,r=j?(Math.random()-.5)*.5*(1+LH):0;h1.style.transform=LH||k?'translate('+x+'px,'+(-LH*m+(k||0))+'px) rotate('+r+'deg)':''}
+function say(x){if($('grab').textContent!==x)$('grab').textContent=x}
+function thud(){if(RM)return;[[-16,40],[6,110],[-5,170],[0,230]].forEach(function(q){setTimeout(function(){if(!hold){put(q[0]);hero.firstElementChild.style.marginTop=q[0]/2+'px'}},q[1])})}
+function step(now){var dt=Math.min(.25,(now-last)/1000);last=now;
+ if(hold){if(!done){LH=Math.min(1,LH+dt/2.1*(LH>.45&&LH<.72?.5:1));if(LH>=1){done=true;say('That counts. Let go');if(navigator.vibrate)navigator.vibrate(60)}else if(LH>.45)say('Keep going, they\'re watching');else say('Heavier than it looks')}}
+ else{LV+=dt*5.5;LH-=LV*dt;if(LH<=0){var hard=LV>.8;LH=0;LV=0;raf=0;put(0);if(hard)thud();return}}
+ put(0);raf=requestAnimationFrame(step)}
+function go0(){if(hold)return;hold=true;LV=0;if(!LH)done=false;$('grab').classList.add('on');h1.classList.add('on');if(!raf){last=performance.now();raf=requestAnimationFrame(step)}}
+function end0(){if(!hold)return;hold=false;$('grab').classList.remove('on');h1.classList.remove('on');say(done?'Good. Lift it again':LH>.5?'So close. Hold a bit longer':'Hold it, don\'t let go')}
+[$('grab'),h1].forEach(function(el){el.addEventListener('pointerdown',function(e){if(e.button)return;try{el.setPointerCapture(e.pointerId)}catch(x){}go0()});['pointerup','pointercancel','lostpointercapture'].forEach(function(k){el.addEventListener(k,end0)});el.addEventListener('contextmenu',function(e){e.preventDefault()})});
+$('grab').addEventListener('blur',end0);$('grab').addEventListener('keydown',function(e){if(e.key==' '||e.key=='Enter'){e.preventDefault();go0()}});$('grab').addEventListener('keyup',function(e){if(e.key==' '||e.key=='Enter')end0()});
+t(0);
+window.SHOW=function(){[1,2,3,4].forEach(function(i){if(on.indexOf(i)<0)t(i)});scrollTo(0,document.querySelector('.load').offsetTop)};
+</script></body></html>

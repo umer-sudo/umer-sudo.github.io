@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Open at three in the morning · Drifted samples</title><meta name="robots" content="noindex,nofollow"><meta property="og:title" content="Open at three in the morning · Drifted samples"><meta property="og:description" content="A sample page made by Drifted. Not a real business."><meta property="og:image" content="https://driftedmarketing.com/samples/shots/00-w2.jpg"><script src="offer.js"></script><script src="src/niches.js"></script><script src="src/kit.js"></script><link rel="stylesheet" href="src/kit.css">
+<style>
+body{background:#0A0A0B;color:#fff;font:600 19px/1.45 Schibsted,sans-serif}h1,h2{font-weight:900;letter-spacing:-.05em;line-height:.9;text-wrap:balance}
+.st{position:relative;height:calc(100svh - 33px);min-height:620px;overflow:hidden}.st img{width:100%;height:100%;object-fit:cover;object-position:74% 60%}
+.st h1{position:absolute;left:clamp(18px,3vw,44px);top:clamp(30px,5vw,70px);font-size:clamp(66px,9.4vw,170px);max-width:5.6em}
+.st p{position:absolute;left:clamp(18px,3vw,44px);bottom:clamp(24px,4vw,56px);font-size:clamp(20px,1.7vw,26px);max-width:21em}
+.wall{display:grid;grid-template-columns:1fr 1fr}.wall a{position:relative;display:block;overflow:hidden;color:#fff;text-decoration:none}.wall img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .5s cubic-bezier(.2,.8,.2,1)}.wall a:hover img{transform:scale(1.035)}
+.wall span{display:block;background:#0A0A0B;padding:16px clamp(18px,3vw,44px) 26px;font-weight:900;font-size:clamp(24px,2.6vw,42px);letter-spacing:-.035em;line-height:1.05}.wall a:hover span{color:#AFE304}
+.st img{transition:filter .9s steps(5,jump-none)}.st.shut img{filter:brightness(.2) saturate(.55)}
+.sign{position:absolute;right:clamp(28px,5vw,84px);bottom:clamp(28px,5vw,70px);width:clamp(210px,19vw,300px);aspect-ratio:1.5;border:0;padding:0;background:none;color:inherit;perspective:900px;z-index:2;transform-origin:50% -70px;animation:sw 1.6s ease-out .5s 1}
+@keyframes sw{0%,100%{transform:rotate(0)}20%{transform:rotate(5deg)}45%{transform:rotate(-3.5deg)}70%{transform:rotate(1.6deg)}}
+.sign:before{content:"";position:absolute;left:50%;top:-52px;width:78px;height:78px;border:solid #d9d2c2;border-width:3px 0 0 3px;transform:translateX(-50%) rotate(45deg);z-index:-1}
+.sign>span{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.3,1.35,.5,1)}.shut .sign>span{transform:rotateY(180deg)}
+.sign b{position:absolute;inset:0;display:grid;place-content:center;text-align:center;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:10px;font-weight:900;font-size:clamp(56px,5.2vw,82px);letter-spacing:-.05em;line-height:.9;background:#fff4d8;color:#c21d12;border:7px solid #c21d12;outline:6px solid #fff4d8}.sign b+b{transform:rotateY(180deg);background:#c21d12;color:#fff4d8;border-color:#fff4d8;outline-color:#c21d12}
+.sign small{font-size:17px;letter-spacing:0;font-weight:700;margin-top:12px;line-height:1}.sign:hover>span{transform:rotateY(16deg)}.shut .sign:hover>span{transform:rotateY(196deg)}
+@media(prefers-reduced-motion:reduce){.sign{animation:none}.sign>span,.st img{transition:none}}
+@media(max-width:800px){.sign{right:20px;bottom:166px;width:158px}.sign b{font-size:42px;border-width:5px;outline-width:4px}.sign small{font-size:15px;margin-top:8px}.wall{grid-template-columns:1fr}.st{display:flex;flex-direction:column;height:calc(100svh - 33px)}.st h1,.st p{position:static;padding:22px 18px;max-width:none}.st h1{font-size:17vw}.st img{order:1;flex:1;min-height:0;height:0;object-position:80% 62%}.st p{order:2}}
+</style></head>
+<body data-top="Samples made by Drifted. Not real businesses." data-trade="you" data-ask="Which one is closest to what you do?">
+<main><section class="st"><img src="src/img/general.jpg" alt="A dark main street before dawn, one lit shop, and a line of people in pajamas waiting outside"><h1 id="h" aria-live="polite">Open at three in the morning</h1><button type="button" class="sign" id="sign" aria-label="Flip the sign to closed"><span><b>Open<small>Flip me</small></b><b>Closed<small>Flip me back</small></b></span></button><p>Sample websites, one for each kind of business. They all do something. Go and touch them.</p></section>
+<section class="wall" id="wall"></section></main>
+<script>
+document.getElementById('sign').onclick=function(){var s=this.parentNode.classList.toggle('shut');this.setAttribute('aria-label','Flip the sign to '+(s?'open':'closed'));document.getElementById('h').textContent=s?'Closed. Now what?':'Open at three in the morning'};
+var T={'09':'Turn over the pocket watch','01':'Mow the yard','02':'Go pink','03':'Pick it up','04':'Admit what you did','05':'Eat the croissant','06':'Turn the key','07':'Fix the tub','08':'Be nervous','10':'Stay until the fox'};
+NICHES.forEach(function(n){if(n.general||n.hide)return;var a=document.createElement('a'),i=new Image(),s=document.createElement('span');a.href=n.slug+'/';i.src='shots/'+n.id+'-w2.jpg';i.alt='Sample page: '+n.short;i.loading='lazy';s.textContent=n.do||T[n.id]||n.short;a.append(i,s);document.getElementById('wall').appendChild(a)});
+</script></body></html>

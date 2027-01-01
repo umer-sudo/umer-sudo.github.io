@@ -1,0 +1,68 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Who touched it? · sample by Drifted</title><meta name="robots" content="noindex,nofollow"><meta property="og:title" content="Who touched it? · sample by Drifted"><meta property="og:description" content="A sample page made by Drifted. Not a real business."><meta property="og:image" content="https://driftedmarketing.com/samples/shots/12-w2.jpg"><script src="../offer.js"></script><script src="../src/kit.js"></script><link rel="stylesheet" href="../src/kit.css">
+<style>
+@font-face{font-family:Round;src:url(../src/img/b-font-round.woff2)}
+@font-face{font-family:Sof;src:url(../src/fonts/SofiaSansCondensed-600.woff2)}
+:root{--p:#f3dfb4;--i:#142b33}
+body{background:#f3dfb4;color:#142b33;font:600 22px/1.32 Sof,sans-serif}
+h1,h2{font-family:Round;font-weight:400;line-height:.86;letter-spacing:-.045em}
+.room{height:calc(100svh - 33px);min-height:640px;max-height:1080px;display:grid;grid-template-columns:minmax(0,1.62fr) minmax(400px,1fr);background:var(--p);overflow:hidden}
+.pic{position:relative;overflow:hidden}.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:51% 50%}
+.name{position:absolute;z-index:3;left:clamp(18px,2.4vw,38px);top:22px;font:400 clamp(22px,1.9vw,30px)/1 Round;letter-spacing:-.03em;color:#fff;text-shadow:0 1px 14px #0009;max-width:10em}
+.side{padding:clamp(20px,2.4vw,40px) clamp(18px,2.2vw,36px) 22px;display:flex;flex-direction:column;justify-content:space-between;gap:10px;color:var(--i);position:relative}
+.side h1{font-size:min(8.4vw,18.5svh);margin-left:-.03em}.side h1 span{display:inline-block;transform-origin:50% 0;will-change:transform}
+.dial{position:relative;width:min(31vw,48svh);aspect-ratio:834/844;margin:0 auto;touch-action:none;cursor:grab;border-radius:50%;-webkit-user-select:none;user-select:none;filter:drop-shadow(0 18px 16px #0005)}.dial:active{cursor:grabbing}
+.dial img{width:100%;height:100%;display:block;pointer-events:none}
+.dial b{position:absolute;inset:0;display:grid;place-items:center;font:400 min(9vw,14svh)/1 Round;letter-spacing:-.06em;color:#142b33;pointer-events:none;padding-left:.12em}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px}.row p{text-align:center;font-size:clamp(20px,1.6vw,25px);line-height:1.12;min-height:2.3em;display:grid;place-items:center;flex:1}
+.row button{flex:none;border:0;width:62px;height:62px;border-radius:50%;background:var(--i);color:var(--p);font:400 38px/1 Round}.row button:hover{opacity:.8}
+.vent{background:#e8e4da;padding:clamp(56px,6vw,96px) 0 0}.vent h2{font-size:clamp(64px,10.4vw,186px);padding:0 clamp(18px,2.4vw,38px) .32em}
+.slat{border-top:22px solid #23211d;background:linear-gradient(#fffdf6,#dcd6c7 82%,#b9b2a0);padding:26px clamp(18px,2.4vw,38px) 28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:20px 50px;align-items:baseline}
+.slat b{font:400 clamp(34px,4vw,70px)/.95 Round;letter-spacing:-.04em}.slat span{font-size:clamp(21px,1.6vw,26px);max-width:27em}.vent:after{content:"";display:block;height:22px;background:#23211d}
+.pen{position:relative;background:#c9d3d2;height:min(1080px,120vh);overflow:hidden}.pen img{position:absolute;right:0;top:0;width:62%;height:100%;object-fit:cover;object-position:40% 45%}
+.pen h2{position:absolute;left:clamp(18px,2.4vw,38px);bottom:.3em;font-size:clamp(80px,11.6vw,206px);width:3.1em}
+.ask{background:#123a44;color:#fff4dc;padding:clamp(56px,6.4vw,104px) clamp(18px,2.4vw,38px)}.ask h2{font-size:clamp(62px,9.4vw,168px)}.ask>p{font-size:23px;margin:20px 0 28px}
+.plan{display:grid;grid-template-columns:1.3fr 1fr .8fr 1.2fr;grid-template-rows:repeat(2,clamp(150px,15vw,240px));border:12px solid #fff4dc;background:#fff4dc;gap:10px}
+.plan button{border:0;background:#1b4e5a;color:#fff4dc;text-align:left;padding:16px;font:400 clamp(24px,2.1vw,36px)/1 Round;letter-spacing:-.03em;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;transition:background .2s}
+.plan button em{font:600 21px/1 Sof;letter-spacing:0;font-style:normal}.plan button:hover{background:#24616f}
+.plan button[data-s="1"]{background:#bfe9ff;color:#0a3550}.plan button[data-s="2"]{background:#ff5a1f;color:#2b0a00}
+.plan button:nth-child(1){grid-row:span 2}.plan button:nth-child(4){grid-column:span 1}.plan button:nth-child(5){grid-column:span 2}
+.end{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:22px;align-items:center;margin-top:28px}.end p{font-size:clamp(23px,2vw,30px);line-height:1.25}
+.send{background:#ffc83d;color:#142b33;text-decoration:none;font:400 25px/1 Round;letter-spacing:-.03em;padding:22px 30px;border-radius:99px;text-align:center}.send:hover{background:#ffda7a}.send[aria-disabled=true]{background:#2b5a66;color:#d9e8e6}
+@media(max-width:800px){.room{grid-template-columns:1fr;grid-template-rows:33% 1fr;min-height:640px}.pic img{object-position:47% 70%}.side{padding:14px 18px 14px}.side h1{font-size:min(15.4vw,8svh)}.dial{width:min(66vw,31svh)}.dial b{font-size:min(19vw,9svh)}.name{max-width:14em}
+.slat,.end{grid-template-columns:1fr;gap:10px}.pen{height:auto}.pen img{position:static;width:100%;height:118vw}.pen h2{position:static;padding:22px 18px 34px;width:auto;font-size:25vw}.plan{grid-template-columns:1fr 1fr;grid-template-rows:none;grid-auto-rows:132px}.plan button:nth-child(n){grid-column:auto}.plan button:nth-child(1){grid-row:span 2}.plan button:nth-child(6){grid-column:span 2}}
+</style></head>
+<body data-trade="heating and cooling crews" data-ask="Everybody in that house has a phone. Be the number they already have.">
+<main>
+<section class="room" id="rm"><div class="pic"><p class="name" data-name="Your heating and air name"></p><img src="../src/img/b-room-ok.jpg" alt="A family of three and a shaggy dog sit stiffly on a mustard sofa, staring at you"><img id="hot" src="../src/img/b-room-hot.jpg" alt="" style="opacity:0"><img id="cold" src="../src/img/b-room-cold.jpg" alt="" style="opacity:0"></div>
+ <div class="side"><h1 id="h" aria-label="Who touched it?"></h1><div class="dial" id="d" role="slider" tabindex="0" aria-label="Thermostat" aria-valuemin="40" aria-valuemax="104" aria-valuenow="70"><img id="di" src="../src/img/b-dial.webp" alt=""><b id="n">70</b></div><div class="row"><button type="button" id="dn" aria-label="Colder">−</button><p id="p" aria-live="polite">Turn the dial.</p><button type="button" id="upb" aria-label="Warmer">+</button></div></div>
+</section>
+<section class="vent"><h2>Try this first</h2><div class="slat"><b>Slide out the filter</b><span>If you can't see light through it, the whole house has been breathing through a sweater.</span></div><div class="slat"><b>Look behind the sofa</b><span>There's a vent back there. There is always a vent back there.</span></div><div class="slat"><b>Change the batteries</b><span>A blank thermostat is often just a tired one. Two AAs, usually.</span></div><div class="slat"><b>Rinse the outside unit</b><span>Leaves, fluff, one tennis ball. Turn it off, then use a garden hose, gently.</span></div></section>
+<section class="pen"><img src="../src/img/b-p-hvac.jpg" alt="A penguin relaxes in a plaid armchair with its feet up while the owner stands behind in a winter coat holding a mug" loading="lazy" width="1400" height="1744"><h2>He likes it</h2></section>
+<section class="ask"><h2>Which room is it?</h2><p>Tap once if it's freezing. Tap again if it's boiling.</p><div class="plan" id="plan"></div><div class="end"><p id="note" aria-live="polite">Everything's fine, apparently.</p><a class="send" id="send" aria-disabled="true">Text the crew</a></div></section>
+</main>
+<script>
+var $=function(i){return document.getElementById(i)},T=70,A=70,d=$('d'),hist=70,touched=false,t0=0,Ls=[];
+'Who|touched|it?'.split('|').forEach(function(w,i){if(i)$('h').appendChild(document.createElement('br'));w.split('').forEach(function(c){var s=document.createElement('span');s.textContent=c;s.setAttribute('aria-hidden',true);$('h').appendChild(s);Ls.push(s)})});
+var K=[1,.3,.8,.5,1.1,.2,.7,.4,.95,.6,.25,.9,.5,.75,.35];
+function mix(a,b,k){return 'rgb('+a.map(function(v,i){return Math.round(v+(b[i]-v)*k)}).join()+')'}
+function set(v){T=Math.max(40,Math.min(104,v));d.setAttribute('aria-valuenow',Math.round(T));var r=Math.round(T);$('p').textContent=r<48?'The dog has stopped blinking.':r<56?'Grandma is wearing the curtains.':r<65?'Somebody say something.':r<75?'Good. Now nobody touch it.':r<83?'It\'s a little close in here.':r<93?'Dad has taken his shoes off.':'The plant is gone.'}
+function paint(t){var dt=Math.max(0,Math.min(.05,(t-t0)/1000||0));t0=t;if(!touched&&!KIT.rm&&t>1400)T=70+20*Math.sin((t-1400)/1500);A+=(T-A)*Math.min(1,dt*(KIT.rm?40:7));
+ var c=Math.max(0,Math.min(1,(66-A)/18)),h=Math.max(0,Math.min(1,(A-75)/20));$('cold').style.opacity=c;$('hot').style.opacity=h;$('n').textContent=Math.round(A);$('di').style.transform='rotate('+((A-70)*4.6)+'deg)';
+ document.documentElement.style.setProperty('--p',c?mix([243,223,180],[190,231,250],c):mix([243,223,180],[255,112,38],h));
+ Ls.forEach(function(s,i){var k=K[i],x=c&&!KIT.rm?Math.sin(t/19+i*2)*c*2.6:0;s.style.transform='translate('+x+'px,'+(h*k*10)+'px) scaleY('+(1+h*k*.3)+') rotate('+(h*(k-.6)*7)+'deg)'});requestAnimationFrame(paint)}
+function ang(e){var r=d.getBoundingClientRect();return Math.atan2(e.clientY-r.top-r.height/2,e.clientX-r.left-r.width/2)*180/Math.PI}
+var dr=false,la=0;d.addEventListener('pointerdown',function(e){if(!touched){touched=true;set(A)}dr=true;la=ang(e);d.setPointerCapture(e.pointerId)});d.addEventListener('pointermove',function(e){if(!dr)return;var a=ang(e),q=a-la;if(q>180)q-=360;if(q<-180)q+=360;la=a;set(T+q/4.6)});
+['pointerup','pointercancel'].forEach(function(n){d.addEventListener(n,function(){dr=false})});
+function nud(v){if(!touched)T=A;touched=true;set(T+v)}d.addEventListener('keydown',function(e){var k={ArrowUp:3,ArrowRight:3,ArrowDown:-3,ArrowLeft:-3,Home:-99,End:99}[e.key];if(k){e.preventDefault();nud(k)}});$('dn').onclick=function(){nud(-8)};$('upb').onclick=function(){nud(8)};
+requestAnimationFrame(paint);
+var RM=['Living room','Kitchen','Hall','My room','The kids\' room','Office'],ST=[0,0,0,0,0,0],W=['Just right','Freezing','Boiling'];
+RM.forEach(function(r,i){var b=document.createElement('button');b.type='button';b.innerHTML='<span></span><em>Just right</em>';b.firstChild.textContent=r;b.onclick=function(){ST[i]=(ST[i]+1)%3;b.dataset.s=ST[i];b.lastChild.textContent=W[ST[i]];tell()};$('plan').appendChild(b)});
+function L(k){return RM.filter(function(r,i){return ST[i]==k}).map(function(r){return r=='My room'?'my room':'the '+r.replace(/^The /,'').toLowerCase()})}
+function AND(l){return l.length>1?l.slice(0,-1).join(', ')+' and '+l[l.length-1]:l[0]}
+function tell(){var c=L(1),h=L(2),s=$('send');if(!c.length&&!h.length){$('note').textContent='Everything\'s fine, apparently.';s.removeAttribute('href');s.setAttribute('aria-disabled',true);return}var a=[];if(c.length)a.push(AND(c)+(c.length>1?' are':' is')+' freezing');if(h.length)a.push(AND(h)+(h.length>1?' are':' is')+' boiling');var t=a.join(', and ');t='Hi, '+t+'. Could you come and take a look?';$('note').textContent=t;s.href=KIT.text(t);s.setAttribute('aria-disabled',false)}
+
+var who=0,creep=0;function calm(){clearTimeout(who);clearInterval(creep)}function sneak(){calm();if(!document.querySelector('#d,[role=slider]').contains(document.activeElement)&&0)return;who=setTimeout(function(){if(Math.abs(T-69)<4)return;var s=T>69?-1:1,n=0;creep=setInterval(function(){set(T+s*.5);if(++n>=8){clearInterval(creep);$('p').textContent='You let go. Somebody touched it.'}},KIT.rm?1:110)},6000)}
+['pointerdown','keydown'].forEach(function(e){addEventListener(e,calm)});['pointerup','keyup'].forEach(function(e){addEventListener(e,function(v){if(v.target.closest&&v.target.closest('section')===d.closest('section'))sneak()})});
+window.SHOW=function(){touched=true;set(43);A=46};
+</script></body></html>

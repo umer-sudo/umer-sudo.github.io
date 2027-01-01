@@ -1,0 +1,75 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Go on, then · sample by Drifted</title><meta name="robots" content="noindex,nofollow"><meta property="og:title" content="Go on, then · sample by Drifted"><meta property="og:description" content="A sample page made by Drifted. Not a real business."><meta property="og:image" content="https://driftedmarketing.com/samples/shots/02-w2.jpg"><script src="../offer.js"></script><script src="../src/kit.js"></script><link rel="stylesheet" href="../src/kit.css">
+<style>
+@font-face{font-family:Dela;src:url(../src/fonts/DelaGothicOne-400.woff2)}
+@font-face{font-family:Fig;src:url(../src/fonts/Figtree.woff2);font-weight:300 900}
+:root{--look:#c44a17;--on:#fff}
+body{background:#0f86c6;color:#071018;font:500 18px/1.5 Fig,sans-serif}
+h1,h2,h3{font-family:Dela,sans-serif;font-weight:400;line-height:.98;letter-spacing:-.03em;text-wrap:balance}
+.chair{position:relative;height:calc(100svh - 33px);min-height:640px;overflow:hidden;background:var(--look);color:var(--on);transition:background .6s,color .3s}
+.look{position:absolute;left:51.5%;bottom:0;height:90%;aspect-ratio:1/1.18;transform:translateX(-50%);border:14px solid #fff;border-bottom:0;border-radius:50% 50% 0 0/42% 42% 0 0;overflow:hidden;background:#098cc2;box-shadow:0 0 0 3px #071018,inset 0 0 0 3px #071018}
+.look img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%;clip-path:inset(0 0 100% 0)}
+.look img.on{clip-path:inset(0)}.look img.in{animation:drop .75s cubic-bezier(.7,0,.2,1) forwards}
+@keyframes drop{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
+.nm{position:absolute;left:clamp(18px,3vw,44px);top:26px;font-family:Dela;font-size:20px;z-index:4}
+.book{position:absolute;right:clamp(18px,3vw,44px);top:16px;z-index:4;background:#071018;color:#fff;text-decoration:none;font-weight:700;padding:15px 22px;border-radius:0 0 18px 18px}.book:hover{background:var(--look);color:var(--on)}
+.say{position:absolute;z-index:3;left:clamp(18px,3vw,44px);bottom:clamp(24px,4vw,56px);width:min(25vw,440px)}
+.say h1{font-size:clamp(48px,5.4vw,104px)}.say p{margin-top:18px;font-size:clamp(17px,1.4vw,21px);max-width:20em}
+.ring{position:absolute;z-index:3;right:clamp(18px,3vw,44px);top:150px;display:flex;gap:12px}
+.ring:before{content:"";position:absolute;left:-14px;right:-14px;top:-18px;height:12px;border-radius:9px;background:linear-gradient(#fff,#9aa7b0 45%,#5b6872)}
+.ring button{border:0;padding:0;background:none;width:clamp(54px,4.6vw,80px);display:block;transform-origin:50% -10px;transition:transform .5s cubic-bezier(.2,1.6,.4,1)}
+.ring button:hover{transform:rotate(4deg)}.ring button[aria-pressed=true]{transform:translateY(34px)}
+.ring i{display:block;height:clamp(230px,42vh,430px);background-size:cover;border-radius:4px 4px 46% 46%/4px 4px 14% 14%;box-shadow:inset 14px 0 16px -10px #0007,inset -14px 0 16px -10px #0007,0 18px 22px -8px #0006}
+.ring span{display:block;margin-top:12px;font-weight:700;font-size:16px}
+.time{background:var(--look);color:var(--on);transition:background .5s,color .5s;padding:clamp(64px,9vw,140px) clamp(18px,3vw,44px)}
+.time h2{font-size:clamp(42px,7.4vw,124px)}
+.seg{display:grid;grid-template-columns:20fr 60fr 180fr;gap:0;margin-top:clamp(32px,4vw,60px);border:4px solid currentColor}
+.seg button{border:0;background:none;padding:22px 16px;font-family:Dela;font-size:clamp(17px,2vw,30px);text-align:left;border-right:4px solid var(--on);min-width:112px;line-height:1.05}.seg button:last-child{border:0}
+.seg button[aria-pressed=true]{background:var(--on);color:var(--look)}
+.time ul{list-style:none;padding:0;margin-top:26px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;min-height:120px}.time li{font-size:clamp(20px,2vw,28px);line-height:1.2;font-weight:600}
+.braid{position:relative}.braid img{width:100%;height:min(112vh,1180px);object-fit:cover;object-position:50% 62%}
+.braid h2{position:absolute;left:clamp(18px,3vw,44px);bottom:clamp(28px,6vw,90px);font-size:clamp(44px,9vw,160px);color:#071018;max-width:3.4em}
+.wrong{background:#ff9fd0;padding:clamp(64px,9vw,140px) clamp(18px,3vw,44px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(30px,6vw,96px)}
+.wrong h2{font-size:clamp(42px,6vw,98px)}
+.chips{display:flex;flex-wrap:wrap;gap:12px}.chips button{border:3px solid #071018;background:none;border-radius:99px;padding:14px 20px;font-weight:700;font-size:18px}.chips button:hover{background:#fff6}.chips button[aria-pressed=true]{background:#071018;color:#ff9fd0}
+.out{margin-top:24px;background:#fff;padding:22px;border-radius:22px 22px 22px 4px;font-size:20px;min-height:112px}
+.send{display:inline-block;margin-top:16px;background:#071018;color:#fff;text-decoration:none;font-weight:700;padding:17px 26px;border-radius:99px}.send:hover{background:#2b3a48}
+@media(max-width:800px){
+ .chair{height:auto;min-height:0;padding-bottom:26px;display:flex;flex-direction:column}.look{position:relative;left:0;transform:none;width:auto;height:auto;order:0;aspect-ratio:1/1.12;margin:64px 14px 0;border-width:9px 9px 0}
+ .nm{top:18px;font-size:17px}.book{padding:12px 16px;font-size:16px;top:0}
+ .ring{position:relative;right:0;top:0;order:1;margin:-58px 24px 0;gap:10px;justify-content:space-between}.ring button{width:23%}.ring{color:var(--on)}.ring i{height:108px;border-radius:4px 4px 40% 40%/4px 4px 22% 22%}.ring button[aria-pressed=true]{transform:translateY(16px)}
+ .say{position:relative;left:0;bottom:0;width:auto;order:2;padding:34px 18px 0}.say h1{font-size:17vw}.say p{min-height:5.2em}
+ .seg{grid-template-columns:1fr}.seg button{border-right:0;border-bottom:4px solid var(--on)}.time ul{grid-template-columns:1fr;gap:12px;min-height:190px}
+ .braid img{height:128vw;object-position:50% 60%}.braid h2{top:auto;bottom:26px;left:18px;right:auto;text-align:left;font-size:13vw;max-width:4.2em}.wrong{grid-template-columns:1fr}
+}
+</style></head>
+<body data-trade="a salon" data-ask="Your chair, your colors, your name on the glass.">
+<main>
+<section class="chair"><p class="nm" data-name="Your salon's name"></p><a class="book" href="#wrong">Book a chair</a>
+ <div class="look" id="look"></div>
+ <div class="ring" id="ring" role="group" aria-label="Pick a look"></div>
+ <div class="say" aria-live="polite"><h1 id="h"></h1><p id="t"></p></div></section>
+<section class="time"><h2>How long do you have?</h2><div class="seg" id="seg"></div><ul id="menu" aria-live="polite"></ul></section>
+<section class="braid"><img src="../src/img/p-hair.jpg" alt="An enormous copper braid runs out of a pink salon door and down the sidewalk" loading="lazy" width="1606" height="2000"><h2>Word gets out</h2></section>
+<section class="wrong" id="wrong"><h2>What did the last place get wrong?</h2><div><p style="margin-bottom:18px">Tick it now. Whoever cuts your hair reads this before you sit down.</p><div class="chips" id="chips"></div><p class="out" id="out" aria-live="polite"></p><a class="send" id="send">Text this and book</a></div></section>
+</main>
+<script>
+var $=function(i){return document.getElementById(i)},L=[
+['copper','Copper','#c44a17','#fff','Go copper','Loud in the sun, warm indoors. It fades faster than any other shade, so the gloss is part of the plan.','70% 74%'],
+['blonde','Blonde','#f2e3bd','#071018','Go blonde','Starting dark? It takes two sittings and we\'ll say so before you sit down.','30% 40%'],
+['black','Curl','#1b1420','#fff','Keep the curl','Cut dry, one curl at a time, so it falls where it already wants to live.','16% 62%'],
+['pink','Pink','#ff4f9d','#071018','Oh, go on','It needs a light base and a bit of nerve. We\'ve got the base.','50% 6%']],cur=-1,man=false;
+L.forEach(function(l,i){var m=new Image();m.src='../src/img/hair-'+l[0]+'.jpg';m.alt=i?'':'Portrait of the same woman with '+l[1]+' hair';$('look').appendChild(m);
+ var b=document.createElement('button');b.type='button';b.innerHTML='<i></i><span></span>';b.firstChild.style.backgroundImage='url(../src/img/lock-'+l[0]+'.jpg)';b.lastChild.textContent=l[1];b.onclick=function(){man=true;look(i);msg()};$('ring').appendChild(b)});
+function look(i){if(i===cur)return;var I=$('look').children;[].forEach.call(I,function(m,j){m.classList.remove('in');if(j===cur){m.classList.add('on');m.style.zIndex=1}else if(j!==i){m.classList.remove('on');m.style.zIndex=0}});I[i].style.zIndex=2;I[i].classList.add(cur<0?'on':'in');if(KIT.rm)I[i].classList.add('on');I[i].alt='Portrait of the same woman, look: '+L[i][1];cur=i;
+ [].forEach.call($('ring').children,function(b,j){b.setAttribute('aria-pressed',i===j)});document.documentElement.style.setProperty('--look',L[i][2]);document.documentElement.style.setProperty('--on',L[i][3]);$('h').textContent=L[i][4];$('t').textContent=L[i][5]}
+$('look').addEventListener('animationend',function(e){e.target.classList.add('on');e.target.classList.remove('in')});
+look(0);if(!KIT.rm)setInterval(function(){if(!man&&!document.hidden&&scrollY<200)look((cur+1)%4)},3400);
+var S=[['20 min',['Bangs that behave again','A wash and a good rough dry','A quick word about your color']],['An hour',['A cut, dried and styled','Roots, or a gloss','A lash lift or both brows']],['The whole afternoon',['Color from scratch, no rushing','Curl cut, wash and a lesson','Hair up, for the day itself']]];
+S.forEach(function(s,i){var b=document.createElement('button');b.type='button';b.textContent=s[0];b.onclick=function(){tm=i;seg(i);msg()};$('seg').appendChild(b)});
+function seg(i){[].forEach.call($('seg').children,function(b,j){b.setAttribute('aria-pressed',i===j)});$('menu').replaceChildren.apply($('menu'),S[i][1].map(function(t){var l=document.createElement('li');l.textContent=t;return l}))}seg(1);
+var tm=-1,C=['too short','too orange','nobody asked me','I left with wet hair','they talked the whole time','it looked great for a day'],on=[];
+C.forEach(function(t){var b=document.createElement('button');b.type='button';b.textContent=t[0].toUpperCase()+t.slice(1);b.setAttribute('aria-pressed',false);b.onclick=function(){var k=on.indexOf(t);k<0?on.push(t):on.splice(k,1);b.setAttribute('aria-pressed',k<0);msg()};$('chips').appendChild(b)});
+function msg(){var t='Hi, I\'d like to book'+['',' something quick, 20 minutes or so',' an hour',' a whole afternoon'][tm+1]+'.'+(man?' I\'m thinking '+['copper','blonde','natural curls','pink'][cur]+'.':'')+(on.length?' Last time: '+on.join(', ')+'.':'');$('out').textContent=t;$('send').href=KIT.text(t)}msg();
+window.SHOW=function(){man=true;look(3);msg()};
+</script></body></html>

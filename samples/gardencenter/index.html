@@ -1,0 +1,79 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Move the sun · sample by Drifted</title><meta name="robots" content="noindex,nofollow"><meta property="og:title" content="Move the sun · sample by Drifted"><meta property="og:description" content="A sample page made by Drifted. Not a real business."><meta property="og:image" content="https://driftedmarketing.com/samples/shots/22-w2.jpg"><script src="../offer.js"></script><script src="../src/kit.js"></script><link rel="stylesheet" href="../src/kit.css">
+<style>
+@font-face{font-family:Sono;src:url(../src/img/b-font-sono.woff2);font-weight:200 800}
+@font-face{font-family:Brico;src:url(../src/fonts/bricolage-0.woff2);font-weight:200 800}
+body{background:#0f3d24;color:#f6ffe3;font:500 20px/1.42 Brico,sans-serif}
+h1,h2{font-family:Sono;font-weight:800;line-height:.8;letter-spacing:-.075em;word-spacing:-.34em}
+.house{position:relative;height:calc(100svh - 33px);min-height:620px;max-height:1100px;overflow:hidden;background:#0f3d24}
+.glass{position:absolute;inset:0 0 auto;height:76%;overflow:hidden;touch-action:pan-y}
+.glass img{position:absolute;max-width:none}.glass canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#sun{position:absolute;left:0;top:0;transform:translate(50vw,150px);width:132px;height:132px;margin:-66px 0 0 -66px;border-radius:50%;background:none;border:0;cursor:grab;touch-action:none;-webkit-user-select:none;user-select:none;color:#5b3600;font:800 19px/1 Sono;letter-spacing:-.04em}#sun:active{cursor:grabbing}
+#sun:focus-visible{outline:4px solid #0f3d24;outline-offset:22px}
+.name{position:absolute;z-index:3;left:clamp(18px,2.6vw,42px);top:20px;font-weight:800;font-size:clamp(20px,1.6vw,25px);line-height:1.05;letter-spacing:-.03em;background:#0f3d24;padding:9px 14px;max-width:13em}
+.low{position:absolute;left:0;right:0;bottom:0;height:24.2%;padding:0 clamp(18px,2.6vw,42px);display:grid;grid-template-columns:auto minmax(0,22em);justify-content:space-between;align-items:center;gap:30px;background:#0f3d24}
+.low h1{font-size:min(13.4vw,22svh);color:#c9ff4a;white-space:nowrap;margin-top:-.1em}.low p{font-size:clamp(19px,1.5vw,23px);line-height:1.32}
+.dead{background:#c9ff4a;color:#12361f;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);overflow:hidden}
+.dead div{padding:clamp(56px,6.4vw,104px) clamp(18px,2.6vw,42px)}.dead h2{font-size:clamp(66px,8.6vw,152px)}.dead p{font-size:clamp(20px,1.7vw,26px);margin-top:26px;max-width:27em}.dead b{font-weight:800}
+.dead img{height:128%;max-height:1250px;align-self:end;justify-self:center;margin-bottom:-12%;transform:rotate(7deg)}
+.car{position:relative;background:#8fd0e6;color:#0f3d24}.car img{display:block;width:100%;height:min(1000px,112vh);object-fit:cover;object-position:50% 34%}.car h2{padding:.3em clamp(18px,2.6vw,42px) .36em;font-size:clamp(58px,8.8vw,158px)}
+.ask{background:#f3b8d4;color:#3b0c2b;padding:clamp(56px,6.4vw,104px) clamp(18px,2.6vw,42px)}.ask h2{font-size:clamp(64px,10vw,180px)}
+.win{display:flex;gap:clamp(12px,1.6vw,26px);margin:40px 0 0;align-items:flex-end}
+.win button{flex:1;position:relative;height:clamp(230px,25vw,380px);border:14px solid #fff;border-bottom-width:26px;padding:0;background:var(--l);color:#3b0c2b;transition:flex .4s}
+.win button:before{content:"";position:absolute;left:50%;top:0;bottom:0;width:10px;margin-left:-5px;background:#fff}.win button:after{content:"";position:absolute;top:46%;left:0;right:0;height:10px;background:#fff}
+.win span{position:absolute;z-index:2;left:0;bottom:0;background:#fff;font-weight:700;font-size:19px;line-height:1.15;padding:8px 12px 6px 4px;text-align:left}
+.win button[aria-pressed=true]{flex:1.5;border-color:#3b0c2b}.win button[aria-pressed=true]:before,.win button[aria-pressed=true]:after{background:#3b0c2b}.win button[aria-pressed=true] span{background:#3b0c2b;color:#fff}
+#too{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}#too button{border:3px solid #3b0c2b;background:none;color:#3b0c2b;font-weight:700;font-size:19px;padding:12px 18px}#too button:hover{background:#fff6}#too button[aria-pressed=true]{background:#3b0c2b;color:#fff}
+.end{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:22px;align-items:center;margin-top:34px}.end p{font-size:clamp(21px,1.9vw,28px);line-height:1.32;font-weight:600}
+.send{background:#0f3d24;color:#c9ff4a;text-decoration:none;font-weight:800;font-size:20px;padding:21px 28px;text-align:center}.send:hover{background:#185a36}.send[aria-disabled=true]{background:#d78fb2;color:#3b0c2b}
+@media(max-width:800px){.glass{height:70%}.low{height:30.2%;grid-template-columns:minmax(0,1fr);align-content:center;gap:14px}.low h1{font-size:14.6vw;margin:0}.low p{font-size:18px;min-height:4em}#sun{width:104px;height:104px;margin:-52px 0 0 -52px}
+.dead{grid-template-columns:1fr}.dead div{padding-bottom:0}.dead img{height:560px;margin-bottom:-90px}.car img{height:122vw}.win{display:grid;grid-template-columns:1fr 1fr}.win button{height:190px}.end{grid-template-columns:1fr}}
+</style></head>
+<body data-trade="garden centers" data-ask="Spring is coming. So is everybody else's website.">
+<main>
+<section class="house"><div class="glass" id="gl"><img id="bg" src="../src/img/b-greenhouse.jpg" alt="Inside a long glass greenhouse full of plants"><canvas id="cv"></canvas><button id="sun" type="button" role="slider" aria-label="The sun. Move it left or right." aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">Drag me</button></div>
+ <p class="name" data-name="Your garden center"></p>
+ <div class="low"><h1>Move the sun</h1><p id="p" aria-live="polite">Drag it across the glass. They're all watching you.</p></div></section>
+<section class="dead"><div><h2>You loved it too much</h2><p><b>Most houseplants drown.</b> Push a finger into the soil, up to the second knuckle. If it's damp, put the watering can down and go and do something else.</p><p><b>Yellow leaves, wet soil:</b> too much water. <b>Crispy edges, dry soil:</b> too little. <b>Long and leaning:</b> it's trying to get to the window. Move it closer.</p></div><img src="../src/img/b-plant0.webp" alt="A tall sunflower in a blue pot" loading="lazy" width="320" height="1000"></section>
+<section class="car"><img src="../src/img/b-p-gardencenter.jpg" alt="A huge potted monstera in a straw hat, buckled into the front seat of an open blue car beside an older driver" loading="lazy" width="1400" height="1750"><h2>He gets the front seat</h2></section>
+<section class="ask"><h2>What's your window like?</h2><div class="win" id="win"></div><div id="too"></div><div class="end"><p id="note" aria-live="polite">Pick the window it will live in.</p><a class="send" id="send" aria-disabled="true">Text the greenhouse</a></div></section>
+</main>
+<script>
+function AND(l){return l.length>1?l.slice(0,-1).join(', ')+' and '+l[l.length-1]:l[0]||''}
+
+function PICK(box,L,o){var on=[],N=document.querySelector(o.note),S=document.querySelector(o.send),B=[],E=N.textContent;
+function msg(){var k=on.slice().sort(function(a,b){return a-b});if(!k.length){N.textContent=E;S.removeAttribute('href');S.setAttribute('aria-disabled',true)}else{var t=o.make(k.map(function(i){return L[i][1]}),k);N.textContent=t;S.href=KIT.text(t);S.setAttribute('aria-disabled',false)}if(o.after)o.after(k)}
+L.forEach(function(j,i){var b=document.createElement('button');b.type='button';if(o.face)b.innerHTML=o.face(j,i);else b.textContent=j[0];b.setAttribute('aria-pressed',false);b.onclick=function(){var k=on.indexOf(i);if(k<0){if(o.one){on.forEach(function(q){B[q].setAttribute('aria-pressed',false)});on=[]}on.push(i)}else on.splice(k,1);b.setAttribute('aria-pressed',k<0);msg()};B.push(b);document.querySelector(box).appendChild(b)});S.setAttribute('aria-disabled',true);return{on:function(){return on},msg:msg,b:B}}
+var $=function(i){return document.getElementById(i)},gl=$('gl'),cv=$('cv'),x=cv.getContext('2d'),W,H,D=Math.min(1.75,devicePixelRatio||1),sx=.5,tx=.5,ty=.3,free=true,t0=0;
+
+var PL=[[0,1.04,.075,1,.18],[1,.8,.225,.45,.27],[2,.93,.385,.9,.25],[5,.56,.535,-.7,.36],[4,.98,.67,.8,.24],[3,.66,.81,.7,.36],[6,1,.935,.75,.24]],Im={};
+[0,1,2,3,4,5,6].forEach(function(i){var m=new Image();m.src='../src/img/b-plant'+i+'.webp';Im[i]=m});var B=PL.map(function(){return{b:0,v:0,g:1}});
+function size(){W=gl.clientWidth;H=gl.clientHeight;cv.width=W*D;cv.height=H*D;var c=KIT.cover(W,H*1.06,2400,1355,.5,1);$('bg').style.cssText='left:'+c.x+'px;top:'+(c.y-H*.0)+'px;width:'+c.w+'px;height:'+c.h+'px';bench=c.y+c.h*.862;if(bench>H-14)bench=H-14}
+var bench=0,TX=['East window, early. Soft and kind. The ferns are already asking who\'s next door.','Late morning. Nearly everything is happy here, including you.','Noon, straight down. Tomatoes and sunflowers. The fern is looking for its hat.','South in the afternoon. Hot glass. Water in the morning, not now.','Low west sun. Pretty, and stronger than it looks. Lavender can take it.'],li=-1;
+function say(){var i=Math.min(4,Math.floor(tx*5));if(i!=li&&!free){li=i;$('p').textContent=TX[i]}$('sun').setAttribute('aria-valuenow',Math.round(tx*100))}
+function draw(t){var dt=Math.max(0,Math.min(.04,(t-t0)/1000||0));t0=t;if(free&&!KIT.rm){tx=.5+.3*Math.sin(t/1700)}
+ sx+=(tx-sx)*Math.min(1,dt*(free?6:14));var ph=W<800,SX=W*(ph?.17:.08)+sx*W*(ph?.66:.84),top=ph?142:138,SY=top+Math.pow((sx-.5)*2,2)*H*.05+(ph?20:0);$('sun').style.transform='translate('+SX+'px,'+SY+'px)';
+ x.setTransform(D,0,0,D,0,0);x.clearRect(0,0,W,H);
+ var e=Math.abs(sx-.5)*2,gr=x.createRadialGradient(SX,SY,30,SX,SY,Math.max(W,H)*.9);gr.addColorStop(0,'rgba(255,236,150,'+(.62-.2*e)+')');gr.addColorStop(.35,sx<.5?'rgba(255,190,190,'+.3*e+')':'rgba(255,140,50,'+.42*e+')');gr.addColorStop(1,sx<.5?'rgba(90,70,170,'+.3*e+')':'rgba(110,20,60,'+.42*e+')');x.fillStyle=gr;x.fillRect(0,0,W,H);
+ var R=ph?52:66;x.fillStyle='#ffd21f';x.beginPath();x.arc(SX,SY,R,0,7);x.fill();x.strokeStyle='#ffd21f';x.lineWidth=ph?6:8;for(var y=0;y<14;y++){var ra=y*Math.PI/7+(KIT.rm?0:t/4200);x.beginPath();x.arc(SX,SY,R+(ph?14:19),ra,ra+.27);x.stroke()}
+ var U=Math.min(H*.63,W*(ph?.86:.42)),list=ph?[PL[0],PL[1],PL[3],PL[6]]:PL,xs=ph?[.13,.42,.68,.89]:null;
+ list.forEach(function(p,n){var m=Im[p[0]],s=B[PL.indexOf(p)];if(!m.width)return;var h=U*p[1]*(ph?.94:1),w=h*m.width/m.height,px=W*(xs?xs[n]:p[2]),pot=p[4];
+  var near=Math.max(-1,Math.min(1,(SX-px)/(W*.42))),aim=near*p[3]*.5;s.v+=((aim-s.b)*26-s.v*5.4)*dt;s.b+=s.v*dt;if(KIT.rm)s.b=aim;var gw=1+(p[3]>0?1:-1)*.09*(1-Math.min(1,Math.abs(SX-px)/(W*.5)));s.g+=(gw-s.g)*Math.min(1,dt*2);
+  x.save();x.fillStyle='rgba(20,24,20,.33)';x.beginPath();x.ellipse(px-near*w*.24,bench-2,w*.36,h*.022,0,0,7);x.fill();x.restore();
+  var ih=m.height,iw=m.width,cut=ih*(1-pot),base=bench-h*pot,st=ph?5:4,len=h*(1-pot)*s.g,k=s.b/Math.max(1,1),ns=Math.ceil(len/st),X=px,Y=base,a=0;
+  x.drawImage(m,0,cut,iw,ih-cut,px-w/2,base,w,h*pot);
+  for(var q=0;q<ns;q++){var f=q/ns,sy=cut*(1-(q+1)/ns),wind=KIT.rm?0:Math.sin(t/900+n*1.3+f*2)*.016;a=(k*1.55+wind)*Math.pow(f,.8)*1.15;X+=Math.sin(a)*st;Y-=Math.cos(a)*st;x.setTransform(D*Math.cos(a),D*Math.sin(a),-D*Math.sin(a),D*Math.cos(a),D*X,D*Y);x.drawImage(m,0,Math.max(0,sy-1),iw,cut/ns+2,-w/2,-.6,w,st+1.6)}
+  x.setTransform(D,0,0,D,0,0)});
+ requestAnimationFrame(draw)}
+function go(e){var r=gl.getBoundingClientRect(),ph=W<800;tx=Math.max(0,Math.min(1,((e.clientX-r.left)/W-(ph?.17:.08))/(ph?.66:.84)));say()}
+var dr=false,s=$('sun');s.addEventListener('pointerdown',function(e){if(free){free=false;s.textContent='';s.setAttribute('aria-label','The sun. Move it left or right.')}dr=true;s.setPointerCapture(e.pointerId);go(e)});s.addEventListener('pointermove',function(e){if(dr)go(e)});['pointerup','pointercancel'].forEach(function(n){s.addEventListener(n,function(){dr=false})});
+gl.addEventListener('click',function(e){if(e.target==s)return;free=false;s.textContent='';go(e)});
+s.addEventListener('keydown',function(e){var k={ArrowLeft:-.1,ArrowRight:.1}[e.key];if(!k)return;e.preventDefault();free=false;s.textContent='';tx=Math.max(0,Math.min(1,tx+k));say()});
+addEventListener('resize',size);size();requestAnimationFrame(draw);
+var both={w:[],t:[]};function tell(){var w=both.w,t=both.t,S=$('send');if(!w.length&&!t.length){$('note').textContent='Pick the window it will live in.';S.removeAttribute('href');S.setAttribute('aria-disabled',true);return}var m='Hi, I\'m looking for a plant'+(w.length?' for '+w[0]:'')+'.'+(t.length?' You should know that '+AND(t)+'.':'')+' What would you put there?';$('note').textContent=m;S.href=KIT.text(m);S.setAttribute('aria-disabled',false)}
+
+function group(box,L,key,one){var on=[],bs=[];L.forEach(function(j,i){var b=document.createElement('button');b.type='button';b.innerHTML='<span></span>';b.firstChild.textContent=j[0];if(j[2])b.style.setProperty('--l',j[2]);b.setAttribute('aria-pressed',false);b.onclick=function(){var k=on.indexOf(i);if(k<0){if(one){on=[];bs.forEach(function(q){q.setAttribute('aria-pressed',false)})}on.push(i)}else on.splice(k,1);b.setAttribute('aria-pressed',k<0);both[key]=on.slice().sort().map(function(q){return L[q][1]});tell()};bs.push(b);$(box).appendChild(b)})}
+group('win',[['Morning sun','a window that gets morning sun','linear-gradient(120deg,#ffe9a8,#ffc9c0)'],['Sun all day','a window with sun all day','linear-gradient(#fff3a0,#ffd21f)'],['Late, low sun','a window that gets the late afternoon sun','linear-gradient(200deg,#ffb04a,#ff6a4a)'],['It faces a wall','a window that faces a wall','linear-gradient(#a9b4bd,#77858f)']],'w',true);
+group('too',[['There\'s a cat','there\'s a cat'],['I forget to water','I forget to water'],['I killed the last one','I killed the last one'],['It\'s a present','it\'s a present']],'t');
+window.SHOW=function(){free=false;$('sun').textContent='';tx=sx=.97;say()};
+</script></body></html>
